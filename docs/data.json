@@ -1,12 +1,12 @@
 {
-  "generated": "28. November 2026, 10:55 UTC",
+  "generated": "29. November 2026, 11:03 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Wintereinbruch hat in der Steiermark und Österreich zu zahlreichen Straßensperren, Unfällen und erheblichen Verkehrsbehinderungen geführt, wobei besonders Graz mit Schneechaos und Staus auf wichtigen Verkehrsachsen wie der A2 und der Riesstraße betroffen war. Die winterlichen Bedingungen haben die Straßeninfrastruktur erheblich belastet und erfordern intensive Räum- und Streueinsätze zur Wiederherstellung der Verkehrssicherheit.",
+      "summary": "Der Wintereinbruch hat in der Steiermark und Österreich zu zahlreichen Straßensperren, Unfällen und erheblichen Verkehrsbehinderungen geführt, insbesondere in Graz mit Sperrungen wie der Riesstraße und Staus auf der A2. Die winterlichen Bedingungen erfordern verstärkte Aufmerksamkeit im Straßenverkehr und beeinträchtigen die Infrastrukturnutzung erheblich.",
       "items": [
         {
           "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
@@ -44,19 +44,13 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Das KlimaTicket in Graz wird teurer, da die Stadt ihre Zuschüsse ab Januar reduziert und auch die Schloßbergbahn ab Juli zusätzliche Gebühren für KlimaTicket-Besitzer einführt. Diese Maßnahmen belasten Fahrgäste, die bisher von vergünstigten Tarifen im öffentlichen Verkehr profitierten.",
+      "summary": "Das KlimaTicket in Graz wird ab Januar teurer, da die Stadt ihren Zuschuss reduziert und damit die Fahrgastkosten erhöht. Diese Maßnahme belastet Pendler und regelmäßige Nutzer des öffentlichen Verkehrs in der steirischen Landeshauptstadt zusätzlich.",
       "items": [
         {
           "title": "KlimaTicket in Graz: Die Stadt kürzt den Zuschuss, Fahrgäste zahlen ab Jänner mehr - News.at",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZNEx4NmFLQmpDYlF4TjRSVUEtSGpaN0h2UE5NZ0FyZWhZd0VaOGw1dmtRNk04dFN6MG00SkZkeHVVZ1JtNUlvY1dkT0ZoZkpoNFg0YzVTOFA0Z1hYX3M3Q0lqSkk0Nnp5N2VkYzBDMXVVZjRFcnpB?oc=5",
           "source": "News.at",
           "date": "23. Nov 2026"
-        },
-        {
-          "title": "Grazer Schloßbergbahn: KlimaTicket-Besitzer zahlen ab Juli extra - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0hzbGJKMm1Lczh1YUhwbm0zQUFyRW9lU2tiVVhPUzhkM0NHM29qbk5zLWJBajkyVThrSWJYQmk3MWF4eW83NXJYZG9GSWF0VEtTQ24wbjk3ZldrRHZndVo2U1dRenRYWUlpM0NRcXgyRWZoSzNDS0tSWFh5ZWJhRzRCN2lxNGdURVRxX0wzTTNnc0E0Rl9acVQwR0JlQ253ZV9DbVNYUQ?oc=5",
-          "source": "5 Minuten",
-          "date": "25. Nov 2026"
         }
       ]
     },
@@ -64,13 +58,13 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Ein betrunkener Autofahrer verursachte in St. Veit einen Unfall mit einem ebenfalls alkoholisierten Fußgänger, was die Risiken von Fahren und Gehen unter Alkoholeinfluss unterstreicht. Der Vorfall verdeutlicht die Notwendigkeit verstärkter Verkehrssicherheitsmaßnahmen und Prävention gegen Alkohol im Straßenverkehr in der Steiermark.",
+      "summary": "Die Südoststeiermark wurde für ihre innovativen Mobilitätsprojekte in der Wein- und Thermenregion ausgezeichnet und setzt damit ein Zeichen für nachhaltige Verkehrslösungen. Die Auszeichnung würdigt regionale Bemühungen, Mobilität umweltfreundlicher und verkehrssicherer zu gestalten.",
       "items": [
         {
-          "title": "Alkolenker erfasste in St. Veit betrunkenen Fußgänger - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLUpjb1M1M1VWNUVQVk9tZmhYdjEtUEJpRzdfNS1ycGxTbUE5dHo3a0c3TGZ0TE1ic3RBOGQzQ21oOXYwSTRUVVR6Ty1aeEtUQTNZSGJDSTJpZTVLa3ZpNXpDdENFYjlibWJrcnZWdXRXUlVnUTdYaFJMeDAxSW1PRlVUbjF2YWhfVWZuZW9NcVhBZlR3dnNWSXhfUi1tczRhMWc?oc=5",
+          "title": "Wein- und Thermenregion Südoststeiermark für Mobilitätsprojekte prämiert - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckdyLTVnMXl5ajRsM1BicmxHbmV1VWRlbHdKNkswOVlFR3hrcWFHQUkyRUtqMHViWUc0RkxBOVRpdzhjaFhjTjRNQVJQT2dSS0UwMUZuVkxrSmF5eTdCUGNkWGdBTUMzM0tlS3RDcnJvbUNzeG51MlRGWFV4dzNjZXM5UlA2TGlrZ3docjVJOFdyck1BN19yVHdfNk1YWVlkVjFVSmdMaXo4bTZNdGdlaXB4Vi1MTm8?oc=5",
           "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
+          "date": "28. Nov 2026"
         }
       ]
     },
@@ -78,7 +72,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Sanierung des Bundesschulzentrums Hartberg erfährt weitere Verzögerungen, was die Herausforderungen bei der Modernisierung von Schulbauten in der Steiermark unterstreicht. Die übrigen Meldungen behandeln einen Verkehrsunfall und ein landwirtschaftliches Thema, die nicht zum Bereich des Landeshochbaus und der Baukultur gehören.",
+      "summary": "Die Steiermark setzt mit Baukultur-Initiativen gegen Leerstand an und plant bedeutende Infrastrukturprojekte wie den Neubau der Feuerwehr Leoben-Stadt ab 2028, während die Sanierung des Bundesschulzentrums Hartberg verzögert wird. Parallel dazu werden Maßnahmen zur Unfallprävention für Kinder vorangetrieben, um die jährlich 28.000 Spitalaufenthalte von Kindern zu reduzieren.",
       "items": [
         {
           "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
@@ -87,9 +81,21 @@
           "date": "24. Nov 2026"
         },
         {
+          "title": "28.000 Kinder jährlich im Spital: Steirisches Projekt schützt vor Unfällen - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUJhX18xSHp0akVmQThtSDN4eTg3dmdkaHcxQUZ4NkMtd0JMUHRiTnVDMWRxZlpCS0NvRWVrUVQtMzFjd05tU2FVT2VpV1dlUkRZMjNUWkVqakNPN1ZuS3dwSVNyOHVHN1dsV1dTYTZ5NURiQnltd3N1cDg0YTlSWGY0Vm0wbXR6ZkdfYmE5T2hFLWN3UnRPUzZpU2p0QXVHczZPcjc1Vk9lVzJOTjNaRUlZX25OeWxrcUlrcEt2RQ?oc=5",
+          "source": "5 Minuten",
+          "date": "25. Nov 2026"
+        },
+        {
           "title": "Die Sanierung des Bundesschulzentrums Hartberg verzögert sich weiter - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3lfU1BaalFpTGx1VVY4RExzVDVzbk0zZFpQZ01lcW94T0s0UVNza1ZvZ0FOSnNsT3lnWVRURGJPOEhraEZoWUh2RjZiZFlEQldiVU1GVTVHMXRnNTZHaVhoUVBVX08ybFJxamtDMnh3TzhsNXV1ajFNSDBySU55OHlMUEZhSC10eFZzNEtqOHRxMDh0QUVXeWNLSzUzMUZpWDIyRXlWcHZwd2lfX1BV?oc=5",
           "source": "Kleine Zeitung",
+          "date": "27. Nov 2026"
+        },
+        {
+          "title": "Baukultur 2025+: Alte Mauern mit Zukunft, neue Projekte gegen den Leerstand in der Region - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmlIZUI2OGpnUF9CMVFPM1RWY3FFTURYYzlRU1NKbjVKY1U5bi1tSkotVTBzREV2QTBPNER0a0dRTHZuUGlNclZ3dkV3dnBUczdjMENKYThObU9fM0NVaXcwS3VFM0drZ2JhTmVodUowS1dQaWd3Y0ZFaHQ1aGRSa3QzcFJRUHVXaDVZTlB3UFI1dnVxTDJnNm03N2NTb2IwRGtEd0RTNkMta1hsNjc0eFloLXZFWUpGQzBUY09MbnpqQjRWdks4?oc=5",
+          "source": "MeinBezirk.at",
           "date": "27. Nov 2026"
         },
         {
@@ -97,6 +103,12 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM3emp0UHIwTVlqX0dNUmFUcUJkZGNSWVhPcGFTc1VRQlZXTVMtaXY5ejdtSnctTU54N3k1eFpHUWNoUFpMLVJfZ29OeVNrUVE3UUdzdU5YVkxpbzVadnZVMDM0Y3QycXN3Z3VYbHM5LWtKVl8xTVlZWUtPT3ZrVkpEWWVxMHpGT0xlUFI3RTNBNnlpMldoRWpaZEZ6U0l1SjdV?oc=5",
           "source": "Kleine Zeitung",
           "date": "27. Nov 2026"
+        },
+        {
+          "title": "Rund zehn Millionen Euro Investition: Neubau für Feuerwehr Leoben-Stadt, Baustart für 2028 geplant - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFZzMm5DZWQ3RjhIdjh4M2NKUGhiRlFTdVZnUy02MUs5Tk96VTZXR0V2ZGdHamQtcUo0bHZxMmc0UkowdldDNWJxWVJialNjUzVTTTVBd25xaFg0Q3ZsT0V1U3JqOHhzY2lSOHdwejlaYS1aMFVJSWdLMmpKenVEMU15b1Jub0NUcFdpcUlDMDFEN1VQMTBxeXQ3QlNXd3hfeENBcUR5V2hVeUNWMmlNV2pFTQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "26. Nov 2026"
         }
       ]
     },
