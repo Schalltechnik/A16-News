@@ -1,17 +1,29 @@
 {
-  "generated": "29. November 2026, 11:03 UTC",
+  "generated": "30. November 2026, 12:24 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Wintereinbruch hat in der Steiermark und Österreich zu zahlreichen Straßensperren, Unfällen und erheblichen Verkehrsbehinderungen geführt, insbesondere in Graz mit Sperrungen wie der Riesstraße und Staus auf der A2. Die winterlichen Bedingungen erfordern verstärkte Aufmerksamkeit im Straßenverkehr und beeinträchtigen die Infrastrukturnutzung erheblich.",
+      "summary": "In der Steiermark laufen Tunnelbauarbeiten in Laßnitzhöhe, während winterliche Bedingungen zu zahlreichen Straßensperren, Verkehrschaos und Unfällen auf verschiedenen Straßenabschnitten führen. Die Wintereinbrüche beeinträchtigen die Verkehrssicherheit erheblich, insbesondere in Graz und im Murtal, wo es zu Staus und Sperrungen kommt.",
       "items": [
+        {
+          "title": "Eine Tunnelbaustelle im beschaulichen Kurort Laßnitzhöhe - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzZuWS1Ockcwc3duNzZFMkpYM2x5aFN1d25ZbzhTTG1Ba3VXZmE1ZnExMk00Z2w3OWwxNHVVVHp0aHE2NlJBZkR5c19URHZ2Q1FNcF9CdTFjV2stY19NcFUySU93bWxHc3lLY1FnOVdDeV9KTVd2bTJjQUhWTnJZU2lFRG80cnRmMTFSTnVBWUFRRTE5a3QxM052WW9JME5zSlU5bnVLZw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "26. Nov 2026"
+        },
         {
           "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XNGVNcVgzcjMwaDJheVdJc295Q3VSd0R6WFEzYWt2X1gtWEh2T2RaVmpFMHd5SUtiWHVIaTJicDJxZw?oc=5",
           "source": "Kronen Zeitung",
+          "date": "24. Nov 2026"
+        },
+        {
+          "title": "Von Hofausfahrt auf Bundesstraße: Schwerer Unfall im Murtal - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTBjNWhOR3pwMmg3ak1Xeno5TzF2aTdJWkZrMGJoZG9CRWQ5MFRqYy1ZTDRLM19QUzRsNDh0ZW1WLXpHRjBrbWNVc3VUSm9XSm1rTHRwaW8wVWtBLXpzVEJmLV91Y0dsUjdjRGdwOElPOUFFS05xTFB3WWV1ZGpONEdKT0o3VTBBV3JHNkVXWU9WZ3dUS3gxbmdVbjdCOTQzQlk4b1ZLSEM?oc=5",
+          "source": "5 Minuten",
           "date": "24. Nov 2026"
         },
         {
@@ -44,12 +56,12 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Das KlimaTicket in Graz wird ab Januar teurer, da die Stadt ihren Zuschuss reduziert und damit die Fahrgastkosten erhöht. Diese Maßnahme belastet Pendler und regelmäßige Nutzer des öffentlichen Verkehrs in der steirischen Landeshauptstadt zusätzlich.",
+      "summary": "Die Stadt Graz beendet die Pacht für das Kirchenwälder-Areal und senkt gleichzeitig die Preise für das KlimaTicket, um den öffentlichen Verkehr attraktiver und kostengünstiger zu gestalten. Diese Maßnahmen sollen die Nutzung von Bus und Bahn in der Steiermark fördern und die Mobilität für Bürger verbessern.",
       "items": [
         {
-          "title": "KlimaTicket in Graz: Die Stadt kürzt den Zuschuss, Fahrgäste zahlen ab Jänner mehr - News.at",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZNEx4NmFLQmpDYlF4TjRSVUEtSGpaN0h2UE5NZ0FyZWhZd0VaOGw1dmtRNk04dFN6MG00SkZkeHVVZ1JtNUlvY1dkT0ZoZkpoNFg0YzVTOFA0Z1hYX3M3Q0lqSkk0Nnp5N2VkYzBDMXVVZjRFcnpB?oc=5",
-          "source": "News.at",
+          "title": "Graz kündigt Kirchenwälder-Pacht und senkt KlimaTicket - austria.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2t5bmpwdE5oM2dMajlzVVF5TjdMeGxNaFpRQUt2UHhYYnlrdWhEajJkaUNveHRxamprUmZ2Y3U0NThFbUs0M0VOMFY2QkphSGNkMGhySS04SURGbEhUMXpkYkIwYmRUYjZPSS1KZ2pJOEJIVHcxOEt4dkY3ek5uaERySFZ3OU1GSXNLM3F5X0JGMmc?oc=5",
+          "source": "austria.com",
           "date": "23. Nov 2026"
         }
       ]
@@ -58,8 +70,14 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Südoststeiermark wurde für ihre innovativen Mobilitätsprojekte in der Wein- und Thermenregion ausgezeichnet und setzt damit ein Zeichen für nachhaltige Verkehrslösungen. Die Auszeichnung würdigt regionale Bemühungen, Mobilität umweltfreundlicher und verkehrssicherer zu gestalten.",
+      "summary": "Die Steiermark setzt auf datengestützte Verkehrsplanung durch neue Zählstellen, um Mobilität effizienter zu gestalten. Die Wein- und Thermenregion Südoststeiermark wird für ihre innovativen Mobilitätsprojekte ausgezeichnet und fungiert damit als Vorbild für nachhaltige Verkehrslösungen in der Region.",
       "items": [
+        {
+          "title": "Neue Zählstellen helfen auch in Osttirol bei der Verkehrsplanung - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWJaUWtUbVpaTExFMnFEVjJ2OERGM084ZFk5OE1NQ0psYkpPNy02VW1ubEc5ek84cFROWGRiUFgzNm50OExJLXZBWkdQTEhXc0FVX2JUS0wtUmRBdGxULWVFaW94WmZoWkZMSV9Pa3RhbXg1blR1VjlYR18wbG5BS0x3c3dfQXhraXNrSWc0bE1VNkVEQ1ZiQXBzdzNOTlRnX0pvel9PaklwYWNhOGJmQw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "28. Nov 2026"
+        },
         {
           "title": "Wein- und Thermenregion Südoststeiermark für Mobilitätsprojekte prämiert - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckdyLTVnMXl5ajRsM1BicmxHbmV1VWRlbHdKNkswOVlFR3hrcWFHQUkyRUtqMHViWUc0RkxBOVRpdzhjaFhjTjRNQVJQT2dSS0UwMUZuVkxrSmF5eTdCUGNkWGdBTUMzM0tlS3RDcnJvbUNzeG51MlRGWFV4dzNjZXM5UlA2TGlrZ3docjVJOFdyck1BN19yVHdfNk1YWVlkVjFVSmdMaXo4bTZNdGdlaXB4Vi1MTm8?oc=5",
@@ -72,7 +90,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark setzt mit Baukultur-Initiativen gegen Leerstand an und plant bedeutende Infrastrukturprojekte wie den Neubau der Feuerwehr Leoben-Stadt ab 2028, während die Sanierung des Bundesschulzentrums Hartberg verzögert wird. Parallel dazu werden Maßnahmen zur Unfallprävention für Kinder vorangetrieben, um die jährlich 28.000 Spitalaufenthalte von Kindern zu reduzieren.",
+      "summary": "Die Sanierung des Bundesschulzentrums Hartberg erfährt weitere Verzögerungen, was die Herausforderungen bei der Modernisierung von Schulbauten in der Steiermark unterstreicht. Die übrigen Meldungen behandeln einen Verkehrsunfall und ein landwirtschaftliches Thema, die nicht zum Bereich Hochbau und Baukultur gehören.",
       "items": [
         {
           "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
@@ -81,21 +99,9 @@
           "date": "24. Nov 2026"
         },
         {
-          "title": "28.000 Kinder jährlich im Spital: Steirisches Projekt schützt vor Unfällen - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUJhX18xSHp0akVmQThtSDN4eTg3dmdkaHcxQUZ4NkMtd0JMUHRiTnVDMWRxZlpCS0NvRWVrUVQtMzFjd05tU2FVT2VpV1dlUkRZMjNUWkVqakNPN1ZuS3dwSVNyOHVHN1dsV1dTYTZ5NURiQnltd3N1cDg0YTlSWGY0Vm0wbXR6ZkdfYmE5T2hFLWN3UnRPUzZpU2p0QXVHczZPcjc1Vk9lVzJOTjNaRUlZX25OeWxrcUlrcEt2RQ?oc=5",
-          "source": "5 Minuten",
-          "date": "25. Nov 2026"
-        },
-        {
           "title": "Die Sanierung des Bundesschulzentrums Hartberg verzögert sich weiter - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3lfU1BaalFpTGx1VVY4RExzVDVzbk0zZFpQZ01lcW94T0s0UVNza1ZvZ0FOSnNsT3lnWVRURGJPOEhraEZoWUh2RjZiZFlEQldiVU1GVTVHMXRnNTZHaVhoUVBVX08ybFJxamtDMnh3TzhsNXV1ajFNSDBySU55OHlMUEZhSC10eFZzNEtqOHRxMDh0QUVXeWNLSzUzMUZpWDIyRXlWcHZwd2lfX1BV?oc=5",
           "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Baukultur 2025+: Alte Mauern mit Zukunft, neue Projekte gegen den Leerstand in der Region - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmlIZUI2OGpnUF9CMVFPM1RWY3FFTURYYzlRU1NKbjVKY1U5bi1tSkotVTBzREV2QTBPNER0a0dRTHZuUGlNclZ3dkV3dnBUczdjMENKYThObU9fM0NVaXcwS3VFM0drZ2JhTmVodUowS1dQaWd3Y0ZFaHQ1aGRSa3QzcFJRUHVXaDVZTlB3UFI1dnVxTDJnNm03N2NTb2IwRGtEd0RTNkMta1hsNjc0eFloLXZFWUpGQzBUY09MbnpqQjRWdks4?oc=5",
-          "source": "MeinBezirk.at",
           "date": "27. Nov 2026"
         },
         {
@@ -103,12 +109,6 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM3emp0UHIwTVlqX0dNUmFUcUJkZGNSWVhPcGFTc1VRQlZXTVMtaXY5ejdtSnctTU54N3k1eFpHUWNoUFpMLVJfZ29OeVNrUVE3UUdzdU5YVkxpbzVadnZVMDM0Y3QycXN3Z3VYbHM5LWtKVl8xTVlZWUtPT3ZrVkpEWWVxMHpGT0xlUFI3RTNBNnlpMldoRWpaZEZ6U0l1SjdV?oc=5",
           "source": "Kleine Zeitung",
           "date": "27. Nov 2026"
-        },
-        {
-          "title": "Rund zehn Millionen Euro Investition: Neubau für Feuerwehr Leoben-Stadt, Baustart für 2028 geplant - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFZzMm5DZWQ3RjhIdjh4M2NKUGhiRlFTdVZnUy02MUs5Tk96VTZXR0V2ZGdHamQtcUo0bHZxMmc0UkowdldDNWJxWVJialNjUzVTTTVBd25xaFg0Q3ZsT0V1U3JqOHhzY2lSOHdwejlaYS1aMFVJSWdLMmpKenVEMU15b1Jub0NUcFdpcUlDMDFEN1VQMTBxeXQ3QlNXd3hfeENBcUR5V2hVeUNWMmlNV2pFTQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "26. Nov 2026"
         }
       ]
     },
