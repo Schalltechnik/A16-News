@@ -1,31 +1,13 @@
 {
-  "generated": "30. November 2026, 12:24 UTC",
+  "generated": "01. December 2026, 19:57 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "In der Steiermark laufen Tunnelbauarbeiten in Laßnitzhöhe, während winterliche Bedingungen zu zahlreichen Straßensperren, Verkehrschaos und Unfällen auf verschiedenen Straßenabschnitten führen. Die Wintereinbrüche beeinträchtigen die Verkehrssicherheit erheblich, insbesondere in Graz und im Murtal, wo es zu Staus und Sperrungen kommt.",
+      "summary": "Der Wintereinbruch hat in der Steiermark und Österreich zu massiven Verkehrsbehinderungen, Straßensperren und zahlreichen Unfällen geführt, besonders betroffen waren Graz mit der gesperrten Riesstraße und die Autobahn A2. Die winterlichen Bedingungen verursachten erhebliches Verkehrschaos und Staus auf den wichtigsten Verkehrsachsen der Region.",
       "items": [
-        {
-          "title": "Eine Tunnelbaustelle im beschaulichen Kurort Laßnitzhöhe - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzZuWS1Ockcwc3duNzZFMkpYM2x5aFN1d25ZbzhTTG1Ba3VXZmE1ZnExMk00Z2w3OWwxNHVVVHp0aHE2NlJBZkR5c19URHZ2Q1FNcF9CdTFjV2stY19NcFUySU93bWxHc3lLY1FnOVdDeV9KTVd2bTJjQUhWTnJZU2lFRG80cnRmMTFSTnVBWUFRRTE5a3QxM052WW9JME5zSlU5bnVLZw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XNGVNcVgzcjMwaDJheVdJc295Q3VSd0R6WFEzYWt2X1gtWEh2T2RaVmpFMHd5SUtiWHVIaTJicDJxZw?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "24. Nov 2026"
-        },
-        {
-          "title": "Von Hofausfahrt auf Bundesstraße: Schwerer Unfall im Murtal - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTBjNWhOR3pwMmg3ak1Xeno5TzF2aTdJWkZrMGJoZG9CRWQ5MFRqYy1ZTDRLM19QUzRsNDh0ZW1WLXpHRjBrbWNVc3VUSm9XSm1rTHRwaW8wVWtBLXpzVEJmLV91Y0dsUjdjRGdwOElPOUFFS05xTFB3WWV1ZGpONEdKT0o3VTBBV3JHNkVXWU9WZ3dUS3gxbmdVbjdCOTQzQlk4b1ZLSEM?oc=5",
-          "source": "5 Minuten",
-          "date": "24. Nov 2026"
-        },
         {
           "title": "Wintereinbruch: Zahlreiche Unfälle und Straßensperren in Österreich - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ01Zc1J1cTJGWk9sX2w5X1E1T3psSVFqeFVvelMtQURqQ0xqNzJLNHRnT2c3OGJaWEJ0SWtVOTk0UXVWWFZZc0NaWmNfWGVnRk5DZktEXzlhcEZvQ2xDdXRENWhMMDNDaHNERU1McUZEc0xROFNwemFwcWc1a1VGUlA3V1dTMUNCck9TdUNCLW0zZVFQSzNieW84VGhsT21jVVJlcUNsdEwzYkdrYXNyWS1sMmV6dw?oc=5",
@@ -56,13 +38,19 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Stadt Graz beendet die Pacht für das Kirchenwälder-Areal und senkt gleichzeitig die Preise für das KlimaTicket, um den öffentlichen Verkehr attraktiver und kostengünstiger zu gestalten. Diese Maßnahmen sollen die Nutzung von Bus und Bahn in der Steiermark fördern und die Mobilität für Bürger verbessern.",
+      "summary": "Die S-Bahn-Linie S7 wird von Januar bis September 2027 zwischen Lieboch und Köflach wegen Bauarbeiten gesperrt und durch Schienenersatzverkehr mit RegioBus ersetzt. Pendler müssen sich auf fast neun Monate Umsteigebelastungen und angepasste Fahrpläne einstellen.",
       "items": [
         {
-          "title": "Graz kündigt Kirchenwälder-Pacht und senkt KlimaTicket - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2t5bmpwdE5oM2dMajlzVVF5TjdMeGxNaFpRQUt2UHhYYnlrdWhEajJkaUNveHRxamprUmZ2Y3U0NThFbUs0M0VOMFY2QkphSGNkMGhySS04SURGbEhUMXpkYkIwYmRUYjZPSS1KZ2pJOEJIVHcxOEt4dkY3ek5uaERySFZ3OU1GSXNLM3F5X0JGMmc?oc=5",
-          "source": "austria.com",
-          "date": "23. Nov 2026"
+          "title": "Pendler müssen umsteigen – Fast neun Monate lang kein Zug auf dieser S-Bahn - Heute",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFtWExZQjVRSUhrNlFkWmNPNGRPa241a0FyQVdEX0F4SVp2WVl4NS1LRUV2cWh4bnVwQ1J3QjMyXzBiX3EwWF9IZmh4RmRIYXZ0eXhsaDZ4Q0RHNkJWUlZTN093MU1QaW5pRnpRaHdqWURiRDZrWVYxb0F2NHZva21VeHBrX3pN?oc=5",
+          "source": "Heute",
+          "date": "1. Dec 2026"
+        },
+        {
+          "title": "Schienenersatzverkehr auf der S-Bahn-Linie S7 zwischen Lieboch und Köflach von 7. Jänner bis 19. September 2027 mit RegioBus-Fahrplananpassungen - GKB",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSDVLSUp4Zk9LQURHVjg2RnhFcGtiNGYyc1kzalV0TFJSV00wWDY5aUJiNzBtWnp2TTZTeVVmMTZ0dDdOVWpCRWZiNzlOVkRtRGp5RFZYdFJSOElNVGNYanVPVDhfTzBpN2dla0dpTlRVdEJ4enB3Ul85WDdPMUJGTnV3SDdzYW0tQmFHckExQTE3VDM1Zml2SzRVeXBZUGlTM0ZHOXBLa2lTeVVCMGh2dEN4UktVTlB2M2x2SnBYWFpUdHowVWtaUWVXSEdLcmRieFZpYWdWNnZTaHVDUWNjMnRoZTluOGozckUyWVJpTHJ0WjFUcklPNmZ4MXhqQTFFU0Z2V2NOUzVlcnJSSVVNMGd5ZFo3ME9O?oc=5",
+          "source": "GKB",
+          "date": "30. Nov 2026"
         }
       ]
     },
@@ -70,7 +58,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Steiermark setzt auf datengestützte Verkehrsplanung durch neue Zählstellen, um Mobilität effizienter zu gestalten. Die Wein- und Thermenregion Südoststeiermark wird für ihre innovativen Mobilitätsprojekte ausgezeichnet und fungiert damit als Vorbild für nachhaltige Verkehrslösungen in der Region.",
+      "summary": "Die Steiermark nutzt neue Zählstellen zur datengestützten Verkehrsplanung, um Mobilität effizienter zu gestalten. Die Wein- und Thermenregion Südoststeiermark wird für ihre innovativen Mobilitätsprojekte ausgezeichnet und setzt damit Maßstäbe für nachhaltige Verkehrsentwicklung in der Region.",
       "items": [
         {
           "title": "Neue Zählstellen helfen auch in Osttirol bei der Verkehrsplanung - Kleine Zeitung",
@@ -90,23 +78,11 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Sanierung des Bundesschulzentrums Hartberg erfährt weitere Verzögerungen, was die Herausforderungen bei der Modernisierung von Schulbauten in der Steiermark unterstreicht. Die übrigen Meldungen behandeln einen Verkehrsunfall und ein landwirtschaftliches Thema, die nicht zum Bereich Hochbau und Baukultur gehören.",
+      "summary": "Das Bundesschulzentrum Hartberg erfährt weitere Verzögerungen bei seiner anstehenden Sanierung. Die Baumaßnahme an dieser wichtigen Bildungsinfrastruktur in der Steiermark kommt damit nicht wie geplant voran.",
       "items": [
-        {
-          "title": "Ursache noch unklar - Unfall in der Steiermark: Frau verletzt ins Spital - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XNGVNcVgzcjMwaDJheVdJc295Q3VSd0R6WFEzYWt2X1gtWEh2T2RaVmpFMHd5SUtiWHVIaTJicDJxZw?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "24. Nov 2026"
-        },
         {
           "title": "Die Sanierung des Bundesschulzentrums Hartberg verzögert sich weiter - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3lfU1BaalFpTGx1VVY4RExzVDVzbk0zZFpQZ01lcW94T0s0UVNza1ZvZ0FOSnNsT3lnWVRURGJPOEhraEZoWUh2RjZiZFlEQldiVU1GVTVHMXRnNTZHaVhoUVBVX08ybFJxamtDMnh3TzhsNXV1ajFNSDBySU55OHlMUEZhSC10eFZzNEtqOHRxMDh0QUVXeWNLSzUzMUZpWDIyRXlWcHZwd2lfX1BV?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Landwirtschaft: Steiermark will beim Bio-Schwein zulegen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM3emp0UHIwTVlqX0dNUmFUcUJkZGNSWVhPcGFTc1VRQlZXTVMtaXY5ejdtSnctTU54N3k1eFpHUWNoUFpMLVJfZ29OeVNrUVE3UUdzdU5YVkxpbzVadnZVMDM0Y3QycXN3Z3VYbHM5LWtKVl8xTVlZWUtPT3ZrVkpEWWVxMHpGT0xlUFI3RTNBNnlpMldoRWpaZEZ6U0l1SjdV?oc=5",
           "source": "Kleine Zeitung",
           "date": "27. Nov 2026"
         }
