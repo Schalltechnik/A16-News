@@ -1,13 +1,37 @@
 {
-  "generated": "01. December 2026, 19:57 UTC",
+  "generated": "03. December 2026, 01:06 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Wintereinbruch hat in der Steiermark und Österreich zu massiven Verkehrsbehinderungen, Straßensperren und zahlreichen Unfällen geführt, besonders betroffen waren Graz mit der gesperrten Riesstraße und die Autobahn A2. Die winterlichen Bedingungen verursachten erhebliches Verkehrschaos und Staus auf den wichtigsten Verkehrsachsen der Region.",
+      "summary": "Der Herzogbergtunnel auf der A2 ist wegen Beschädigungen an der Deckenverkleidung mit Ablösungen komplett gesperrt worden, was zu erheblichen Verkehrsbeeinträchtigungen führt. Zusätzlich verursachten Wintereinbruch und Schneefall in der Steiermark zahlreiche weitere Straßensperren, Unfälle und Verkehrschaos auf verschiedenen Bundesstraßen und Autobahnen.",
       "items": [
+        {
+          "title": "Herzogbergtunnel-Sperre wegen „Ablösungen“ - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMnl2TkdCUzIyWGY2WldudjEyWHlHWkJyMGx3aW5iUUk1MHhuMzZOMGo2YlVUNmtkbVBWLUZZMDB3OUl6QTNLTFV5TXVvZmZBajcyVg?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "2. Dec 2026"
+        },
+        {
+          "title": "Teile lösen sich von der Decke: A2-Tunnel komplett gesperrt - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdGc2w1eXA2aVZxTm9FOFp1aV9xb2hBU0JzNS1ub19PRUZEbmJhUElqdHJfMXlxZkhuUnd4UVhqNUZnclhqZ3R2WVUzQ0o1U1hGR3J3WS1rbXdyMnBZSzBlVmtEdEIycFZzQnVoNVVUQjk1OEUyeTVwb2U5WUc5b3FwMXJYbkg5Vkg2NDhDQWxYNERBbWVWN0VHQWxWcDdkdkpKcGNlNFM?oc=5",
+          "source": "5 Minuten",
+          "date": "2. Dec 2026"
+        },
+        {
+          "title": "Schwerer Unfall in Misselsdorf: Frontalzusammenstoß auf der Bundesstraße 69, zwei Verletzte - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREJQQ0xNbEJoNUlldldLQVhMamllN2Z0bmhiRmI3WFZNdUhYUG5tbjhNTWttSE92OUdKT2trNEZUajhBcnZwOEFIS2R2bHI3N0FDOHdkWmx3UWkyUWNQam9YZzhnbjBYRldjVGpETnVqRnFPR0pvQW5qRllicUtnOXFhRVpRQ0w1NEVVMGd3SVg1bngxQkdaMUVPVk1MTExmSXJWbGwyYWFCTm1LcUFzV240RmFWVEVKaTIxVEtqdUI?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "1. Dec 2026"
+        },
+        {
+          "title": "Sperre auf der A2 - Im Herzogbergtunnel bröckelt die Beschichtung ab - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA1cy1sbVZDbUo4aTdOZmlPekl4eEhzRC1LTWpmc1o0b3FoRFlJRmhIcWYtQi1ONktRRDRxbC1WdWlqQQ?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "2. Dec 2026"
+        },
         {
           "title": "Wintereinbruch: Zahlreiche Unfälle und Straßensperren in Österreich - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ01Zc1J1cTJGWk9sX2w5X1E1T3psSVFqeFVvelMtQURqQ0xqNzJLNHRnT2c3OGJaWEJ0SWtVOTk0UXVWWFZZc0NaWmNfWGVnRk5DZktEXzlhcEZvQ2xDdXRENWhMMDNDaHNERU1McUZEc0xROFNwemFwcWc1a1VGUlA3V1dTMUNCck9TdUNCLW0zZVFQSzNieW84VGhsT21jVVJlcUNsdEwzYkdrYXNyWS1sMmV6dw?oc=5",
@@ -38,7 +62,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die S-Bahn-Linie S7 wird von Januar bis September 2027 zwischen Lieboch und Köflach wegen Bauarbeiten gesperrt und durch Schienenersatzverkehr mit RegioBus ersetzt. Pendler müssen sich auf fast neun Monate Umsteigebelastungen und angepasste Fahrpläne einstellen.",
+      "summary": "Die S-Bahn-Linie S7 wird von Januar bis September 2027 zwischen Lieboch und Köflach wegen Bauarbeiten gesperrt und durch Schienenersatzverkehr mit RegioBussen ersetzt. Pendler müssen sich auf dieser Strecke für fast neun Monate auf den Busverkehr einstellen und entsprechende Fahrplanänderungen beachten.",
       "items": [
         {
           "title": "Pendler müssen umsteigen – Fast neun Monate lang kein Zug auf dieser S-Bahn - Heute",
@@ -47,9 +71,9 @@
           "date": "1. Dec 2026"
         },
         {
-          "title": "Schienenersatzverkehr auf der S-Bahn-Linie S7 zwischen Lieboch und Köflach von 7. Jänner bis 19. September 2027 mit RegioBus-Fahrplananpassungen - GKB",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSDVLSUp4Zk9LQURHVjg2RnhFcGtiNGYyc1kzalV0TFJSV00wWDY5aUJiNzBtWnp2TTZTeVVmMTZ0dDdOVWpCRWZiNzlOVkRtRGp5RFZYdFJSOElNVGNYanVPVDhfTzBpN2dla0dpTlRVdEJ4enB3Ul85WDdPMUJGTnV3SDdzYW0tQmFHckExQTE3VDM1Zml2SzRVeXBZUGlTM0ZHOXBLa2lTeVVCMGh2dEN4UktVTlB2M2x2SnBYWFpUdHowVWtaUWVXSEdLcmRieFZpYWdWNnZTaHVDUWNjMnRoZTluOGozckUyWVJpTHJ0WjFUcklPNmZ4MXhqQTFFU0Z2V2NOUzVlcnJSSVVNMGd5ZFo3ME9O?oc=5",
-          "source": "GKB",
+          "title": "Schienenersatzverkehr auf der S-Bahn-Linie S7 zwischen Lieboch und Köflach von 7. Jänner bis 19. September 2027 mit RegioBus-Fahrplananpassungen - www.gkb.at",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNakJLWllXM1ZwcXAzUE9PQkJlRHBEYUl5LWl3RTdCSm1sVkZLeEZrUTgxOU90Nmsyd05QODZXdWNubXRvVzY4YUxGdHVVTXpCOElHSVZrZVVyelZGVEg0N1BiZS15bG5PNTNCQVJBS1VZcl9taHc0aFdIai1hYXlFa1lWRlhxZ3JkYm1kYzAwc3lFM3NiUWdmWEJXVUYtbnRsNHYtM0M5bXZxVEpNQndlcGQ2cFFvRXB0aVNwLXpLX0FiS3FxZjUzWWE2U3ZJWWVDeEY4bG8yMno4RTQ2anRfU1ZYb2tSaEVfelg3UURCZ3VWZWs5c182SVZkclozV25PX2h0THdYNHpDYVhyd0RZWUx2MWFKcHJtYm8tNUNEbHE?oc=5",
+          "source": "www.gkb.at",
           "date": "30. Nov 2026"
         }
       ]
@@ -58,7 +82,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Steiermark nutzt neue Zählstellen zur datengestützten Verkehrsplanung, um Mobilität effizienter zu gestalten. Die Wein- und Thermenregion Südoststeiermark wird für ihre innovativen Mobilitätsprojekte ausgezeichnet und setzt damit Maßstäbe für nachhaltige Verkehrsentwicklung in der Region.",
+      "summary": "Durch neue Zählstellen in Osttirol wird die Datengrundlage für zukunftsorientierte Verkehrsplanung verbessert. In Klagenfurt wird eine intelligente Ampel für 160.000 Euro installiert, die mit Fahrzeugen kommuniziert und damit die Verkehrssicherheit und Effizienz erhöht.",
       "items": [
         {
           "title": "Neue Zählstellen helfen auch in Osttirol bei der Verkehrsplanung - Kleine Zeitung",
@@ -67,8 +91,8 @@
           "date": "28. Nov 2026"
         },
         {
-          "title": "Wein- und Thermenregion Südoststeiermark für Mobilitätsprojekte prämiert - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckdyLTVnMXl5ajRsM1BicmxHbmV1VWRlbHdKNkswOVlFR3hrcWFHQUkyRUtqMHViWUc0RkxBOVRpdzhjaFhjTjRNQVJQT2dSS0UwMUZuVkxrSmF5eTdCUGNkWGdBTUMzM0tlS3RDcnJvbUNzeG51MlRGWFV4dzNjZXM5UlA2TGlrZ3docjVJOFdyck1BN19yVHdfNk1YWVlkVjFVSmdMaXo4bTZNdGdlaXB4Vi1MTm8?oc=5",
+          "title": "Für 160.000 Euro: Diese neue Ampel spricht mit den Autos in Klagenfurt - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUZ3Wk5jUmdNSlVHMy13YThGRklzZld0T2dzdkluRTlGYnFyUUR2TjNOcWNzNUZBUEdKUGQwY1l4MVV2MGJRUDVMaDVRRmVqSHNyMXRjQkhVaG1zMHlTb3JqMUpycTJ3WV9hN0VoOE1jeDVtamhWdEVpZ3ptelAxcGlwYmE4YnYxWTFMUGxaNUNaMDRUdWJZX28yWmliWmJaTndqdjlxcUx3Y191MmVtM1N1SFd3UQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "28. Nov 2026"
         }
@@ -78,11 +102,17 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Das Bundesschulzentrum Hartberg erfährt weitere Verzögerungen bei seiner anstehenden Sanierung. Die Baumaßnahme an dieser wichtigen Bildungsinfrastruktur in der Steiermark kommt damit nicht wie geplant voran.",
+      "summary": "Die Sanierung des Bundesschulzentrums Hartberg erfährt erneute Verzögerungen bei ihrer Umsetzung. Der zweite Titel bezieht sich auf Landwirtschaftspolitik und nicht auf Hochbau oder Baukultur, weshalb er für diese Zusammenfassung nicht relevant ist.",
       "items": [
         {
           "title": "Die Sanierung des Bundesschulzentrums Hartberg verzögert sich weiter - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3lfU1BaalFpTGx1VVY4RExzVDVzbk0zZFpQZ01lcW94T0s0UVNza1ZvZ0FOSnNsT3lnWVRURGJPOEhraEZoWUh2RjZiZFlEQldiVU1GVTVHMXRnNTZHaVhoUVBVX08ybFJxamtDMnh3TzhsNXV1ajFNSDBySU55OHlMUEZhSC10eFZzNEtqOHRxMDh0QUVXeWNLSzUzMUZpWDIyRXlWcHZwd2lfX1BV?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "27. Nov 2026"
+        },
+        {
+          "title": "Landwirtschaft: Steiermark will beim Bio-Schwein zulegen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM3emp0UHIwTVlqX0dNUmFUcUJkZGNSWVhPcGFTc1VRQlZXTVMtaXY5ejdtSnctTU54N3k1eFpHUWNoUFpMLVJfZ29OeVNrUVE3UUdzdU5YVkxpbzVadnZVMDM0Y3QycXN3Z3VYbHM5LWtKVl8xTVlZWUtPT3ZrVkpEWWVxMHpGT0xlUFI3RTNBNnlpMldoRWpaZEZ6U0l1SjdV?oc=5",
           "source": "Kleine Zeitung",
           "date": "27. Nov 2026"
         }
@@ -92,8 +122,15 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
-      "items": []
+      "summary": "Anrainer in Graz protestieren gegen drohende Enteignungsmaßnahmen, die vermutlich im Zusammenhang mit einem Verkehrs- oder Infrastrukturprojekt stehen. Die Proteste deuten auf Konflikte zwischen behördlichen Genehmigungsverfahren und den Eigentumsrechten betroffener Bürger hin.",
+      "items": [
+        {
+          "title": "Aufregung in Graz - Anrainer protestieren gegen drohende Enteignung - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBmNkFWVnBqZ29ZUlhQSnJoMy11RnpBeXE4ZmVFQWFBTmtZVzZockVkY09ReFczNzZkbGVlQlJQN0dRUQ?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "2. Dec 2026"
+        }
+      ]
     }
   }
 }
