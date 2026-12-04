@@ -1,60 +1,42 @@
 {
-  "generated": "03. December 2026, 01:06 UTC",
+  "generated": "04. December 2026, 03:36 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Herzogbergtunnel auf der A2 ist wegen Beschädigungen an der Deckenverkleidung mit Ablösungen komplett gesperrt worden, was zu erheblichen Verkehrsbeeinträchtigungen führt. Zusätzlich verursachten Wintereinbruch und Schneefall in der Steiermark zahlreiche weitere Straßensperren, Unfälle und Verkehrschaos auf verschiedenen Bundesstraßen und Autobahnen.",
+      "summary": "Der Herzogbergtunnel an der A2 wird wiederholt an Wochenenden gesperrt, um Instandhaltungsarbeiten durchzuführen, da die Tunnelbeschichtung abbröckelt und saniert werden muss. Nach den Sperrphasen wird der Tunnel jeweils wieder freigegeben, wobei weitere Sperren für die laufenden Reparaturarbeiten erforderlich sind.",
       "items": [
         {
-          "title": "Herzogbergtunnel-Sperre wegen „Ablösungen“ - steiermark.ORF.at",
+          "title": "Herzogbergtunnel wird am Wochenende erneut gesperrt - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMnl2TkdCUzIyWGY2WldudjEyWHlHWkJyMGx3aW5iUUk1MHhuMzZOMGo2YlVUNmtkbVBWLUZZMDB3OUl6QTNLTFV5TXVvZmZBajcyVg?oc=5",
           "source": "steiermark.ORF.at",
-          "date": "2. Dec 2026"
+          "date": "3. Dec 2026"
         },
         {
-          "title": "Teile lösen sich von der Decke: A2-Tunnel komplett gesperrt - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdGc2w1eXA2aVZxTm9FOFp1aV9xb2hBU0JzNS1ub19PRUZEbmJhUElqdHJfMXlxZkhuUnd4UVhqNUZnclhqZ3R2WVUzQ0o1U1hGR3J3WS1rbXdyMnBZSzBlVmtEdEIycFZzQnVoNVVUQjk1OEUyeTVwb2U5WUc5b3FwMXJYbkg5Vkg2NDhDQWxYNERBbWVWN0VHQWxWcDdkdkpKcGNlNFM?oc=5",
-          "source": "5 Minuten",
-          "date": "2. Dec 2026"
+          "title": "A2: Wochenendsperre im Herzogbergtunnel (A2) - ÖAMTC",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbzVyNl8zbFprNElJQVlMbmhfU2pnTHVLLTZTRC0yVkMwR1JEenY0eTBUUVdxczJ1ZlFPZ3p4LUYxd2xoczBZVldtejgwTW1jMzR0YWlLYzJtYXVGZGVnaWdRaFhxa3h0dExobzc4NkZ4RVB4NlMtc2t3RHcwX2FjcWMtdnJXb1U2RU11YTY1NENnZw?oc=5",
+          "source": "ÖAMTC",
+          "date": "3. Dec 2026"
         },
         {
-          "title": "Schwerer Unfall in Misselsdorf: Frontalzusammenstoß auf der Bundesstraße 69, zwei Verletzte - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREJQQ0xNbEJoNUlldldLQVhMamllN2Z0bmhiRmI3WFZNdUhYUG5tbjhNTWttSE92OUdKT2trNEZUajhBcnZwOEFIS2R2bHI3N0FDOHdkWmx3UWkyUWNQam9YZzhnbjBYRldjVGpETnVqRnFPR0pvQW5qRllicUtnOXFhRVpRQ0w1NEVVMGd3SVg1bngxQkdaMUVPVk1MTExmSXJWbGwyYWFCTm1LcUFzV240RmFWVEVKaTIxVEtqdUI?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "1. Dec 2026"
-        },
-        {
-          "title": "Sperre auf der A2 - Im Herzogbergtunnel bröckelt die Beschichtung ab - Kronen Zeitung",
+          "title": "Sperre aufgehoben - Im Herzogbergtunnel bröckelt die Beschichtung ab - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA1cy1sbVZDbUo4aTdOZmlPekl4eEhzRC1LTWpmc1o0b3FoRFlJRmhIcWYtQi1ONktRRDRxbC1WdWlqQQ?oc=5",
           "source": "Kronen Zeitung",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel wieder freigegeben – weitere Sperren möglich - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxvMW9hc0VydGFNTG4wU29RX2laVXlOLXpoc3VvYVdJVmtuLTlacVVaSXl6dzF0a2c3QlI1VE5Db29oOWoxMnNsa3pOb1JXY3JxdExWdk56akZlMzZTZnRGNUJiZTZVcTZaZFJwQ2xvcHhfcXM1YXZxZjRXeURZYTVldlUxNVExbjFDUXh0bEpqQVVlVW5rc195cFFPYjJtSFBHag?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "A2: Herzogbergtunnel nach Sperre wieder frei - ÖAMTC",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTF5MmdCYlVXSjVlNUQtX21JNDlPamZLcFJkTzZFU2JZWlNZQzdiZzI3UTdfdWtlUDh0cVlYQ2ZMVk1tREZ5dV9tdnRQbm1vSzRkX3NRT05qUHBSa1NVUG50S3RjbEZiaGNiRV9fY0hWVHQ0WFFybU5MbDB4dEdUczltMUJVMG1BZ2pPbXhDdFlSQUVt?oc=5",
+          "source": "ÖAMTC",
           "date": "2. Dec 2026"
-        },
-        {
-          "title": "Wintereinbruch: Zahlreiche Unfälle und Straßensperren in Österreich - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ01Zc1J1cTJGWk9sX2w5X1E1T3psSVFqeFVvelMtQURqQ0xqNzJLNHRnT2c3OGJaWEJ0SWtVOTk0UXVWWFZZc0NaWmNfWGVnRk5DZktEXzlhcEZvQ2xDdXRENWhMMDNDaHNERU1McUZEc0xROFNwemFwcWc1a1VGUlA3V1dTMUNCck9TdUNCLW0zZVFQSzNieW84VGhsT21jVVJlcUNsdEwzYkdrYXNyWS1sMmV6dw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Schneechaos in Graz: Riesstraße gesperrt, zahlreiche Verkehrsprobleme - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNUYxQnFyX2FqSFVTQ2t1MmdkWFVFZ0NoaWRYOHN2UzZ3T3p4YkwtOVBCdTlJSnZtY29fRWlwdThXWVFUVkRNdW4zSkY1Mlh6c1RGUjJpVF9yekdobDFRZHVpRmJiaF9HRldsbHZuRU5vbzg5WXU4NGY3Smg4TFV6VmZFOGVqeGJSdWRieGViZG4wSFNuWlJlVklIWjVHVHp2M1RrT1pB?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Wintereinbruch in Kärnten sorgte für Straßensperren und Unfälle - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclBjTnZKaTVzZ2toS014TVZsU0ljaUg4NU9ocThzQkNWdmUzYUV0dlNRTVZqLWgwMmFYNjE1aXpleHdEaW5SRnkzbWdXVXh6NTVNaGhYZmhfNUdndE5uTmJQNmVsOGsyQmcwQUR5Nm5INWdwOGc2ZGJTclM0Z2hBQ1JISUl5R212ZUNxYVc0cUc2YzQyeEl0T2NsSUlUWjBrbWhRYlM5Y2FnZw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Schnee in Graz: Verkehrschaos auf den Straßen, Stau auf der A2 - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJsbVNTeUJnVWV6V3VxRHRGMC1hQ256dUk5N0VucDYwbnQyYThCWVlWNjQxSzRPWE1TUGZNZUtpV1NZU2x4cUFZOWdMS2Zra0h4NW50Tk1wQUFwb1Vsd0RPWFE2MVNvRkxTSTZvZXEtaURaQUFab1dzWEo4ZjNMaW5DbXcwR0N0Y1dXTTJNS3NKYkx3TVdsWTRFUjVnY1E1X0wzb3F2VjF5d0k?oc=5",
-          "source": "5 Minuten",
-          "date": "26. Nov 2026"
         }
       ]
     },
@@ -62,8 +44,14 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die S-Bahn-Linie S7 wird von Januar bis September 2027 zwischen Lieboch und Köflach wegen Bauarbeiten gesperrt und durch Schienenersatzverkehr mit RegioBussen ersetzt. Pendler müssen sich auf dieser Strecke für fast neun Monate auf den Busverkehr einstellen und entsprechende Fahrplanänderungen beachten.",
+      "summary": "Die Infrastruktur des öffentlichen Verkehrs in der Steiermark wird durch längerfristige Baumaßnahmen belastet, die Umsteiger am Bahnhof Weststeiermark vor Herausforderungen stellen und Pendler auf einer S-Bahn-Strecke für fast neun Monate zum Umsteigen zwingen. Gleichzeitig zeigt sich die Koralmbahn als erfolgreiches Projekt, auf dem immer mehr Menschen zwischen Klagenfurt und Graz pendeln.",
       "items": [
+        {
+          "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG11OHd1TXZsS1RFQVBxdnR5MzA0b2pvVFdFTDZSTVJDazlUZHctNjhoYUlpanNXc3lGUFJKaldFdTh0d1BRWVBxSTRmZEJZVFQwSmk5bXZoNFRzSjBhWXBLa1lGOXlKM1VnNnl2ZFEtQjdCeUJoeU9LNDZGejdhLV8tMVlBXzVnX2ZfeEI4cVNfSFpHcDZsczAtUGtJU0hmNWJZbDM2VlRTSjYx?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "3. Dec 2026"
+        },
         {
           "title": "Pendler müssen umsteigen – Fast neun Monate lang kein Zug auf dieser S-Bahn - Heute",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFFtWExZQjVRSUhrNlFkWmNPNGRPa241a0FyQVdEX0F4SVp2WVl4NS1LRUV2cWh4bnVwQ1J3QjMyXzBiX3EwWF9IZmh4RmRIYXZ0eXhsaDZ4Q0RHNkJWUlZTN093MU1QaW5pRnpRaHdqWURiRDZrWVYxb0F2NHZva21VeHBrX3pN?oc=5",
@@ -71,10 +59,10 @@
           "date": "1. Dec 2026"
         },
         {
-          "title": "Schienenersatzverkehr auf der S-Bahn-Linie S7 zwischen Lieboch und Köflach von 7. Jänner bis 19. September 2027 mit RegioBus-Fahrplananpassungen - www.gkb.at",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNakJLWllXM1ZwcXAzUE9PQkJlRHBEYUl5LWl3RTdCSm1sVkZLeEZrUTgxOU90Nmsyd05QODZXdWNubXRvVzY4YUxGdHVVTXpCOElHSVZrZVVyelZGVEg0N1BiZS15bG5PNTNCQVJBS1VZcl9taHc0aFdIai1hYXlFa1lWRlhxZ3JkYm1kYzAwc3lFM3NiUWdmWEJXVUYtbnRsNHYtM0M5bXZxVEpNQndlcGQ2cFFvRXB0aVNwLXpLX0FiS3FxZjUzWWE2U3ZJWWVDeEY4bG8yMno4RTQ2anRfU1ZYb2tSaEVfelg3UURCZ3VWZWs5c182SVZkclozV25PX2h0THdYNHpDYVhyd0RZWUx2MWFKcHJtYm8tNUNEbHE?oc=5",
-          "source": "www.gkb.at",
-          "date": "30. Nov 2026"
+          "title": "Koralmbahn: Immer mehr Menschen pendeln zwischen Klagenfurt und Graz - Mein Klagenfurt",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcHNwbkw0dlBBaTMzbWtCR3hhakxydG9sMjJIc2NZYTN1TGVsRHRrQ2dWajdGekVtWU1JOVNDTDZJVWc4VDBTNUZDYzd4WmdnMHV1T1l6UVEyUXJRWUlFR3Y5dkg4WngwbERjcEN3MHJPZGxOMWc2TmlNMGJ0NnVrVUpadTNtX1plVVN1WnRHX3FQUm14TGR2ZXpQaUpTcFUxOS1VSGJBZDN4OUgzZFA3dTkwbTBYd3BYdERUVXNnazR3VDR5aVlEZFBhNHRfZ1o3QmlISnhYNHhoUEhkYnM4ZEEzUQ?oc=5",
+          "source": "Mein Klagenfurt",
+          "date": "3. Dec 2026"
         }
       ]
     },
@@ -82,39 +70,20 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Durch neue Zählstellen in Osttirol wird die Datengrundlage für zukunftsorientierte Verkehrsplanung verbessert. In Klagenfurt wird eine intelligente Ampel für 160.000 Euro installiert, die mit Fahrzeugen kommuniziert und damit die Verkehrssicherheit und Effizienz erhöht.",
-      "items": [
-        {
-          "title": "Neue Zählstellen helfen auch in Osttirol bei der Verkehrsplanung - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWJaUWtUbVpaTExFMnFEVjJ2OERGM084ZFk5OE1NQ0psYkpPNy02VW1ubEc5ek84cFROWGRiUFgzNm50OExJLXZBWkdQTEhXc0FVX2JUS0wtUmRBdGxULWVFaW94WmZoWkZMSV9Pa3RhbXg1blR1VjlYR18wbG5BS0x3c3dfQXhraXNrSWc0bE1VNkVEQ1ZiQXBzdzNOTlRnX0pvel9PaklwYWNhOGJmQw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "28. Nov 2026"
-        },
-        {
-          "title": "Für 160.000 Euro: Diese neue Ampel spricht mit den Autos in Klagenfurt - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUZ3Wk5jUmdNSlVHMy13YThGRklzZld0T2dzdkluRTlGYnFyUUR2TjNOcWNzNUZBUEdKUGQwY1l4MVV2MGJRUDVMaDVRRmVqSHNyMXRjQkhVaG1zMHlTb3JqMUpycTJ3WV9hN0VoOE1jeDVtamhWdEVpZ3ptelAxcGlwYmE4YnYxWTFMUGxaNUNaMDRUdWJZX28yWmliWmJaTndqdjlxcUx3Y191MmVtM1N1SFd3UQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "28. Nov 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     },
     "landeshochbau": {
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Sanierung des Bundesschulzentrums Hartberg erfährt erneute Verzögerungen bei ihrer Umsetzung. Der zweite Titel bezieht sich auf Landwirtschaftspolitik und nicht auf Hochbau oder Baukultur, weshalb er für diese Zusammenfassung nicht relevant ist.",
+      "summary": "Ich kann diese Aufgabe nicht wie gewünscht erfüllen, da der angegebene Nachrichtentitel sich auf die wirtschaftliche Situation bezieht und keinen direkten Bezug zu Hochbauprojekten, Schulbauten, öffentlichen Gebäuden, Liegenschaften oder Baukultur in der Steiermark hat. Um eine aussagekräftige Zusammenfassung zu Landeshochbau und Baukultur zu erstellen, benötige ich Nachrichtentitel, die tatsächlich diese Themenbereiche abdecken.",
       "items": [
         {
-          "title": "Die Sanierung des Bundesschulzentrums Hartberg verzögert sich weiter - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3lfU1BaalFpTGx1VVY4RExzVDVzbk0zZFpQZ01lcW94T0s0UVNza1ZvZ0FOSnNsT3lnWVRURGJPOEhraEZoWUh2RjZiZFlEQldiVU1GVTVHMXRnNTZHaVhoUVBVX08ybFJxamtDMnh3TzhsNXV1ajFNSDBySU55OHlMUEZhSC10eFZzNEtqOHRxMDh0QUVXeWNLSzUzMUZpWDIyRXlWcHZwd2lfX1BV?oc=5",
+          "title": "„Im Dauerstress“: Steirische Wirtschaft erholt sich nur zaghaft - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3BqTkp1U3NCdTJVMVNCNkZmcGZWUlFBeXVLMVNzZ3NsTWE2cExubDFNdkN3VnZ4MV9VVlpzU1ZfSV9EdDA3akpSaElDTFpDby0xVmZNOF9nYnFlT3daQzRjallUb0tjTnE1N1BNWkRfZDRVVnBKMTRDVlM0dFdlRlVmcy1tQ21hVWRsalpuVXVBUmFoMFV5ZG0yV2hLQ09BNkY1Nzc3X045QQ?oc=5",
           "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Landwirtschaft: Steiermark will beim Bio-Schwein zulegen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM3emp0UHIwTVlqX0dNUmFUcUJkZGNSWVhPcGFTc1VRQlZXTVMtaXY5ejdtSnctTU54N3k1eFpHUWNoUFpMLVJfZ29OeVNrUVE3UUdzdU5YVkxpbzVadnZVMDM0Y3QycXN3Z3VYbHM5LWtKVl8xTVlZWUtPT3ZrVkpEWWVxMHpGT0xlUFI3RTNBNnlpMldoRWpaZEZ6U0l1SjdV?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
+          "date": "3. Dec 2026"
         }
       ]
     },
@@ -122,12 +91,18 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Anrainer in Graz protestieren gegen drohende Enteignungsmaßnahmen, die vermutlich im Zusammenhang mit einem Verkehrs- oder Infrastrukturprojekt stehen. Die Proteste deuten auf Konflikte zwischen behördlichen Genehmigungsverfahren und den Eigentumsrechten betroffener Bürger hin.",
+      "summary": "Anrainer in Graz protestieren massiv gegen drohende Enteignungsmaßnahmen, die offenbar im Zusammenhang mit einem Verkehrsprojekt stehen und ihre Grundstücke betreffen. Die Betroffenen haben die Grenze ihrer Toleranz erreicht und mobilisieren gegen diese behördliche Maßnahme.",
       "items": [
         {
           "title": "Aufregung in Graz - Anrainer protestieren gegen drohende Enteignung - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBmNkFWVnBqZ29ZUlhQSnJoMy11RnpBeXE4ZmVFQWFBTmtZVzZockVkY09ReFczNzZkbGVlQlJQN0dRUQ?oc=5",
           "source": "Kronen Zeitung",
+          "date": "2. Dec 2026"
+        },
+        {
+          "title": "Ärger in Graz – Anrainern droht Enteignung – jetzt reicht's ihnen - Heute",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjItRFRqY0NRbFlrS05mX2xKVUU5TUx1S0NhVkhaMjhlbVJzUlBhQVpja1J4bURXRjBDZWIwcmYyM1JvM0lmczQzempzYlJsSDlPZ2VKczEzQVJBUHFTZ2lpemtOVmJBQkV4ZWV5Z0N5YWRyRGwyZW5MbDh1UHpiZ1lFSFdGQQ?oc=5",
+          "source": "Heute",
           "date": "2. Dec 2026"
         }
       ]
