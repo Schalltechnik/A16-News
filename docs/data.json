@@ -1,18 +1,36 @@
 {
-  "generated": "06. December 2026, 10:57 UTC",
+  "generated": "07. December 2026, 12:11 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Herzogbergtunnel an der A2 war wiederholt am Wochenende gesperrt, wobei ein Pkw-Brand im Tunnel einen Einsatz der Feuerwehr erforderlich machte. Nach den durchgeführten Sperrmaßnahmen wurde der Tunnel wieder für den Verkehr freigegeben.",
+      "summary": "Der Herzogbergtunnel an der A2 war wiederholt Gegenstand von Sperrungen und Instandhaltungsmaßnahmen, wobei es auch zu einem Fahrzeugbrand im Tunnel kam. Ein Baukartell wurde mit einer Rekordbuße von 146 Millionen Euro belegt, während im Straßenverkehr der Steiermark weiterhin Sicherheitsrisiken für Fußgänger bestehen.",
       "items": [
+        {
+          "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3b2ZEUXF2b2xaM3JFUHRsX2pyel9hLU9CRXdQQURXVXVjMUo1c3l2RklRY0YxQXNJbHhJTkRDcU1tZ1dhd2I0T1hzUEN3bnBvU0Y4Rw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "7. Dec 2026"
+        },
         {
           "title": "Buschenschank Schweiger vlg. Trinkaus • Wein - Outdooractive",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS29KM0RyZXBwWUNjb2l0V1dkZjVldng1TDUxRktLLWs5T1BXaFFLemNsS2d4UW5QUDh2b3I1Y0FlSFhUblktYnRZYXg4bzNMUzJhaHppRXNFcEdBcGlJMXd4MDdSam14SXhFLU5oZjdBYjJuUmNBNEl1My1QMkMwNWxlNGhHeWtsZDhKSnhQOHpCZ0hua1dKMFNyTm8yT0hSckh6MFhEdmxEUQ?oc=5",
           "source": "Outdooractive",
           "date": "3. Dec 2026"
+        },
+        {
+          "title": "Baukartell: Rekordbuße von 146 Millionen Euro rechtskräftig - a3BAU",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjVHdENDVmkyUG9VajBiUld5MklYLU5HWFpqZG1GY2p5R1Zwa3g3N3p2ZHZXVDh1V3RpZE1oSzlfeml5Yk1JMldjR1ZhWG9uLTA2ajdVckpYdWxZcnhBWURINk1SRWlvdUdvbS1jUFhmLVN0VS13LUJvVGJQUTFmMk9OSQ?oc=5",
+          "source": "a3BAU",
+          "date": "7. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel wieder geöffnet - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMEt2dnliMG84MkN2WHM5RENwWVZVR2dPcWROSzN2eDVqWmk5VnhmcDM3V3pjem9pNHNvQUZUZ19Ea3htaDFYQjNjMV90SDdqT0FjXw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "7. Dec 2026"
         },
         {
           "title": "Einsatz in Steiermark - Feuer im Tunnel: Pkw stand in Flammen - Kronen Zeitung",
@@ -21,15 +39,15 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Herzogbergtunnel wird am Wochenende erneut gesperrt - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMnl2TkdCUzIyWGY2WldudjEyWHlHWkJyMGx3aW5iUUk1MHhuMzZOMGo2YlVUNmtkbVBWLUZZMDB3OUl6QTNLTFV5TXVvZmZBajcyVg?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "3. Dec 2026"
-        },
-        {
           "title": "A2: Wochenendsperre im Herzogbergtunnel (A2) - ÖAMTC",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbzVyNl8zbFprNElJQVlMbmhfU2pnTHVLLTZTRC0yVkMwR1JEenY0eTBUUVdxczJ1ZlFPZ3p4LUYxd2xoczBZVldtejgwTW1jMzR0YWlLYzJtYXVGZGVnaWdRaFhxa3h0dExobzc4NkZ4RVB4NlMtc2t3RHcwX2FjcWMtdnJXb1U2RU11YTY1NENnZw?oc=5",
           "source": "ÖAMTC",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel wird am Wochenende erneut gesperrt - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMnl2TkdCUzIyWGY2WldudjEyWHlHWkJyMGx3aW5iUUk1MHhuMzZOMGo2YlVUNmtkbVBWLUZZMDB3OUl6QTNLTFV5TXVvZmZBajcyVg?oc=5",
+          "source": "steiermark.ORF.at",
           "date": "3. Dec 2026"
         },
         {
@@ -37,18 +55,6 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxvMW9hc0VydGFNTG4wU29RX2laVXlOLXpoc3VvYVdJVmtuLTlacVVaSXl6dzF0a2c3QlI1VE5Db29oOWoxMnNsa3pOb1JXY3JxdExWdk56akZlMzZTZnRGNUJiZTZVcTZaZFJwQ2xvcHhfcXM1YXZxZjRXeURZYTVldlUxNVExbjFDUXh0bEpqQVVlVW5rc195cFFPYjJtSFBHag?oc=5",
           "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
-        },
-        {
-          "title": "Herzogbergtunnel wird erneut gesperrt - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMEt2dnliMG84MkN2WHM5RENwWVZVR2dPcWROSzN2eDVqWmk5VnhmcDM3V3pjem9pNHNvQUZUZ19Ea3htaDFYQjNjMV90SDdqT0FjXw?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "5. Dec 2026"
-        },
-        {
-          "title": "A2: Herzogbergtunnel nach Sperre wieder frei - ÖAMTC",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTF5MmdCYlVXSjVlNUQtX21JNDlPamZLcFJkTzZFU2JZWlNZQzdiZzI3UTdfdWtlUDh0cVlYQ2ZMVk1tREZ5dV9tdnRQbm1vSzRkX3NRT05qUHBSa1NVUG50S3RjbEZiaGNiRV9fY0hWVHQ0WFFybU5MbDB4dEdUczltMUJVMG1BZ2pPbXhDdFlSQUVt?oc=5",
-          "source": "ÖAMTC",
-          "date": "2. Dec 2026"
         }
       ]
     },
@@ -56,7 +62,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Steiermark kämpft mit erheblichen Herausforderungen im Schienenverkehr, da die S-Bahn-Linie S7 zwischen Lieboch und Köflach von Januar bis September 2027 durch Schienenersatzverkehr mit Bussen ersetzt werden muss und Pendler an mehreren Bahnhöfen mit langen Umsteigezeiten rechnen müssen. Positiv ist hingegen die Wiederaufnahme der Frühverbindung von Graz nach Leoben, die Pendlern wieder mehr Flexibilität bietet.",
+      "summary": "Die Infrastruktur der steirischen S-Bahn ist durch längerfristige Sperrungen und Umleitungen belastet, die Pendler zu Umsteigevorgängen zwingen und ihre Geduld auf die Probe stellen. Allerdings gibt es auch positive Entwicklungen wie die Wiederaufnahme von Frühverbindungen, die das Angebot für Berufstätige zwischen Graz und Leoben verbessern.",
       "items": [
         {
           "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
@@ -71,12 +77,6 @@
           "date": "1. Dec 2026"
         },
         {
-          "title": "Schienenersatzverkehr auf der S-Bahn-Linie S7 zwischen Lieboch und Köflach von 7. Jänner bis 19. September 2027 mit RegioBus-Fahrplananpassungen - www.gkb.at",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNakJLWllXM1ZwcXAzUE9PQkJlRHBEYUl5LWl3RTdCSm1sVkZLeEZrUTgxOU90Nmsyd05QODZXdWNubXRvVzY4YUxGdHVVTXpCOElHSVZrZVVyelZGVEg0N1BiZS15bG5PNTNCQVJBS1VZcl9taHc0aFdIai1hYXlFa1lWRlhxZ3JkYm1kYzAwc3lFM3NiUWdmWEJXVUYtbnRsNHYtM0M5bXZxVEpNQndlcGQ2cFFvRXB0aVNwLXpLX0FiS3FxZjUzWWE2U3ZJWWVDeEY4bG8yMno4RTQ2anRfU1ZYb2tSaEVfelg3UURCZ3VWZWs5c182SVZkclozV25PX2h0THdYNHpDYVhyd0RZWUx2MWFKcHJtYm8tNUNEbHE?oc=5",
-          "source": "www.gkb.at",
-          "date": "30. Nov 2026"
-        },
-        {
           "title": "Frühverbindung zurück: Morgenzug von Graz nach Leoben fährt wieder - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemZFMjFQUTR0Q0l4LVVfdHV2X3dRR2RkSHExMFBrdjlmWUtTMlpJSVUxLXVzMDVDTmhJamExQmZZUXNFMllmQ0xGY3NZRW1JQlNLbXVXVlhScEJNTGJsaHlvaTFkUzRQYUZoT0xIaDF2Y0F2TDM4bThSNGszQnNSZ1RkZlJ5RFFobU13X2Z3cWpuREkzSUxUbUNsdTM?oc=5",
           "source": "MeinBezirk.at",
@@ -88,13 +88,25 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Infrastruktur am Bahnhof Weststeiermark weist erhebliche Mängel bei der Gestaltung von Umsteigebeziehungen auf, die für Fahrgäste zu Frustration und Sicherheitsrisiken führen. Eine verbesserte Verkehrsplanung mit besseren Fuß- und Radwegverbindungen sowie klarer Beschilderung wäre notwendig, um die nachhaltige Mobilität in der Region zu fördern und die Verkehrssicherheit zu erhöhen.",
+      "summary": "Die Verkehrssicherheit in der Steiermark wird durch mangelnde Infrastruktur an Bahnhöfen, unzureichende Sichtbarkeit von Fußgängern und rücksichtsloses Verhalten von Autofahrern gefährdet. Zur Verbesserung der Mobilität und Sicherheit sind daher bessere Umsteigeverbindungen, erhöhte Sichtbarkeit im Straßenverkehr und konsequente Kontrollen notwendig.",
       "items": [
         {
           "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG11OHd1TXZsS1RFQVBxdnR5MzA0b2pvVFdFTDZSTVJDazlUZHctNjhoYUlpanNXc3lGUFJKaldFdTh0d1BRWVBxSTRmZEJZVFQwSmk5bXZoNFRzSjBhWXBLa1lGOXlKM1VnNnl2ZFEtQjdCeUJoeU9LNDZGejdhLV8tMVlBXzVnX2ZfeEI4cVNfSFpHcDZsczAtUGtJU0hmNWJZbDM2VlRTSjYx?oc=5",
           "source": "Kleine Zeitung",
           "date": "3. Dec 2026"
+        },
+        {
+          "title": "Helle Kleidung schützt Fußgänger - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zZ1NLeHNPU21WNWtaVHhOVlAtdnVmbG5yMUxWS2oxNmY5ZVNXdVRmYXRSSjNLdkJEZGlLcWNUc19FcDE3aExsOENNTzlaVHRudF9FNw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "6. Dec 2026"
+        },
+        {
+          "title": "Mit 223 km/h über die Autobahn: Steirische Polizei stellte Raser - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVExJNTJxcEFHRW54RE15LXNyZXZra3FfRThBY3Q1bS1zZUpuOFEtcVRfQlF1QTRvRF9GSzg1SF9HenAtN2VlZndYRWJySUpXZXozMGZIaEdMbXBnUHZBdXFzWHFIN2lLMjVzMnFCS01OMDU5RE1HN1F2WXIyM1dzc0llMTBRMUh4M1B4ZzduTDdUMGJ0UmtCMDdPbVVtYWlTYWdJZm1HM2wwQXE5QVRR?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
         }
       ]
     },
@@ -102,7 +114,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Ich kann diese Aufgabe leider nicht erfüllen, da Sie nur einen Nachrichtentitel bereitgestellt haben, der sich zudem auf die wirtschaftliche Situation bezieht und nicht auf Landeshochbau, Schulbauten, öffentliche Gebäude oder Baukultur in der Steiermark. Um eine aussagekräftige Zusammenfassung zu erstellen, benötige ich mehrere relevante Nachrichtentitel zu Hochbauprojekten oder baukulturellen Themen in der Steiermark.",
+      "summary": "Ich kann diese Aufgabe leider nicht erfüllen, da Sie nur einen Nachrichtentitel bereitgestellt haben, der sich zudem nicht auf Landeshochbau, Schulbauten, öffentliche Gebäude oder Baukultur bezieht, sondern auf die allgemeine wirtschaftliche Situation in der Steiermark. Um eine aussagekräftige Zusammenfassung zu mehreren Hochbauprojekten zu erstellen, benötige ich relevante Nachrichtentitel zu diesem Themenbereich.",
       "items": [
         {
           "title": "„Im Dauerstress“: Steirische Wirtschaft erholt sich nur zaghaft - Kleine Zeitung",
@@ -116,7 +128,7 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Anrainer in Graz protestieren massiv gegen drohende Enteignungsmaßnahmen, die offenbar im Zusammenhang mit einem Verkehrsprojekt stehen und ihre Grundstücke betreffen. Die Betroffenen haben die Grenze ihrer Toleranz erreicht und mobilisieren gegen diese verwaltungsrechtliche Maßnahme der Behörden.",
+      "summary": "Anrainer in Graz protestieren massiv gegen drohende Enteignungsmaßnahmen, die offenbar im Zusammenhang mit einem Verkehrs- oder Infrastrukturprojekt stehen. Die betroffenen Grundeigentümer haben die Grenze ihrer Toleranz erreicht und mobilisieren gegen die geplanten behördlichen Maßnahmen.",
       "items": [
         {
           "title": "Aufregung in Graz - Anrainer protestieren gegen drohende Enteignung - Kronen Zeitung",
