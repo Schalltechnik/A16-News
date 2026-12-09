@@ -1,12 +1,12 @@
 {
-  "generated": "08. December 2026, 13:42 UTC",
+  "generated": "09. December 2026, 15:34 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Herzogbergtunnel an der A2 war aufgrund von Beschädigungen an der Beschichtung mehrfach gesperrt und wurde inzwischen wiedereröffnet. Ein steirisches Baukartell führte zu Manipulationen bei mehreren Straßenbauprojekten und resultierte in einer rechtskräftigen Rekordbuße von 146 Millionen Euro.",
+      "summary": "Der Herzogbergtunnel an der A2 war aufgrund von Beschädigungen an der Beschichtung mehrfach gesperrt und wurde inzwischen wiedereröffnet. Ein steirisches Baukartell führte zu Manipulationen bei mehreren Straßenbauprojekten, wofür eine Rekordbuße von 146 Millionen Euro verhängt wurde.",
       "items": [
         {
           "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
@@ -62,8 +62,14 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Umstiegssituation am Bahnhof Weststeiermark stellt Fahrgäste vor Herausforderungen, während die Wiederaufnahme der Frühverbindung zwischen Graz und Leoben eine Verbesserung des Angebots für Pendler darstellt. Insgesamt zeigen diese Entwicklungen sowohl bestehende Probleme im steirischen Bahnverkehr als auch erste Schritte zu dessen Optimierung.",
+      "summary": "Die Koralmbahn verzeichnet nach einem Jahr Betrieb Verbesserungen mit mehr Verbindungen, muss aber mit geplanten Streckensperrungen rechnen, während gleichzeitig eine beliebte Frühverbindung zwischen Graz und Leoben wiederhergestellt wurde. Allerdings zeigen sich bei Umsteigeverbindungen am Bahnhof Weststeiermark noch Herausforderungen, die Fahrgäste Geduld erfordern.",
       "items": [
+        {
+          "title": "Ein Jahr Koralmbahn: Neuer Fahrplan bringt mehr Verbindungen, Streckensperren geplant - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0luTVBnY1NIRnRMUDM2MXBqaGZVc2xyY3JIeFl6WkNna3JncklKVTR1QzZGNHVYa2hkd3h6VExqa1o1NVlSRkNIZGRvUml1RWd2RGY2S1NpSW9aWFBKbWtKVjRPN1BsNU5QT2FOaEVQWDR6WldMcmpscjJ4dmMzRGVwWFh4a1JMb3I2UVh1aHVCbFNCak00YS1oZHNGYUtEQ1JJTjVqNldOOFhHVGF0bFRCdWlWUWlsb3MtRkdNVQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "9. Dec 2026"
+        },
         {
           "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG11OHd1TXZsS1RFQVBxdnR5MzA0b2pvVFdFTDZSTVJDazlUZHctNjhoYUlpanNXc3lGUFJKaldFdTh0d1BRWVBxSTRmZEJZVFQwSmk5bXZoNFRzSjBhWXBLa1lGOXlKM1VnNnl2ZFEtQjdCeUJoeU9LNDZGejdhLV8tMVlBXzVnX2ZfeEI4cVNfSFpHcDZsczAtUGtJU0hmNWJZbDM2VlRTSjYx?oc=5",
@@ -75,6 +81,12 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemZFMjFQUTR0Q0l4LVVfdHV2X3dRR2RkSHExMFBrdjlmWUtTMlpJSVUxLXVzMDVDTmhJamExQmZZUXNFMllmQ0xGY3NZRW1JQlNLbXVXVlhScEJNTGJsaHlvaTFkUzRQYUZoT0xIaDF2Y0F2TDM4bThSNGszQnNSZ1RkZlJ5RFFobU13X2Z3cWpuREkzSUxUbUNsdTM?oc=5",
           "source": "MeinBezirk.at",
           "date": "4. Dec 2026"
+        },
+        {
+          "title": "Mikro-ÖV-Ausbau in Kärnten schreitet stetig voran - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnlxTGNwMWVLbzFNaE9oWU1scmZGLW9jTXlveWpNSktORjk2Wk11WnA5Z2loYk5pUHNsbHU1aC1WamVrVnpZWlk2WnQ4YTBPM05TLWt6NGVnQkNlWHB4eWdIeXJiejZabEJsY0x2X3RvSnVYcDQ1NHVneGlITENid3RhWXptY3hi?oc=5",
+          "source": "5 Minuten",
+          "date": "5. Dec 2026"
         }
       ]
     },
@@ -82,7 +94,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Verkehrssicherheit für Fußgänger in der Steiermark wird durch mangelnde Sichtbarkeit in den Wintermonaten erheblich gefährdet, weshalb helle Kleidung und bessere Beleuchtung essentiell sind. Gleichzeitig zeigen Probleme bei der Umsteigesituation am Bahnhof Weststeiermark, dass die Infrastruktur für nachhaltige Mobilität und die Vernetzung von Verkehrsmitteln noch erhebliche Verbesserungen benötigt.",
+      "summary": "Die Verkehrssicherheit für Fußgänger in der Steiermark wird durch mangelnde Sichtbarkeit in der dunklen Jahreszeit erheblich gefährdet, weshalb helle Kleidung und bessere Infrastruktur essentiell sind. Gleichzeitig zeigen erfolgreiche Mobilitätsinitiativen wie die Mobilitätswoche und verbesserte Umsteigeverbindungen an Bahnhöfen, dass nachhaltige Verkehrsplanung in der Region voranschreitet.",
       "items": [
         {
           "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
@@ -107,6 +119,12 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tX294Z1RMZ2xNYnY1NmhTUzJjWGZYU1Y0ajY1VFdoQUpvU1RUNmZ5LTNkemY5aEJ4NERhMzRQQUhXZ2FKYnVuVXZsdFpzYnE3a01jbkFFNFp1WFFQaGhUa2N2WXVXWUZrZjJXS0FfVQ?oc=5",
           "source": "ORF ON",
           "date": "7. Dec 2026"
+        },
+        {
+          "title": "Mobilitätswoche 2026: Wein- und Thermenland Südoststeiermark zum dritten Mal Preisträger - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWR1Q3Jfd2FfdVl3SkJNaVg5TFZyTjFSZ1BRaktBVGxPOUllNElidWNYSmFKdnNmcGJVVmZzd2hBN2xpZmNPZHc3Wmdhc3g1a1RUOXBxY0tMOThsWjBBRFROU1ZHcnQxS0p2ejh4N1J1bTUzVU5wenhOQzN3NmhPSV9yT1R1R3VYX1JTODN2anBKRXFBYjF3d1VCY3R4UVVMQmlYQ1dXUm5kbkpNcEtyMjFmZ2VYOG9hS1p0WVlPMXVMbm95X1VGMy1haWgzZw?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "9. Dec 2026"
         }
       ]
     },
@@ -114,13 +132,19 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Im Zuge von Ermittlungen gegen ein Baukartell wurden Unregelmäßigkeiten bei der Vergabe von Straßenbauprojekten in der Steiermark aufgedeckt, die auf illegale Absprachen zwischen Baufirmen hindeuten. Die Affäre wirft Fragen zur Transparenz und Kontrolle bei öffentlichen Bauvorhaben in der Steiermark auf.",
+      "summary": "Die steirische Baubranche ist von Kartellbildung bei Straßenbauprojekten belastet, was auf systematische Absprachen unter Unternehmen hindeutet. Die wirtschaftliche Erholung in der Steiermark verläuft schleppend, was sich auch auf die Baukonjunktur und Investitionen in Hochbauprojekte auswirkt.",
       "items": [
         {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "7. Dec 2026"
+        },
+        {
+          "title": "„Im Dauerstress“: Steirische Wirtschaft erholt sich nur zaghaft - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3BqTkp1U3NCdTJVMVNCNkZmcGZWUlFBeXVLMVNzZ3NsTWE2cExubDFNdkN3VnZ4MV9VVlpzU1ZfSV9EdDA3akpSaElDTFpDby0xVmZNOF9nYnFlT3daQzRjallUb0tjTnE1N1BNWkRfZDRVVnBKMTRDVlM0dFdlRlVmcy1tQ21hVWRsalpuVXVBUmFoMFV5ZG0yV2hLQ09BNkY1Nzc3X045QQ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "3. Dec 2026"
         }
       ]
     },
@@ -128,21 +152,8 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Anrainer in Graz protestieren massiv gegen drohende Enteignungsmaßnahmen, die offenbar im Zusammenhang mit einem Verkehrsprojekt stehen und ihre Grundstücke betreffen. Die Betroffenen haben die Grenze ihrer Toleranz erreicht und mobilisieren gegen diese behördliche Maßnahme.",
-      "items": [
-        {
-          "title": "Aufregung in Graz - Anrainer protestieren gegen drohende Enteignung - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBmNkFWVnBqZ29ZUlhQSnJoMy11RnpBeXE4ZmVFQWFBTmtZVzZockVkY09ReFczNzZkbGVlQlJQN0dRUQ?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "2. Dec 2026"
-        },
-        {
-          "title": "Ärger in Graz – Anrainern droht Enteignung – jetzt reicht's ihnen - Heute",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjItRFRqY0NRbFlrS05mX2xKVUU5TUx1S0NhVkhaMjhlbVJzUlBhQVpja1J4bURXRjBDZWIwcmYyM1JvM0lmczQzempzYlJsSDlPZ2VKczEzQVJBUHFTZ2lpemtOVmJBQkV4ZWV5Z0N5YWRyRGwyZW5MbDh1UHpiZ1lFSFdGQQ?oc=5",
-          "source": "Heute",
-          "date": "2. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     }
   }
 }
