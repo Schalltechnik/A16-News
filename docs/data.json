@@ -1,12 +1,12 @@
 {
-  "generated": "09. December 2026, 15:34 UTC",
+  "generated": "10. December 2026, 17:20 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Der Herzogbergtunnel an der A2 war aufgrund von Beschädigungen an der Beschichtung mehrfach gesperrt und wurde inzwischen wiedereröffnet. Ein steirisches Baukartell führte zu Manipulationen bei mehreren Straßenbauprojekten, wofür eine Rekordbuße von 146 Millionen Euro verhängt wurde.",
+      "summary": "Die Straßeninfrastruktur der Steiermark wird durch schwerwiegende Sicherheitsprobleme im Fußgängerverkehr belastet, wie ein tödlicher Unfall zeigt. Gleichzeitig wurden bei mehreren steirischen Straßenbauprojekten illegale Kartellabsprachen aufgedeckt, die die Integrität von Ausschreibungen und Bauvorhaben gefährdet haben.",
       "items": [
         {
           "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
@@ -15,46 +15,10 @@
           "date": "7. Dec 2026"
         },
         {
-          "title": "Buschenschank Schweiger vlg. Trinkaus • Wein - Outdooractive",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS29KM0RyZXBwWUNjb2l0V1dkZjVldng1TDUxRktLLWs5T1BXaFFLemNsS2d4UW5QUDh2b3I1Y0FlSFhUblktYnRZYXg4bzNMUzJhaHppRXNFcEdBcGlJMXd4MDdSam14SXhFLU5oZjdBYjJuUmNBNEl1My1QMkMwNWxlNGhHeWtsZDhKSnhQOHpCZ0hua1dKMFNyTm8yT0hSckh6MFhEdmxEUQ?oc=5",
-          "source": "Outdooractive",
-          "date": "3. Dec 2026"
-        },
-        {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "7. Dec 2026"
-        },
-        {
-          "title": "Baukartell: Rekordbuße von 146 Millionen Euro rechtskräftig - a3BAU",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjVHdENDVmkyUG9VajBiUld5MklYLU5HWFpqZG1GY2p5R1Zwa3g3N3p2ZHZXVDh1V3RpZE1oSzlfeml5Yk1JMldjR1ZhWG9uLTA2ajdVckpYdWxZcnhBWURINk1SRWlvdUdvbS1jUFhmLVN0VS13LUJvVGJQUTFmMk9OSQ?oc=5",
-          "source": "a3BAU",
-          "date": "7. Dec 2026"
-        },
-        {
-          "title": "Herzogbergtunnel wieder geöffnet - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMEt2dnliMG84MkN2WHM5RENwWVZVR2dPcWROSzN2eDVqWmk5VnhmcDM3V3pjem9pNHNvQUZUZ19Ea3htaDFYQjNjMV90SDdqT0FjXw?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "7. Dec 2026"
-        },
-        {
-          "title": "A2: Wochenendsperre im Herzogbergtunnel (A2) - ÖAMTC",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbzVyNl8zbFprNElJQVlMbmhfU2pnTHVLLTZTRC0yVkMwR1JEenY0eTBUUVdxczJ1ZlFPZ3p4LUYxd2xoczBZVldtejgwTW1jMzR0YWlLYzJtYXVGZGVnaWdRaFhxa3h0dExobzc4NkZ4RVB4NlMtc2t3RHcwX2FjcWMtdnJXb1U2RU11YTY1NENnZw?oc=5",
-          "source": "ÖAMTC",
-          "date": "3. Dec 2026"
-        },
-        {
-          "title": "Herzogbergtunnel bleibt bis Sonntagnacht gesperrt - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxvMW9hc0VydGFNTG4wU29RX2laVXlOLXpoc3VvYVdJVmtuLTlacVVaSXl6dzF0a2c3QlI1VE5Db29oOWoxMnNsa3pOb1JXY3JxdExWdk56akZlMzZTZnRGNUJiZTZVcTZaZFJwQ2xvcHhfcXM1YXZxZjRXeURZYTVldlUxNVExbjFDUXh0bEpqQVVlVW5rc195cFFPYjJtSFBHag?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "5. Dec 2026"
-        },
-        {
-          "title": "Sperre aufgehoben - Im Herzogbergtunnel bröckelt die Beschichtung ab - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA1cy1sbVZDbUo4aTdOZmlPekl4eEhzRC1LTWpmc1o0b3FoRFlJRmhIcWYtQi1ONktRRDRxbC1WdWlqQQ?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "3. Dec 2026"
         }
       ]
     },
@@ -62,7 +26,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Koralmbahn verzeichnet nach einem Jahr Betrieb Verbesserungen mit mehr Verbindungen, muss aber mit geplanten Streckensperrungen rechnen, während gleichzeitig eine beliebte Frühverbindung zwischen Graz und Leoben wiederhergestellt wurde. Allerdings zeigen sich bei Umsteigeverbindungen am Bahnhof Weststeiermark noch Herausforderungen, die Fahrgäste Geduld erfordern.",
+      "summary": "Die Koralmbahn wird ein Jahr nach ihrer Eröffnung mit einem erweiterten Fahrplan und geplanten Streckensperrungen optimiert, während ab Dezember 2026 umfassende Änderungen im steirischen Bahnverkehr umgesetzt werden. Gleichzeitig kehrt die beliebte Frühverbindung zwischen Graz und Leoben zurück, die Pendlern wieder eine frühere Zugfahrt ermöglicht.",
       "items": [
         {
           "title": "Ein Jahr Koralmbahn: Neuer Fahrplan bringt mehr Verbindungen, Streckensperren geplant - MeinBezirk.at",
@@ -71,22 +35,16 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG11OHd1TXZsS1RFQVBxdnR5MzA0b2pvVFdFTDZSTVJDazlUZHctNjhoYUlpanNXc3lGUFJKaldFdTh0d1BRWVBxSTRmZEJZVFQwSmk5bXZoNFRzSjBhWXBLa1lGOXlKM1VnNnl2ZFEtQjdCeUJoeU9LNDZGejdhLV8tMVlBXzVnX2ZfeEI4cVNfSFpHcDZsczAtUGtJU0hmNWJZbDM2VlRTSjYx?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "3. Dec 2026"
+          "title": "Ab 13. Dezember 2026: Änderungen im Bahnverkehr in der Steiermark - Verbund Linie",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbThFdjN1RjJLYVlaU0RwMnRMZlhlSjVxTXBwSHJhYWlMWWhvRGp3SlZKMmpuN0JNaHZ3YjBCN3lJZU5LeDRqMEhKamdKYlF3aFREdGM4aktScUNNRFAxc290LTZ5UFN1N0I3Znh4LXhkRTVLVEZhZ2t1VWMtWkxDNTh2UndiYjFyQmgyMHJhRmRnLUZXcElOYzdOYXRFdHpOdks2VDQwTmRZVEE1UV8xZmktVXhHNG5SNU9GcHNTbzlwQnU3TlJBQWdR?oc=5",
+          "source": "Verbund Linie",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Frühverbindung zurück: Morgenzug von Graz nach Leoben fährt wieder - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemZFMjFQUTR0Q0l4LVVfdHV2X3dRR2RkSHExMFBrdjlmWUtTMlpJSVUxLXVzMDVDTmhJamExQmZZUXNFMllmQ0xGY3NZRW1JQlNLbXVXVlhScEJNTGJsaHlvaTFkUzRQYUZoT0xIaDF2Y0F2TDM4bThSNGszQnNSZ1RkZlJ5RFFobU13X2Z3cWpuREkzSUxUbUNsdTM?oc=5",
           "source": "MeinBezirk.at",
           "date": "4. Dec 2026"
-        },
-        {
-          "title": "Mikro-ÖV-Ausbau in Kärnten schreitet stetig voran - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnlxTGNwMWVLbzFNaE9oWU1scmZGLW9jTXlveWpNSktORjk2Wk11WnA5Z2loYk5pUHNsbHU1aC1WamVrVnpZWlk2WnQ4YTBPM05TLWt6NGVnQkNlWHB4eWdIeXJiejZabEJsY0x2X3RvSnVYcDQ1NHVneGlITENid3RhWXptY3hi?oc=5",
-          "source": "5 Minuten",
-          "date": "5. Dec 2026"
         }
       ]
     },
@@ -94,14 +52,8 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Verkehrssicherheit für Fußgänger in der Steiermark wird durch mangelnde Sichtbarkeit in der dunklen Jahreszeit erheblich gefährdet, weshalb helle Kleidung und bessere Infrastruktur essentiell sind. Gleichzeitig zeigen erfolgreiche Mobilitätsinitiativen wie die Mobilitätswoche und verbesserte Umsteigeverbindungen an Bahnhöfen, dass nachhaltige Verkehrsplanung in der Region voranschreitet.",
+      "summary": "Die Verkehrssicherheit in der Steiermark wird durch mangelnde Sichtbarkeit von Fußgängern in der dunklen Jahreszeit erheblich gefährdet, weshalb helle Kleidung und erhöhte Aufmerksamkeit essentiell sind. Gleichzeitig zeigen erfolgreiche Mobilitätsinitiativen wie die ausgezeichnete Mobilitätswoche in der Südoststeiermark, dass nachhaltige Verkehrsplanung und bewusste Mobilität wirksame Wege zu mehr Sicherheit und Lebensqualität bieten.",
       "items": [
-        {
-          "title": "Warum Umsteiger am Bahnhof Weststeiermark gute Nerven brauchen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG11OHd1TXZsS1RFQVBxdnR5MzA0b2pvVFdFTDZSTVJDazlUZHctNjhoYUlpanNXc3lGUFJKaldFdTh0d1BRWVBxSTRmZEJZVFQwSmk5bXZoNFRzSjBhWXBLa1lGOXlKM1VnNnl2ZFEtQjdCeUJoeU9LNDZGejdhLV8tMVlBXzVnX2ZfeEI4cVNfSFpHcDZsczAtUGtJU0hmNWJZbDM2VlRTSjYx?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "3. Dec 2026"
-        },
         {
           "title": "Helle Kleidung schützt Fußgänger - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zZ1NLeHNPU21WNWtaVHhOVlAtdnVmbG5yMUxWS2oxNmY5ZVNXdVRmYXRSSjNLdkJEZGlLcWNUc19FcDE3aExsOENNTzlaVHRudF9FNw?oc=5",
@@ -121,10 +73,22 @@
           "date": "7. Dec 2026"
         },
         {
+          "title": "Mit 223 km/h über die Autobahn: Steirische Polizei stellte Raser - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVExJNTJxcEFHRW54RE15LXNyZXZra3FfRThBY3Q1bS1zZUpuOFEtcVRfQlF1QTRvRF9GSzg1SF9HenAtN2VlZndYRWJySUpXZXozMGZIaEdMbXBnUHZBdXFzWHFIN2lLMjVzMnFCS01OMDU5RE1HN1F2WXIyM1dzc0llMTBRMUh4M1B4ZzduTDdUMGJ0UmtCMDdPbVVtYWlTYWdJZm1HM2wwQXE5QVRR?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
+        },
+        {
           "title": "Mobilitätswoche 2026: Wein- und Thermenland Südoststeiermark zum dritten Mal Preisträger - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWR1Q3Jfd2FfdVl3SkJNaVg5TFZyTjFSZ1BRaktBVGxPOUllNElidWNYSmFKdnNmcGJVVmZzd2hBN2xpZmNPZHc3Wmdhc3g1a1RUOXBxY0tMOThsWjBBRFROU1ZHcnQxS0p2ejh4N1J1bTUzVU5wenhOQzN3NmhPSV9yT1R1R3VYX1JTODN2anBKRXFBYjF3d1VCY3R4UVVMQmlYQ1dXUm5kbkpNcEtyMjFmZ2VYOG9hS1p0WVlPMXVMbm95X1VGMy1haWgzZw?oc=5",
           "source": "MeinBezirk.at",
           "date": "9. Dec 2026"
+        },
+        {
+          "title": "Südoststeiermark erhält dritten Mobilitätspreis des Landes - SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVUxtMXU0LVFPeGN0X0NDZUhnbTA3NmV6OTZmXzd6c05lbEpwTUlEcXFsVGZIeHJkWVR4anBUUUhBQXJNR1lEMmY1TkFfWDJzM0RHSDc4VGVyYk9TaEtudDF2NnFBTVB6Skk2Vjl3Tlo3Z3czMVV5a01pUFlPMFVPUg?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "10. Dec 2026"
         }
       ]
     },
@@ -132,7 +96,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die steirische Baubranche ist von Kartellbildung bei Straßenbauprojekten belastet, was auf systematische Absprachen unter Unternehmen hindeutet. Die wirtschaftliche Erholung in der Steiermark verläuft schleppend, was sich auch auf die Baukonjunktur und Investitionen in Hochbauprojekte auswirkt.",
+      "summary": "Die Steiermark ist von erheblichen Integritätsproblemen im Hochbau betroffen, wie ein aufgedecktes Baukartell bei Straßenbauprojekten und die Einsturzgefährdung des Café Promenade-Gebäudes mit Drohungen gegen das Land zeigen. Diese Vorfälle deuten auf strukturelle Mängel in der Bauaufsicht und Qualitätskontrolle bei öffentlichen Bauprojekten hin.",
       "items": [
         {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
@@ -141,10 +105,10 @@
           "date": "7. Dec 2026"
         },
         {
-          "title": "„Im Dauerstress“: Steirische Wirtschaft erholt sich nur zaghaft - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3BqTkp1U3NCdTJVMVNCNkZmcGZWUlFBeXVLMVNzZ3NsTWE2cExubDFNdkN3VnZ4MV9VVlpzU1ZfSV9EdDA3akpSaElDTFpDby0xVmZNOF9nYnFlT3daQzRjallUb0tjTnE1N1BNWkRfZDRVVnBKMTRDVlM0dFdlRlVmcy1tQ21hVWRsalpuVXVBUmFoMFV5ZG0yV2hLQ09BNkY1Nzc3X045QQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "3. Dec 2026"
+          "title": "Café Promenade: Gebäude einsturzgefährdet, Polizei bestätigt Drohanruf gegen Land Steiermark - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmVYZ3NTdlRia1NMUlh0eG53TVpzeGw0dDFBeDRNSkd1VVI2cTNuUEEtLU0tS2NGMWxWTUhzaGxPWVZqTmZIcHBfWlNyblh2T3o1V2NIZFNhQWdyMllMWVFfbHpESHNsZE8yM2lQX2pETFNsQ2Jjc0pMUHNoWGw2UUFpNGlKZEFKb2tJUmJkZnRXdjV5c3pNTmlSamdwMHRjcDF1ZkkxY1JMMU83RkRudWktbnF5Q01mc3plNWg1Ui1kTHJTV2FB?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "10. Dec 2026"
         }
       ]
     },
