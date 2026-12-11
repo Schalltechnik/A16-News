@@ -1,12 +1,12 @@
 {
-  "generated": "10. December 2026, 17:20 UTC",
+  "generated": "11. December 2026, 18:42 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die Straßeninfrastruktur der Steiermark wird durch schwerwiegende Sicherheitsprobleme im Fußgängerverkehr belastet, wie ein tödlicher Unfall zeigt. Gleichzeitig wurden bei mehreren steirischen Straßenbauprojekten illegale Kartellabsprachen aufgedeckt, die die Integrität von Ausschreibungen und Bauvorhaben gefährdet haben.",
+      "summary": "Die Straßeninfrastruktur der Steiermark ist derzeit durch mehrere Herausforderungen geprägt: Der Herzogbergtunnel war zeitweise gesperrt und wurde wieder geöffnet, während die S6 Semmering bis 2029 umfangreiche Tunnelsanierungen mit erheblichen Verkehrsbeeinträchtigungen durchführt. Zusätzlich wurden bei mehreren steirischen Straßenbauprojekten Kartellabsprachen aufgedeckt, und es gibt weiterhin Verkehrssicherheitsbedenken im Straßennetz.",
       "items": [
         {
           "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
@@ -19,6 +19,24 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "7. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel wieder geöffnet - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMEt2dnliMG84MkN2WHM5RENwWVZVR2dPcWROSzN2eDVqWmk5VnhmcDM3V3pjem9pNHNvQUZUZ19Ea3htaDFYQjNjMV90SDdqT0FjXw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "7. Dec 2026"
+        },
+        {
+          "title": "S6 Semmering: Tunnelsanierung bis 2029, Stau und Sperren - wientoday.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVNvSG5SWTUtcWtfeW8xMzZRVEpORzRodTRkX21HTUlIUjc1dVZTMHROWHhOb3N5UFBMZktiMS04eUEtdEt5VFN0MklpWDdvU3lIYVpJREgtRTFOcExhRGw2azV0UVNIdTlZZHR1WGRPNktpbS1PS3BvNjRHM0YtU0dn?oc=5",
+          "source": "wientoday.at",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel bleibt bis Sonntagnacht gesperrt - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxvMW9hc0VydGFNTG4wU29RX2laVXlOLXpoc3VvYVdJVmtuLTlacVVaSXl6dzF0a2c3QlI1VE5Db29oOWoxMnNsa3pOb1JXY3JxdExWdk56akZlMzZTZnRGNUJiZTZVcTZaZFJwQ2xvcHhfcXM1YXZxZjRXeURZYTVldlUxNVExbjFDUXh0bEpqQVVlVW5rc195cFFPYjJtSFBHag?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
         }
       ]
     },
@@ -26,12 +44,18 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Koralmbahn wird ein Jahr nach ihrer Eröffnung mit einem erweiterten Fahrplan und geplanten Streckensperrungen optimiert, während ab Dezember 2026 umfassende Änderungen im steirischen Bahnverkehr umgesetzt werden. Gleichzeitig kehrt die beliebte Frühverbindung zwischen Graz und Leoben zurück, die Pendlern wieder eine frühere Zugfahrt ermöglicht.",
+      "summary": "Die Koralmbahn bringt nach einem Jahr Betrieb mehr Verbindungen und Verbesserungen im steirischen Bahnverkehr, allerdings sind auch Streckensperren und Herausforderungen wie unterausgelastete Busanbindungen zu bewältigen. Der neue ÖBB-Fahrplan ab Dezember 2026 soll weitere Optimierungen bringen und insbesondere die angespannte Zugverkehrssituation in Leoben entlasten.",
       "items": [
         {
           "title": "Ein Jahr Koralmbahn: Neuer Fahrplan bringt mehr Verbindungen, Streckensperren geplant - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0luTVBnY1NIRnRMUDM2MXBqaGZVc2xyY3JIeFl6WkNna3JncklKVTR1QzZGNHVYa2hkd3h6VExqa1o1NVlSRkNIZGRvUml1RWd2RGY2S1NpSW9aWFBKbWtKVjRPN1BsNU5QT2FOaEVQWDR6WldMcmpscjJ4dmMzRGVwWFh4a1JMb3I2UVh1aHVCbFNCak00YS1oZHNGYUtEQ1JJTjVqNldOOFhHVGF0bFRCdWlWUWlsb3MtRkdNVQ?oc=5",
           "source": "MeinBezirk.at",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "Verbesserungen und Hürden für Steirer im neuen ÖBB-Fahrplan - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVdyaGtGVzZVVjlrckQ5TTZIVHFIWkRjSVphRERMaVE2VUJkTk02VFNFd0xRQmpnZHVtSGkyVURFR1lPTFlIb251M256czA0N3ZWN0g3ZDd2ZGYwNzNEcUg4cmtpRWh3RWdFRHRiOVBoekFybEtmdDZ6U01aV09MTjlFb1N0NDFXdDQzT3RPMmY2MnlIREpnUDZSOHZtTzJOZDhtTndhWWxMQm9P?oc=5",
+          "source": "Kleine Zeitung",
           "date": "9. Dec 2026"
         },
         {
@@ -41,10 +65,16 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Frühverbindung zurück: Morgenzug von Graz nach Leoben fährt wieder - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemZFMjFQUTR0Q0l4LVVfdHV2X3dRR2RkSHExMFBrdjlmWUtTMlpJSVUxLXVzMDVDTmhJamExQmZZUXNFMllmQ0xGY3NZRW1JQlNLbXVXVlhScEJNTGJsaHlvaTFkUzRQYUZoT0xIaDF2Y0F2TDM4bThSNGszQnNSZ1RkZlJ5RFFobU13X2Z3cWpuREkzSUxUbUNsdTM?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "4. Dec 2026"
+          "title": "Ärger um Zugverbindungen: Lage soll sich in Leoben entspannen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xoZE9zSXZETHZHS29YbW5OTnJjY3RoME00NzZHY0dHMnM2c0RycWIxTkNjdW1nV0tTZVJNV0FudUhTMnBwazcwdFdhVlpaX083SjlfMEgzbEVUSXJnaDFpcGNzbEZFamp0NjRDT05DYmhOYW5CaHE2TDBGSkRLZU5MTEYtMGFTWjIyS0ZmdldOTmp3ek0wLUxuY292RjByRnZmeVQxQWJGOVE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "10. Dec 2026"
+        },
+        {
+          "title": "Koralmbahn: Volle Parkplätze, leere Busse – was läuft schief? - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd09yemJ2ZlpsSlowc0o0R3dUMzdIQWR3ZkRkWHFjUTlaaGt1VjRlNmlYZG5LMEFJUlUxWkxMQm1CTDJkUFA5SDdNZ1Y3eGxPU1VGaENtS240MEk2cWNpYVVhM0hZZFhwdWU1ZDl2U1ItNnJqS0tMamZHdXlhdXRYNzhkcVA5elhuOWM3Wk1fT1FTYk9YYW0tXzdDT2ZkUndjVlNlb3M4aw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "11. Dec 2026"
         }
       ]
     },
@@ -52,7 +82,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Verkehrssicherheit in der Steiermark wird durch mangelnde Sichtbarkeit von Fußgängern in der dunklen Jahreszeit erheblich gefährdet, weshalb helle Kleidung und erhöhte Aufmerksamkeit essentiell sind. Gleichzeitig zeigen erfolgreiche Mobilitätsinitiativen wie die ausgezeichnete Mobilitätswoche in der Südoststeiermark, dass nachhaltige Verkehrsplanung und bewusste Mobilität wirksame Wege zu mehr Sicherheit und Lebensqualität bieten.",
+      "summary": "Die Verkehrssicherheit in der Steiermark erfordert verstärkte Aufmerksamkeit für Fußgänger, insbesondere durch helle Kleidung und erhöhte Vorsicht in der dunklen Jahreszeit, während gleichzeitig Geschwindigkeitsüberschreitungen konsequent geahndet werden. Die Region Südoststeiermark zeigt vorbildlich, wie nachhaltige Mobilitätskonzepte durch wiederholte Auszeichnungen in der Mobilitätswoche umgesetzt werden können.",
       "items": [
         {
           "title": "Helle Kleidung schützt Fußgänger - steiermark.ORF.at",
@@ -69,6 +99,12 @@
         {
           "title": "Steiermark heute vom 07.12.2026 - ORF ON",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tX294Z1RMZ2xNYnY1NmhTUzJjWGZYU1Y0ajY1VFdoQUpvU1RUNmZ5LTNkemY5aEJ4NERhMzRQQUhXZ2FKYnVuVXZsdFpzYnE3a01jbkFFNFp1WFFQaGhUa2N2WXVXWUZrZjJXS0FfVQ?oc=5",
+          "source": "ORF ON",
+          "date": "7. Dec 2026"
+        },
+        {
+          "title": "Illegale Feuerwerkskörper: Polizei verstärkt Kontrollen - ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0ppMzdQb1h0RWdkd2RPaEVGdHdIRHU2Z2EyZXpyYUhWeDBJNUd4ODJpRjJiZVY4eTdGX1poalRwbDl6YnE0NE00S1JIRTcxVWJUZkJ4cXFDY1pWUzl0VE9UUVhfOHAxNE5FSHItYWIwWndCaWRxNEgwRTVxUUluOE9ZLUNEZ0M1UFl5SzVWVmFxRVZLZG5oZzNpVWkyVHFTQUI1cEpGcVhpY1g3UjJFTUtlME1wQzNlbWNrd185LXdRVWpoa3ZJ?oc=5",
           "source": "ORF ON",
           "date": "7. Dec 2026"
         },
@@ -96,7 +132,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark ist von erheblichen Integritätsproblemen im Hochbau betroffen, wie ein aufgedecktes Baukartell bei Straßenbauprojekten und die Einsturzgefährdung des Café Promenade-Gebäudes mit Drohungen gegen das Land zeigen. Diese Vorfälle deuten auf strukturelle Mängel in der Bauaufsicht und Qualitätskontrolle bei öffentlichen Bauprojekten hin.",
+      "summary": "Die Steiermark ist von einem Baukartell betroffen, bei dem bei mehreren Straßenbauprojekten illegale Absprachen zwischen Unternehmen stattgefunden haben. Das denkmalgeschützte Café Promenade ist einsturzgefährdet und wurde Ziel eines Drohanrufs gegen das Land Steiermark.",
       "items": [
         {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
