@@ -1,12 +1,12 @@
 {
-  "generated": "12. December 2026, 17:24 UTC",
+  "generated": "13. December 2026, 16:43 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die Straßeninfrastruktur in der Steiermark ist derzeit durch mehrere kritische Herausforderungen belastet: Neben einem Baukartell bei steirischen Straßenprojekten und der langwierigen Tunnelsanierung der S6 am Semmering bis 2029 kommt es regelmäßig zu Unfällen und Sperrungen auf wichtigen Verkehrsachsen wie der A9. Diese Vorfälle führen zu erheblichen Verkehrsbeeinträchtigungen und unterstreichen die Notwendigkeit verbesserter Verkehrssicherheitsmaßnahmen und zuverlässiger Infrastrukturwartung.",
+      "summary": "Die Nachrichtenmeldungen dokumentieren sowohl tragische Verkehrsunfälle mit Todesfällen und Verletzungen als auch erhebliche Infrastrukturprobleme wie die langfristige Tunnelsanierung an der S6 Semmering bis 2029 und aktuelle Sperrungen auf der A9. Darüber hinaus wird ein Baukartell bei steirischen Straßenprojekten aufgedeckt, während gleichzeitig der Herzogbergtunnel wieder für den Verkehr freigegeben wurde.",
       "items": [
         {
           "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
@@ -15,9 +15,21 @@
           "date": "7. Dec 2026"
         },
         {
+          "title": "Schwerer Verkehrsunfall: Riskantes Überholmanöver endet in Frontalzusammenstoß mit Verletzten - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRFI5OWFSLU1tcVVRSENjR2lxTFFtVGJFTmpDWERJd2tnTlpPS1cyWWlwNDhVZmw1MDQ4d2d0XzdXck8wRE9ZSkhMajZTd3RCQWVzRklGVzZXVnRMS0NOeTNKRHhUUnlMcVBzQkFER2VmcDRJUEJ2SnduRWhYeXlxUFNmR2QzdWZ3ak5TUEJnLXVKMGZrTVRmZ2p6cDVlbzl4aUo1N3lRVHF2T2FDaUhZWEx2enk2eFdmbHB6TE1BNXQ1WkJBN0lpazlQTE1DTGM?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "12. Dec 2026"
+        },
+        {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
           "source": "Kleine Zeitung",
+          "date": "7. Dec 2026"
+        },
+        {
+          "title": "Herzogbergtunnel wieder geöffnet - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMEt2dnliMG84MkN2WHM5RENwWVZVR2dPcWROSzN2eDVqWmk5VnhmcDM3V3pjem9pNHNvQUZUZ19Ea3htaDFYQjNjMV90SDdqT0FjXw?oc=5",
+          "source": "steiermark.ORF.at",
           "date": "7. Dec 2026"
         },
         {
@@ -38,8 +50,14 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Koralmbahn hat nach einem Jahr Betrieb zu mehr Bahnverbindungen in der Steiermark geführt und soll die wirtschaftliche Zusammenarbeit mit Kärnten fördern, allerdings zeigen sich bei der Umsetzung Herausforderungen wie Streckensperren und Auslastungsprobleme im Busverkehr. Der neue ÖBB-Fahrplan ab Dezember 2026 bringt Verbesserungen für Steirer, soll aber auch Engpässe bei Zugverbindungen wie in Leoben entschärfen.",
+      "summary": "Die Koralmbahn hat nach einem Jahr Betrieb in der Steiermark gemischte Ergebnisse gebracht: Während sie neue Verbindungen schafft und wirtschaftliche Chancen eröffnet, zeigen sich Probleme bei der Auslastung von Bussen und Parkplätzen sowie Herausforderungen bei lokalen Zugverbindungen wie in Leoben. Der neue ÖBB-Fahrplan ab Dezember 2026 soll mit weiteren Verbesserungen und geplanten Streckensperrungen auf diese Hürden reagieren.",
       "items": [
+        {
+          "title": "Koralmbahn: Was blieb von der Euphorie in der Steiermark? - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0NNbjFtclJlc00xU3R5clBoRm9oRUNON0JGamtleXFLNWRBN1VVU21SUEdvSHpsVTY2aU9YZGFHdms2Wm1neTItX3VVcmlfYTIwMWI1dm9OWUlVSmpfaExjWHJyQ2U1cjd4YkZEMXBwU0xMU3JOQmNuVVl0aDRkX0x1eDc5aU9nc3hfN2pLWk1KTWJRWkdwQlI4RElRY01zMjdN?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "13. Dec 2026"
+        },
         {
           "title": "Ein Jahr Koralmbahn: Neuer Fahrplan bringt mehr Verbindungen, Streckensperren geplant - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0luTVBnY1NIRnRMUDM2MXBqaGZVc2xyY3JIeFl6WkNna3JncklKVTR1QzZGNHVYa2hkd3h6VExqa1o1NVlSRkNIZGRvUml1RWd2RGY2S1NpSW9aWFBKbWtKVjRPN1BsNU5QT2FOaEVQWDR6WldMcmpscjJ4dmMzRGVwWFh4a1JMb3I2UVh1aHVCbFNCak00YS1oZHNGYUtEQ1JJTjVqNldOOFhHVGF0bFRCdWlWUWlsb3MtRkdNVQ?oc=5",
@@ -59,16 +77,16 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Ärger um Zugverbindungen: Lage soll sich in Leoben entspannen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xoZE9zSXZETHZHS29YbW5OTnJjY3RoME00NzZHY0dHMnM2c0RycWIxTkNjdW1nV0tTZVJNV0FudUhTMnBwazcwdFdhVlpaX083SjlfMEgzbEVUSXJnaDFpcGNzbEZFamp0NjRDT05DYmhOYW5CaHE2TDBGSkRLZU5MTEYtMGFTWjIyS0ZmdldOTmp3ek0wLUxuY292RjByRnZmeVQxQWJGOVE?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "10. Dec 2026"
-        },
-        {
           "title": "Ein Jahr Koralmbahn: Kärnten und Steiermark wachsen wirtschaftlich zusammen - Mein Klagenfurt",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpNcXIyeVVhRTBib2VGM19FZXYydXp2SXQ0RE5peDBMZ25MR3FMTk1RM3lvVHB0cEJqVjRWWnNHNFhESWd2d3BaUHpjamRZR3k0VF91eGtQc19FaS1GVWdmVU92NjZwWTc1enE4MzFOSDZXUU5HSmZ0ZXJtRE92X1E0dWtseFdBdHZXSEMzX1hRbTFDbTNxM083RElUb3ZDaXZRUG9BZ1ctWkhRckFnYTdDaXVvbEJwVDFYbEtTSVBKWUI4OTBkSm9FWndEdTlzV2JKZXFfN3VhVFlVVUg2QzZLUHJkUy1CUmk2Q2RR?oc=5",
           "source": "Mein Klagenfurt",
           "date": "11. Dec 2026"
+        },
+        {
+          "title": "Ärger um Zugverbindungen: Lage soll sich in Leoben entspannen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xoZE9zSXZETHZHS29YbW5OTnJjY3RoME00NzZHY0dHMnM2c0RycWIxTkNjdW1nV0tTZVJNV0FudUhTMnBwazcwdFdhVlpaX083SjlfMEgzbEVUSXJnaDFpcGNzbEZFamp0NjRDT05DYmhOYW5CaHE2TDBGSkRLZU5MTEYtMGFTWjIyS0ZmdldOTmp3ek0wLUxuY292RjByRnZmeVQxQWJGOVE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "10. Dec 2026"
         },
         {
           "title": "Koralmbahn: Volle Parkplätze, leere Busse – was läuft schief? - Kleine Zeitung",
@@ -82,8 +100,14 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "In der Steiermark häufen sich schwere Unfälle in der dunklen Jahreszeit, was die erhöhte Gefährdung von Fußgängern unterstreicht und verstärkte Verkehrssicherheitsmaßnahmen erfordert. Die erfolgreiche Teilnahme der südoststeirischen Region an der Mobilitätswoche zeigt gleichzeitig positive Fortschritte bei der Förderung nachhaltiger Mobilität und Verkehrsplanung in der Region.",
+      "summary": "Die Steiermark setzt mit Initiativen wie der Mobilitätswoche und Projekten wie der Koralmbahn Zeichen für nachhaltige Mobilität, doch die Umsetzung bleibt teilweise hinter den Erwartungen zurück. Gleichzeitig zeigt sich ein dramatisches Verkehrssicherheitsproblem: Fußgänger sind besonders in der dunklen Jahreszeit gefährdet, wie die gehäuften schweren Unfälle und tödlichen Kollisionen mit Autos verdeutlichen.",
       "items": [
+        {
+          "title": "Koralmbahn: Was blieb von der Euphorie in der Steiermark? - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0NNbjFtclJlc00xU3R5clBoRm9oRUNON0JGamtleXFLNWRBN1VVU21SUEdvSHpsVTY2aU9YZGFHdms2Wm1neTItX3VVcmlfYTIwMWI1dm9OWUlVSmpfaExjWHJyQ2U1cjd4YkZEMXBwU0xMU3JOQmNuVVl0aDRkX0x1eDc5aU9nc3hfN2pLWk1KTWJRWkdwQlI4RElRY01zMjdN?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "13. Dec 2026"
+        },
         {
           "title": "Steiermark heute vom 07.12.2026 - ORF ON",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tX294Z1RMZ2xNYnY1NmhTUzJjWGZYU1Y0ajY1VFdoQUpvU1RUNmZ5LTNkemY5aEJ4NERhMzRQQUhXZ2FKYnVuVXZsdFpzYnE3a01jbkFFNFp1WFFQaGhUa2N2WXVXWUZrZjJXS0FfVQ?oc=5",
@@ -97,6 +121,18 @@
           "date": "7. Dec 2026"
         },
         {
+          "title": "Wieder Fußgängerin angefahren und tödlich verletzt - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3b2ZEUXF2b2xaM3JFUHRsX2pyel9hLU9CRXdQQURXVXVjMUo1c3l2RklRY0YxQXNJbHhJTkRDcU1tZ1dhd2I0T1hzUEN3bnBvU0Y4Rw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "7. Dec 2026"
+        },
+        {
+          "title": "Zwei Fußgänger in Klagenfurt von Auto erfasst und verletzt - Welt Stimme",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGRtWUxKS3pHWWJ5UEZqdVluMmhkc0dUZThNVjBiZlpFVGttX200MFdaNlE0N2VaWlBYQUp5YVJtNmludkU1R2NtWGlYM1NwOTdpcUFCUjVGNEZJbU5uQWFGcjFHaG1PQ1d5eHFwOHVPWnhuejJfY0dzQTFTd0JzRkxnUFlNNUxPdFVOT0twcjRWX19CN1RvQV96Z1VuNklGM2JlWQ?oc=5",
+          "source": "Welt Stimme",
+          "date": "13. Dec 2026"
+        },
+        {
           "title": "Mobilitätswoche 2026: Wein- und Thermenland Südoststeiermark zum dritten Mal Preisträger - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWR1Q3Jfd2FfdVl3SkJNaVg5TFZyTjFSZ1BRaktBVGxPOUllNElidWNYSmFKdnNmcGJVVmZzd2hBN2xpZmNPZHc3Wmdhc3g1a1RUOXBxY0tMOThsWjBBRFROU1ZHcnQxS0p2ejh4N1J1bTUzVU5wenhOQzN3NmhPSV9yT1R1R3VYX1JTODN2anBKRXFBYjF3d1VCY3R4UVVMQmlYQ1dXUm5kbkpNcEtyMjFmZ2VYOG9hS1p0WVlPMXVMbm95X1VGMy1haWgzZw?oc=5",
           "source": "MeinBezirk.at",
@@ -108,7 +144,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark ist von einem Baukartell betroffen, das bei mehreren Straßenbauprojekten zu Manipulationen geführt hat. Das denkmalgeschützte Café Promenade ist einsturzgefährdet und war Ziel eines Drohanrufs gegen das Land Steiermark.",
+      "summary": "Die Steiermark ist von einem Baukartell betroffen, das bei mehreren Straßenbauprojekten zu Manipulationen geführt hat, während gleichzeitig das denkmalgeschützte Café Promenade durch Einsturzgefahr und Drohungen gegen das Land in die Schlagzeilen geriet.",
       "items": [
         {
           "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
