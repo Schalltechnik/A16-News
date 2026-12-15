@@ -1,12 +1,12 @@
 {
-  "generated": "14. December 2026, 18:00 UTC",
+  "generated": "15. December 2026, 22:13 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die steirische Straßeninfrastruktur ist derzeit durch mehrere Herausforderungen belastet, darunter die umfangreiche Tunnelsanierung der S6 am Semmering bis 2029 mit erheblichen Verkehrsbeeinträchtigungen sowie aufgedeckte Manipulationen bei Straßenbauaufträgen. Zusätzlich führen Verkehrsunfälle wie Kollisionen auf der A9 zu regelmäßigen Sperrungen und Staus, die die Verkehrssicherheit und den Verkehrsfluss gefährden.",
+      "summary": "In der Steiermark kam es zu mehreren schwerwiegenden Verkehrsvorfällen, darunter Unfälle auf der A9 und Bundesstraßen sowie ein defektbedingter Einsatz im Koralmtunnel, der zu stundenlangen Sperrungen führte. Parallel dazu stehen größere Infrastrukturprojekte wie die Sanierung des Plabutschtunnels und die bis 2029 andauernde Tunnelsanierung der S6 Semmering an, die erhebliche Verkehrsbeeinträchtigungen mit sich bringen werden.",
       "items": [
         {
           "title": "Schwerer Verkehrsunfall: Riskantes Überholmanöver endet in Frontalzusammenstoß mit Verletzten - MeinBezirk.at",
@@ -15,16 +15,34 @@
           "date": "12. Dec 2026"
         },
         {
-          "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
+          "title": "Defekt bei Nightjet - Personensuche: Koralmtunnel stundenlang gesperrt - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iNWhScktsUll1WXRjZGJWLVNyRFV3WWlVQlQxbjlZYmRLcWtibk5WLWxJa1RmUHZpbGRsMkdIdVB6dw?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Plabutschtunnel-Sanierung: Absage der dritten Röhre löst kein Stauproblem - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjE4MWRsWm9WWlN5Smo3WFVxOVlIbmRxdWdoaVhzalZNVnJzQ0JPRUlKZ2ducklPSVozc3ltUFNOQ283anhfRW1yd1JvQUVmZFpEOFJrY3RjSl9fbGxsRXRrazNWaEVtZEQ1V0wzRmtKNnlOMS03TUFqUzFydlBKczRGOE1neEZSNW55cU1YOUFuUHRX?oc=5",
+          "source": "wko.at",
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Polizeieinsatz beendet: Koralmtunnel wieder freigegeben - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXAzZ2Z3MFExaUpuRmQzY1ZGWTBnRk56T2xMeDU1WE9pTlY3a1lybnVVYzZLQWJfRW10d1J3Zjdvc0RjT1doVXUxcTNjaEt5S2NXUnRxcnFyc2NpWDQxZWMyTGNyWXBmVHMwU2JpZHN5Q0wtdEc5UzNlbG5nSXdGQ05IbjBfOGE0dTBUQWNjYVBvbUxhbzNpVXd6RTc1WnRfc0E?oc=5",
           "source": "Kleine Zeitung",
-          "date": "7. Dec 2026"
+          "date": "15. Dec 2026"
         },
         {
           "title": "S6 Semmering: Tunnelsanierung bis 2029, Stau und Sperren - wientoday.at",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVNvSG5SWTUtcWtfeW8xMzZRVEpORzRodTRkX21HTUlIUjc1dVZTMHROWHhOb3N5UFBMZktiMS04eUEtdEt5VFN0MklpWDdvU3lIYVpJREgtRTFOcExhRGw2azV0UVNIdTlZZHR1WGRPNktpbS1PS3BvNjRHM0YtU0dn?oc=5",
           "source": "wientoday.at",
           "date": "9. Dec 2026"
+        },
+        {
+          "title": "Lkw von Bundesstraße abgekommen: Feuerwehr rückt mit sieben Autos aus - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkExZFVyY3NqdkJmcE9BRTBwQ1AwTnh2cVZWUjN2TnhSQkRfM05rWkpkWjZ2MFBvVkd3Ykh2N254dWxpNUFucHZnOHRPRHZFcFJFQUpxVDBHdHBJc1Mwd2s2Q1Q1ZFFQOFdpai1QeXRuOTZlSTF6c201bzZaOGY2c1Y2YUJTaWNkNU5tZnZqUmhVZlgxa2xXRWRFWVphOTJZRmhoWjByczJrQ1hDRGxaUjVGWWF0NlU?oc=5",
+          "source": "5 Minuten",
+          "date": "15. Dec 2026"
         },
         {
           "title": "A9 in der Steiermark gesperrt: Unfall mit mehreren Fahrzeugen - 5 Minuten",
@@ -38,7 +56,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Koralmbahn hat nach einem Jahr gemischte Bilanz gezogen: Während sie neue Verbindungen schafft und wirtschaftliche Synergien zwischen Kärnten und der Steiermark fördert, gibt es weiterhin Herausforderungen wie Streckensperren und Zugausfallprobleme, etwa in Leoben. Für die Zukunft werden Verbesserungen im ÖBB-Fahrplan ab Dezember 2026 erwartet, wobei auch ein gemeinsames Klimaticket für beide Bundesländer gefordert wird.",
+      "summary": "Die Koralmbahn hat nach ihrem Start vor einem Jahr gemischte Bilanz gezogen, mit verbesserten Verbindungen und neuen Zugfahrten zu Randzeiten, aber auch mit Herausforderungen wie geplanten Streckensperren und lokalen Engpässen. Der neue ÖBB-Fahrplan ab Dezember 2026 bringt weitere Verbesserungen für den steirischen Bahnverkehr, soll aber auch in problematischen Regionen wie Leoben für Entspannung sorgen.",
       "items": [
         {
           "title": "Koralmbahn nach einem Jahr: Was blieb von der Euphorie? - Kleine Zeitung",
@@ -59,34 +77,34 @@
           "date": "9. Dec 2026"
         },
         {
+          "title": "Polizeieinsatz beendet: Koralmtunnel wieder freigegeben - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXAzZ2Z3MFExaUpuRmQzY1ZGWTBnRk56T2xMeDU1WE9pTlY3a1lybnVVYzZLQWJfRW10d1J3Zjdvc0RjT1doVXUxcTNjaEt5S2NXUnRxcnFyc2NpWDQxZWMyTGNyWXBmVHMwU2JpZHN5Q0wtdEc5UzNlbG5nSXdGQ05IbjBfOGE0dTBUQWNjYVBvbUxhbzNpVXd6RTc1WnRfc0E?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "15. Dec 2026"
+        },
+        {
           "title": "Ab 13. Dezember 2026: Änderungen im Bahnverkehr in der Steiermark - Verbund Linie",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbThFdjN1RjJLYVlaU0RwMnRMZlhlSjVxTXBwSHJhYWlMWWhvRGp3SlZKMmpuN0JNaHZ3YjBCN3lJZU5LeDRqMEhKamdKYlF3aFREdGM4aktScUNNRFAxc290LTZ5UFN1N0I3Znh4LXhkRTVLVEZhZ2t1VWMtWkxDNTh2UndiYjFyQmgyMHJhRmRnLUZXcElOYzdOYXRFdHpOdks2VDQwTmRZVEE1UV8xZmktVXhHNG5SNU9GcHNTbzlwQnU3TlJBQWdR?oc=5",
           "source": "Verbund Linie",
           "date": "9. Dec 2026"
         },
         {
-          "title": "Ein Jahr Koralmbahn: Kärnten und Steiermark wachsen wirtschaftlich zusammen - Mein Klagenfurt",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpNcXIyeVVhRTBib2VGM19FZXYydXp2SXQ0RE5peDBMZ25MR3FMTk1RM3lvVHB0cEJqVjRWWnNHNFhESWd2d3BaUHpjamRZR3k0VF91eGtQc19FaS1GVWdmVU92NjZwWTc1enE4MzFOSDZXUU5HSmZ0ZXJtRE92X1E0dWtseFdBdHZXSEMzX1hRbTFDbTNxM083RElUb3ZDaXZRUG9BZ1ctWkhRckFnYTdDaXVvbEJwVDFYbEtTSVBKWUI4OTBkSm9FWndEdTlzV2JKZXFfN3VhVFlVVUg2QzZLUHJkUy1CUmk2Q2RR?oc=5",
-          "source": "Mein Klagenfurt",
-          "date": "11. Dec 2026"
+          "title": "Neue Zugverbindungen auch zu Randzeiten - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45a1VJcG1Ybjk1R1FNcGl1WDFNbXo5czFveER4UF95emsyaWw3RE1HejZ2RGloQTNpeE0wUUlFV2QxVVFPUFJxZ2Y2SERFYXBXWHF1YQ?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "13. Dec 2026"
+        },
+        {
+          "title": "Neue Zugverbindungen auch zu Randzeiten - ORF",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15MXNhcHJqbnVMY3hSYnh6ZG9FdEpMZUNZLTZBT0ZlVlhXc2JHVWIxR3pvWDlkR0pBdnBfTW01eDJjV0ZHV3ZnWVRTOE9KOFVWNlVldk9QSTZUNlJpU1pMMGFmSUNnS3Yydm0xZENiRWU?oc=5",
+          "source": "ORF",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Ärger um Zugverbindungen: Lage soll sich in Leoben entspannen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xoZE9zSXZETHZHS29YbW5OTnJjY3RoME00NzZHY0dHMnM2c0RycWIxTkNjdW1nV0tTZVJNV0FudUhTMnBwazcwdFdhVlpaX083SjlfMEgzbEVUSXJnaDFpcGNzbEZFamp0NjRDT05DYmhOYW5CaHE2TDBGSkRLZU5MTEYtMGFTWjIyS0ZmdldOTmp3ek0wLUxuY292RjByRnZmeVQxQWJGOVE?oc=5",
           "source": "Kleine Zeitung",
           "date": "10. Dec 2026"
-        },
-        {
-          "title": "Mandl fordert gemeinsames Klimaticket für Kärnten und Steiermark - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDVwSnYxeFNVZE9vNEpjd1paYVNJOGpzM3Z6X1FkZlEtV19EWVk2NTZ2OXkxMDl3ZUdtRTJrV2x5NksyaFFQbGVScTlkWmhZUlBUYUpVaGx4cDZzYXBIUU9iOS1vTGtuOUVzTjE4Zkp6QUhvdHNVc2xOVkRhUWtOWWlheThPbmtWa2FrTVhYTkZ3aFdwbTB1WHpvbGVRTnF3SzdJ?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "14. Dec 2026"
-        },
-        {
-          "title": "WK-Mandl nimmt ÖBB-Chef beim Wort: „Her mit dem AREA-Süd-Klimaticket!“ - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oQmpUbnJVZDZXOFpsek1OZ0ZWV09CSVBvazg3d1FGcEoybTBudmJjRVNKaDkwVzh6VlBHelpYZGdDeUh4dktFaEhWVGtKd2dmd1RRazFwSWItTGd5c3pHX01PeW9qdnRpOHcwamNURQ?oc=5",
-          "source": "wko.at",
-          "date": "14. Dec 2026"
         }
       ]
     },
@@ -94,31 +112,62 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
-      "items": []
+      "summary": "Die Steiermark zeigt gemischte Bilanz bei der nachhaltigen Mobilität: Während die Koralmbahn nach einem Jahr Betrieb an Erwartungen gemessen wird und die Mobilitätswoche 2026 erneut das Wein- und Thermenland auszeichnet, bleiben Verkehrssicherheitsrisiken wie Drogenfahrten und Fußgängerunfälle weiterhin kritische Herausforderungen im Bundesland.",
+      "items": [
+        {
+          "title": "Koralmbahn nach einem Jahr: Was blieb von der Euphorie? - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0NNbjFtclJlc00xU3R5clBoRm9oRUNON0JGamtleXFLNWRBN1VVU21SUEdvSHpsVTY2aU9YZGFHdms2Wm1neTItX3VVcmlfYTIwMWI1dm9OWUlVSmpfaExjWHJyQ2U1cjd4YkZEMXBwU0xMU3JOQmNuVVl0aDRkX0x1eDc5aU9nc3hfN2pLWk1KTWJRWkdwQlI4RElRY01zMjdN?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "13. Dec 2026"
+        },
+        {
+          "title": "15-jähriger Fußgänger bei Unfall verletzt - ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb0Q2eXNVX25fRk5vN0ZIOVg2aG1nbDNKRDg0NTY3QkJxa1pBMUY4ZnVzQnBKZmluOHVyQW02aDJpU3NhQzJMQWhCenNOcXBXa3loM05MRHE5NGRZaHl6Y3lwRTI4WTFiWlh0dzJfMDYtWWxDYldhZ1R0bWFZblFqc3RTVVFuYnBsUEp5d1cwWFdrYmxaUnY0cjZYeGJlYXZDU2FKZXR1ajlzOG5oNEplUjRPc09JVGM?oc=5",
+          "source": "ORF ON",
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Drogen am Steuer: Anzeigen haben sich seit 2014 verzehnfacht - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZk5HN3lwcnIxdFdOZWFFM2xHbUJRSFdRcjBKUmE4YnYxRUsxTExLUDZNVWZ6aDdEcV9RT1puN3dXV19lOHFlQ0JSR2pTaGtLNmkzeklKSWpSTjZmYWFlOFh6bWF5Vjl2SW1pcXMtZzFiNUdpWGZJT3ZXem52ckNpekZmVWlrN1E4SXphNllDTVFJUXVoVV9QUGtXclhzVEpocFN5V0FIcDVmUQ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Mobilitätswoche 2026: Wein- und Thermenland Südoststeiermark zum dritten Mal Preisträger - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWR1Q3Jfd2FfdVl3SkJNaVg5TFZyTjFSZ1BRaktBVGxPOUllNElidWNYSmFKdnNmcGJVVmZzd2hBN2xpZmNPZHc3Wmdhc3g1a1RUOXBxY0tMOThsWjBBRFROU1ZHcnQxS0p2ejh4N1J1bTUzVU5wenhOQzN3NmhPSV9yT1R1R3VYX1JTODN2anBKRXFBYjF3d1VCY3R4UVVMQmlYQ1dXUm5kbkpNcEtyMjFmZ2VYOG9hS1p0WVlPMXVMbm95X1VGMy1haWgzZw?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "9. Dec 2026"
+        }
+      ]
     },
     "landeshochbau": {
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark arbeitet an einer umfassenden Baugesetzreform, zu der bereits über 80 Stellungnahmen eingegangen sind, während gleichzeitig ein Baukartell bei steirischen Straßenprojekten aufgedeckt wurde. Zusätzlich gibt es Sicherheitsbedenken bei historischen Gebäuden wie dem einsturzgefährdeten Café Promenade, gegen das auch Drohanrufe eingegangen sind.",
+      "summary": "Die Steiermärkische Baugesetzreform hat in der Begutachtungsfrist über 80 kritische Stellungnahmen von verschiedenen Interessensgruppen erhalten, die nun vom Land geprüft werden. Parallel dazu plant die Steiermark die Umwandlung von sieben Spitälern in Gesundheitszentren, während das historische Café Promenade als einsturzgefährdet eingestuft wurde und Sicherheitsbedenken aufwirft.",
       "items": [
         {
-          "title": "Baugesetzreform: Erstes Resümee nach Begutachtungsfrist - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jOGI0LV9UUG9NMm12T3EtMWo2LVBNZTBXRkxJZVBmODloeUt1R185ajBsZm5Od1J2U21OdzVBUUdNR3hWYnRQRE9GSWhGMlBRRFpkci1HT194S3BCX09NRFctVnBaRTQzeWhQWDhvWQ?oc=5",
-          "source": "Land Steiermark News Portal",
+          "title": "Baugesetzreform: Erstes Resümee nach Begutachtungsfrist - Kommunikation - Land Steiermark",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDRXVUQTRMU1dqY2JvRFBJd1N6anB5NWN6bWYwcXVENksxNHhMeDdZdDFRTDh1UVNvMi16R0RodFdmdFE2cWpNYVoxX1ZTeDBieDFRMHg5SWlNVUF6NjhrZFoyTVBNdGxfUFRqOHFPeGtrc0tINGd2Sw?oc=5",
+          "source": "Kommunikation - Land Steiermark",
           "date": "14. Dec 2026"
         },
         {
-          "title": "Baukartell: Bei diesen steirischen Straßen wurde gemauschelt - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEFfQjFYcXN2Vzd4QVVJWHFVVlJsX2JDdnBjcTJhNS1MUUFiNmNkOEQ4UjZNVjdhaXMtQ05tbnM1MDBIME1jcEZwOWZJYnFGSTlqZWtILU12TkgzUHVyblp3OFc5UWNDdl94MkFpODZtTkxDdjNYVzNqdXgzcm1fNm03N2czU0VGZDU3bHo5d2JndjJTMk9FMzUtbzBSYU5oTEs1NEg5dTJJUQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "7. Dec 2026"
+          "title": "Mehr als 80 Einwände zur geplanten Baugesetzreform in der Steiermark - Der Grazer",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa2ptdDkwTVd3M3p0cjIxZ0NTWW1zWEN1c0pINTE3N1EwTzVBa2R2YjNfNlFmX2JnQ0FNYlBYc3RaVUJQRHpnT0FjdVA2aUF5dHNKeHBEZ3pDZEhiUUFWREZnSDVXOEtyc2Vid3Jvam1keTUxczdBX0tZaEF1azFDMWVual9sdw?oc=5",
+          "source": "Der Grazer",
+          "date": "13. Dec 2026"
         },
         {
           "title": "Land prüft mehr als 80 Stellungnahmen zur Baugesetzreform - nachrichten.jetzt",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFR1TUJ2cktYbXlVajJYM2lrVGxQVERvWl93VVoyZkZ4dkozWUdVeTVkb2UzMHZKd05Uejd4anBJWXZib25HT2JBNWxOVGRPS0FPQ3RSWVluSGJrZm5mSHRFa1FGbzhweVBIWXliZHJ2SUR4OTVUc0Nab1ZaeFhvcnU2eXNFQmM4aEJHWkVFRE9aWTBpS0o5OQ?oc=5",
           "source": "nachrichten.jetzt",
+          "date": "14. Dec 2026"
+        },
+        {
+          "title": "Sieben Spitäler sollen Gesundheitszentren werden - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KSFl4UGdtaHl6cTZ0eTIxZUhDcm9pRExHWEE4U0k0bDdrOWVILXcwNVIxZFJKVTNTcXRFNnpqRjZGbmNuWHdlaG5mdEdmV3NTWmtJSw?oc=5",
+          "source": "steiermark.ORF.at",
           "date": "14. Dec 2026"
         },
         {
@@ -133,8 +182,15 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
-      "items": []
+      "summary": "Die geplante Sanierung des Plabutschtunnels wird ohne den Bau einer dritten Röhre umgesetzt, womit die Behörde eine Kapazitätserweiterung ablehnt. Diese Entscheidung reduziert den Umfang des Genehmigungsverfahrens und vermeidet zusätzliche Umweltauswirkungen, die eine dritte Tunnelröhre mit sich gebracht hätte.",
+      "items": [
+        {
+          "title": "Plabutschtunnel-Sanierung: Keine dritte Röhre - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VZXJtdjBfa1FCUWNCYzlrQm4tZGNyNWpueVNRT0ZzZEZqbmx5bnNqUGFfMFNKTXVieXZ3aHUyaDNIUDBjSVl6Q1RVMElzTzlXRW9rUA?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "15. Dec 2026"
+        }
+      ]
     }
   }
 }
