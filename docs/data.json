@@ -1,12 +1,12 @@
 {
-  "generated": "18. December 2026, 08:53 UTC",
+  "generated": "19. December 2026, 08:40 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die steirische Straßeninfrastruktur ist durch mehrere Verkehrsunfälle und Sperrungen belastet, während die geplante Sanierung des Plabutschtunnels ohne dritte Röhre die Stauprobleme in Graz nicht lösen wird. Trotz Millionenbudgets für den Straßenbau bleiben kritische Infrastrukturen wie der Koralmtunnel anfällig für Störungen und Sperrungen.",
+      "summary": "Die steirische Straßeninfrastruktur ist durch mehrere schwere Verkehrsunfälle belastet, die auf Sicherheitsdefizite bei kritischen Verkehrsknotenpunkten und Tunnelabschnitten hinweisen. Wichtige Infrastrukturprojekte wie die geplante dritte Röhre des Plabutschtunnels zur Bewältigung des wachsenden Verkehrsaufkommens und Maßnahmen zur Erhöhung der Verkehrssicherheit durch bessere Sichtbarkeit sind zentrale Herausforderungen für die Straßenerhaltung und -sanierung in der Region.",
       "items": [
         {
           "title": "Lenkerin nach Kollision mit Lkw eingeklemmt - steiermark.ORF.at",
@@ -21,27 +21,15 @@
           "date": "18. Dec 2026"
         },
         {
-          "title": "Milliarden für die Schiene und Millionen für den Straßenbau - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zSXVZaTNJSVZNdFlfM0xja2FzYURobTViUTU2bDA1STVoTmN0bVRCMXNpMjhSYWI3S2IySzZjR1hWRGN4amRuV082cG9HU0hXb2owTHZ0M25NMEdockVHTGgwcDRCSmItMkNmbXMtSzVNVWJ0OG5NNw?oc=5",
-          "source": "wko.at",
-          "date": "17. Dec 2026"
+          "title": "Schwerer Verkehrsunfall: Riskantes Überholmanöver endet in Frontalzusammenstoß mit Verletzten - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRFI5OWFSLU1tcVVRSENjR2lxTFFtVGJFTmpDWERJd2tnTlpPS1cyWWlwNDhVZmw1MDQ4d2d0XzdXck8wRE9ZSkhMajZTd3RCQWVzRklGVzZXVnRMS0NOeTNKRHhUUnlMcVBzQkFER2VmcDRJUEJ2SnduRWhYeXlxUFNmR2QzdWZ3ak5TUEJnLXVKMGZrTVRmZ2p6cDVlbzl4aUo1N3lRVHF2T2FDaUhZWEx2enk2eFdmbHB6TE1BNXQ1WkJBN0lpazlQTE1DTGM?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "12. Dec 2026"
         },
         {
           "title": "Plabutschtunnel: ASFINAG kippt die dritte Röhre, Graz plant für 25.000 Autos am Tag - News.at",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5aXVzZURib3NnVlhGdXNiaHBfcXFibEtkUG5KMW9DVmxyS3dNNHNSRVBNN3hjQmktSnUyaWtCZVZ2LXV6R3Jtb0szaWR3cGdOcW9FdWdxeWZCR2s0Q1RPa1dtTTVPY05EU2tjR0ozNFFzd2RGdTlZVQ?oc=5",
           "source": "News.at",
-          "date": "15. Dec 2026"
-        },
-        {
-          "title": "Defekt bei Nightjet - Personensuche: Koralmtunnel stundenlang gesperrt - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iNWhScktsUll1WXRjZGJWLVNyRFV3WWlVQlQxbjlZYmRLcWtibk5WLWxJa1RmUHZpbGRsMkdIdVB6dw?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "15. Dec 2026"
-        },
-        {
-          "title": "Plabutschtunnel-Sanierung: Absage der dritten Röhre löst kein Stauproblem - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjE4MWRsWm9WWlN5Smo3WFVxOVlIbmRxdWdoaVhzalZNVnJzQ0JPRUlKZ2ducklPSVozc3ltUFNOQ283anhfRW1yd1JvQUVmZFpEOFJrY3RjSl9fbGxsRXRrazNWaEVtZEQ1V0wzRmtKNnlOMS03TUFqUzFydlBKczRGOE1neEZSNW55cU1YOUFuUHRX?oc=5",
-          "source": "wko.at",
           "date": "15. Dec 2026"
         },
         {
@@ -55,6 +43,12 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkExZFVyY3NqdkJmcE9BRTBwQ1AwTnh2cVZWUjN2TnhSQkRfM05rWkpkWjZ2MFBvVkd3Ykh2N254dWxpNUFucHZnOHRPRHZFcFJFQUpxVDBHdHBJc1Mwd2s2Q1Q1ZFFQOFdpai1QeXRuOTZlSTF6c201bzZaOGY2c1Y2YUJTaWNkNU5tZnZqUmhVZlgxa2xXRWRFWVphOTJZRmhoWjByczJrQ1hDRGxaUjVGWWF0NlU?oc=5",
           "source": "5 Minuten",
           "date": "15. Dec 2026"
+        },
+        {
+          "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZHA2dnJ3U2VwWlA1Rkh3V1VLVUoySGx5OEpqd0lZSU9tYWJBbHBaUUhEWklFUl91d040NHRyVC1PV2hzQXJpWGRobFRGUUg1SFgyXzNBdHNCVXhMdG53RFlwUDd0Wjk1YklZd094NA?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "18. Dec 2026"
         }
       ]
     },
@@ -62,13 +56,19 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Koralmbahn zeigt nach einem Jahr gemischte Bilanz, während der Bahnverkehr in der Steiermark ab Ende 2026 umfangreiche Änderungen erfährt, darunter Schienenersatzverkehre und Tarifanpassungen. Parallel werden Verbesserungen bei Mobilitätsdiensten wie dem Sammeltaxi SAM vorangetrieben, doch entstehen auch neue Herausforderungen durch strengere Klimaticket-Regelungen für Fahrgäste.",
+      "summary": "Die Steiermark verzeichnet nach der Eröffnung der Koralmbahn gemischte Bilanz, während gleichzeitig Herausforderungen wie Lokführermangel zu Schienenersatzverkehren führen und Tarifreformen wie die Abkopplung der Grazer Schloßbergbahn vom Verbundtarif ab 2027 anstehen. Parallel dazu werden Flexibilisierungen bei Mobilitätsangeboten wie dem Sammeltaxi SAM vorangetrieben und Regelungen zum Klimaticket verschärft, um das öffentliche Verkehrssystem effizienter zu gestalten.",
       "items": [
         {
           "title": "Koralmbahn nach einem Jahr: Was blieb von der Euphorie? - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb0NNbjFtclJlc00xU3R5clBoRm9oRUNON0JGamtleXFLNWRBN1VVU21SUEdvSHpsVTY2aU9YZGFHdms2Wm1neTItX3VVcmlfYTIwMWI1dm9OWUlVSmpfaExjWHJyQ2U1cjd4YkZEMXBwU0xMU3JOQmNuVVl0aDRkX0x1eDc5aU9nc3hfN2pLWk1KTWJRWkdwQlI4RElRY01zMjdN?oc=5",
           "source": "Kleine Zeitung",
           "date": "13. Dec 2026"
+        },
+        {
+          "title": "Schienenersatzverkehr auf S11: Busse wegen Lokführermangel - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkxsaDdocENRYjMtY1RNb3oxR1JiZC1RaDduMXFjLUlSTWxWNHpZcGo5UkxHNFNPRm8tYTFtT25YSlhHOVM0X2hsMVFoOC13MEZHa2VWNFl2aE1sZTQyczlHYmViWm44Z3N6MjB3Mk51bk8zOGthZW5nOTh4NkZxbWI4cXVWSk1FT0VmSkhkTXQxbl9ZSHRraVBDbGRVZHNXQWF6UlptUTFVeGVl?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "18. Dec 2026"
         },
         {
           "title": "Polizeieinsatz beendet: Koralmtunnel wieder freigegeben - Kleine Zeitung",
@@ -87,12 +87,6 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbThFdjN1RjJLYVlaU0RwMnRMZlhlSjVxTXBwSHJhYWlMWWhvRGp3SlZKMmpuN0JNaHZ3YjBCN3lJZU5LeDRqMEhKamdKYlF3aFREdGM4aktScUNNRFAxc290LTZ5UFN1N0I3Znh4LXhkRTVLVEZhZ2t1VWMtWkxDNTh2UndiYjFyQmgyMHJhRmRnLUZXcElOYzdOYXRFdHpOdks2VDQwTmRZVEE1UV8xZmktVXhHNG5SNU9GcHNTbzlwQnU3TlJBQWdR?oc=5",
           "source": "Verbund Linie",
           "date": "13. Dec 2026"
-        },
-        {
-          "title": "7. Jänner bis 19. September 2027: Schienenersatzverkehr Lieboch - Köflach - Verbund Linie",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMk5uOTJtbXpmeE9zdTBCazBEWHJhTGhudWFXaVpXU2RrNVplVi1ib3I2Vy0wYkFwTXk3SURWUjdKZ0JlNFpWV3NEUC1qT1FvcEpYY09GRXE0UnJ1ZFFjRGRGT2dYZWk5c2p1a2ZzdzBRb1haQ0FxeUhLeUxTUWFhaDA0SzBwZ19lZGx6X3ZFS0s0MXY1Q2pLM3dhTG1aU2R3b2ZQeFJRU2wyazNKUnFuM3JmTVJYTm5BZ2xuYzVNUlpfS0piUEtOWVpfamcwODM3dThnLUZfTQ?oc=5",
-          "source": "Verbund Linie",
-          "date": "16. Dec 2026"
         },
         {
           "title": "Ab 1. Jänner 2027: Grazer Schloßbergbahn nicht mehr im Verbundtarif - Verbund Linie",
@@ -118,7 +112,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Koralmbahn zeigt ein Jahr nach ihrer Eröffnung, dass die anfängliche Euphorie für nachhaltiges Bahnfahren in der Steiermark einer kritischen Bilanzierung weicht, während gleichzeitig die Verkehrssicherheit durch steigende Drogenfahrten und Unfälle mit Fußgängern zunehmend gefährdet wird. Die verzehnfachten Anzeigen wegen Drogen am Steuer seit 2014 verdeutlichen ein wachsendes Sicherheitsrisiko, das auch vulnerable Verkehrsteilnehmer wie Fußgänger gefährdet.",
+      "summary": "Die Koralmbahn zeigt ein Jahr nach ihrer Eröffnung, dass die anfängliche Euphorie für nachhaltigen Schienenverkehr in der Steiermark einer kritischen Bilanzierung weicht, während gleichzeitig Verkehrssicherheitsrisiken durch steigende Drogenkriminalität im Straßenverkehr und Unfälle mit Fußgängern die Notwendigkeit verstärkter Präventionsmaßnahmen unterstreichen.",
       "items": [
         {
           "title": "Koralmbahn nach einem Jahr: Was blieb von der Euphorie? - Kleine Zeitung",
@@ -144,7 +138,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark arbeitet an einer umfassenden Baugesetzreform, die in der Begutachtungsfrist auf über 80 kritische Stellungnahmen gestoßen ist und nun einer gründlichen Prüfung unterzogen wird. Parallel dazu plant das Land eine Umstrukturierung des Gesundheitswesens, bei der sieben Spitäler zu modernen Gesundheitszentren umgewandelt werden sollen.",
+      "summary": "Die Steiermark arbeitet an einer umfassenden Baugesetzreform, die in der Begutachtungsfrist auf über 80 kritische Stellungnahmen gestoßen ist und nun einer gründlichen Prüfung unterzogen wird. Parallel dazu werden sieben steirische Spitäler zu modernen Gesundheitszentren umgebaut, während Sicherheitsmaßnahmen wie reflektierende Materialien im öffentlichen Raum an Bedeutung gewinnen.",
       "items": [
         {
           "title": "Baugesetzreform: Erstes Resümee nach Begutachtungsfrist - Land Steiermark News Portal",
@@ -163,6 +157,12 @@
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFR1TUJ2cktYbXlVajJYM2lrVGxQVERvWl93VVoyZkZ4dkozWUdVeTVkb2UzMHZKd05Uejd4anBJWXZib25HT2JBNWxOVGRPS0FPQ3RSWVluSGJrZm5mSHRFa1FGbzhweVBIWXliZHJ2SUR4OTVUc0Nab1ZaeFhvcnU2eXNFQmM4aEJHWkVFRE9aWTBpS0o5OQ?oc=5",
           "source": "nachrichten.jetzt",
           "date": "14. Dec 2026"
+        },
+        {
+          "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZHA2dnJ3U2VwWlA1Rkh3V1VLVUoySGx5OEpqd0lZSU9tYWJBbHBaUUhEWklFUl91d040NHRyVC1PV2hzQXJpWGRobFRGUUg1SFgyXzNBdHNCVXhMdG53RFlwUDd0Wjk1YklZd094NA?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "18. Dec 2026"
         },
         {
           "title": "Sieben Spitäler sollen Gesundheitszentren werden - steiermark.ORF.at",
@@ -194,12 +194,18 @@
       "label": "Verkehrsbehörde & UVP",
       "icon": "⚖️",
       "color": "#7b4f12",
-      "summary": "Die geplante Sanierung des Plabutschtunnels wird ohne den Bau einer dritten Röhre umgesetzt, womit die Behörde eine Kapazitätserweiterung ablehnt. Diese Entscheidung reduziert den Umfang des Genehmigungsverfahrens und vermeidet zusätzliche Umweltauswirkungen, die sonst einer UVP-Prüfung unterlegen hätten.",
+      "summary": "Die geplante Sanierung des Plabutschtunnels wird ohne den Bau einer dritten Röhre durchgeführt, was eine Entscheidung gegen eine Kapazitätserweiterung darstellt. Im Zuge von Personalveränderungen wurden neue Leitungspositionen im Regierungsbüro des Verkehrslandesrats Holzer und in der steirischen Verkehrsbehörde besetzt.",
       "items": [
         {
           "title": "Plabutschtunnel-Sanierung: Keine dritte Röhre - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VZXJtdjBfa1FCUWNCYzlrQm4tZGNyNWpueVNRT0ZzZEZqbmx5bnNqUGFfMFNKTXVieXZ3aHUyaDNIUDBjSVl6Q1RVMElzTzlXRW9rUA?oc=5",
           "source": "steiermark.ORF.at",
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Neue Leitung im Regierungsbüro von LR Holzer und im Referat Verkehrsbehörde - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12bFl0Yjl4ZE5ud2FYdS14ZkRvZHk2d2N0aXdTc3M1ckhMbnBibTUzeXBqVHF3WjU2WmVSTG1ZQUtCM1liMWs5X040cDVqbkRDNkR2aldQREpwejY2UHdBSW9jVnpabHN3ZEExZjJR?oc=5",
+          "source": "Land Steiermark News Portal",
           "date": "15. Dec 2026"
         }
       ]
