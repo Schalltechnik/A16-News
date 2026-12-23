@@ -1,12 +1,12 @@
 {
-  "generated": "22. December 2026, 09:36 UTC",
+  "generated": "23. December 2026, 09:11 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die Steiermark investiert verstärkt in Schienen- und Straßeninfrastruktur, während gleichzeitig wichtige Verkehrsprojekte wie der S-Bahn-Tunnel unter Graz vorangetrieben werden und der Koralmtunnel nach einem Polizeieinsatz wieder freigegeben wurde. Parallel dazu werden Maßnahmen zur Verkehrssicherheit durch bessere Sichtbarkeit und Aufmerksamkeitskampagnen intensiviert, um Unfälle wie Kollisionen zwischen Pkw und Lkw zu vermeiden.",
+      "summary": "Die Steiermark investiert Millionen in den Straßenbau und setzt dabei verstärkt auf Sicherheitsmaßnahmen wie reflektierende Materialien und Aufklärungskampagnen zur Vermeidung von Unfällen. Trotz dieser Präventionsmaßnahmen ereignen sich weiterhin schwere Verkehrsunfälle wie Kollisionen zwischen Pkw und Lkw, bei denen Fahrzeuglenker eingeklemmt werden.",
       "items": [
         {
           "title": "Lenkerin nach Kollision mit Lkw eingeklemmt - steiermark.ORF.at",
@@ -19,18 +19,6 @@
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zSXVZaTNJSVZNdFlfM0xja2FzYURobTViUTU2bDA1STVoTmN0bVRCMXNpMjhSYWI3S2IySzZjR1hWRGN4amRuV082cG9HU0hXb2owTHZ0M25NMEdockVHTGgwcDRCSmItMkNmbXMtSzVNVWJ0OG5NNw?oc=5",
           "source": "wko.at",
           "date": "17. Dec 2026"
-        },
-        {
-          "title": "S-Bahn-Tunnel unter Graz: ÖBB-Studie verzögert sich ins neue Jahr - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWJGcmNVUV9rcnNCZHBsTmZnSTBFVURhZ05KeWNSbmFfNks3dHowN2xlNEZ0MHVPZWZqMk5zTTQ5elE0bThaVEx5LWxTcmRGVlBYc3Z5cVJ6cWw4ZHZJVktGMHdLLW9DZFNvRks3dHRqYTVqbnp6SW4wMVRVV1lTRURXc2xfejJuZkhNOTNpZTZRZzNNVE5CaHdiWFRCaHBhelY4OTExbnJYVEk3R2w3VDJ3?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "19. Dec 2026"
-        },
-        {
-          "title": "Polizeieinsatz beendet: Koralmtunnel wieder freigegeben - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXAzZ2Z3MFExaUpuRmQzY1ZGWTBnRk56T2xMeDU1WE9pTlY3a1lybnVVYzZLQWJfRW10d1J3Zjdvc0RjT1doVXUxcTNjaEt5S2NXUnRxcnFyc2NpWDQxZWMyTGNyWXBmVHMwU2JpZHN5Q0wtdEc5UzNlbG5nSXdGQ05IbjBfOGE0dTBUQWNjYVBvbUxhbzNpVXd6RTc1WnRfc0E?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "15. Dec 2026"
         },
         {
           "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
@@ -50,19 +38,13 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Steiermark kämpft mit erheblichen Herausforderungen im öffentlichen Verkehr: Lokführermangel führt zu Schienenersatzverkehren auf der S11, während gleichzeitig längere Baumaßnahmen zwischen Lieboch und Köflach geplant sind und die Grazer Schloßbergbahn ab 2027 aus dem Verbundtarif ausscheidet. Daneben gibt es Verbesserungen bei flexiblen Mobilitätsangeboten wie dem Sammeltaxi SAM, doch entstehen auch Probleme durch strenge Regelungen beim Klimaticket, die zu unberechtigten Strafen führen.",
+      "summary": "Der öffentliche Verkehr in der Steiermark kämpft mit Herausforderungen wie Lokführermangel, der zu Schienenersatzverkehren führt, sowie mit Tarifänderungen, etwa dem Ausscheiden der Grazer Schloßbergbahn aus dem Verbundtarif ab 2027. Gleichzeitig entstehen Probleme bei der Ticketregelung, wie der Fall einer Studentin zeigt, die trotz gültigem Klimaticket eine Strafe zahlen musste, während Fahrgastvereine mehr Transparenz im Tarifsystem fordern.",
       "items": [
         {
           "title": "Schienenersatzverkehr auf S11: Busse wegen Lokführermangel - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkxsaDdocENRYjMtY1RNb3oxR1JiZC1RaDduMXFjLUlSTWxWNHpZcGo5UkxHNFNPRm8tYTFtT25YSlhHOVM0X2hsMVFoOC13MEZHa2VWNFl2aE1sZTQyczlHYmViWm44Z3N6MjB3Mk51bk8zOGthZW5nOTh4NkZxbWI4cXVWSk1FT0VmSkhkTXQxbl9ZSHRraVBDbGRVZHNXQWF6UlptUTFVeGVl?oc=5",
           "source": "Kleine Zeitung",
           "date": "18. Dec 2026"
-        },
-        {
-          "title": "LR Holzer: Mehr Flexibilität beim Sammeltaxi SAM für Menschen mit eingeschränkter Mobilität - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tUWJFcloyVG9qd284QkRSY1doUWZ0M0JreFg5M2pxZUJMX0VMbGRUMzl4Zm1iYm8yQkRSRi1MdDZiNzRkWnhuM3hJNTd6d0Fibk1VWHVkME42QVBHcW5nZzU2VUVQNkpIR3JOVjJwYw?oc=5",
-          "source": "Land Steiermark News Portal",
-          "date": "17. Dec 2026"
         },
         {
           "title": "Ab 1. Jänner 2027: Grazer Schloßbergbahn nicht mehr im Verbundtarif - Verbund Linie",
@@ -77,10 +59,10 @@
           "date": "16. Dec 2026"
         },
         {
-          "title": "Besitzerin zweier Klimatickets abgestraft - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1c09UOVM2UG0yMEQtRVR2U09YMmU1M2pkNlFQRUJoalp2czZtVXJCUldpUXFsZ1kzR2d5RzlpTU5EME4ybWZiVWYwRzVhajNEUDBuSw?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "16. Dec 2026"
+          "title": "Weihnachten und Silvester im öffentlichen Verkehr - Verbund Linie",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS05rZ1VIbHZfdHVDSE95RW0zVVRYdFF5aHlqakN3SFU0VXp5eVEzYnVKT0xxQU91ZE5wMU04MnI1S0Eyd3F3bE1ZSGxhcVhCSnBKZjRiMm5FOHR0ZjBhMUtid3ltc1A1YXNYblpsX3J2NEM2dzNJU0VHWXdXMzBYUFg1U2tNMVB6ZkxtaWhtX0tES0ItM3VoZzRWTlo2VmVpdDhEaUpmcllmU0JjS0xobDRvN3lvM2JjR2pmNw?oc=5",
+          "source": "Verbund Linie",
+          "date": "22. Dec 2026"
         },
         {
           "title": "Klimaticket Stückelungsverbot: Studentin zahlt trotz zweier Tickets Strafe im Zug - KOSMO | Eine starke Verbindung!",
@@ -89,16 +71,22 @@
           "date": "16. Dec 2026"
         },
         {
-          "title": "5.000 unter Vertrag: ÖBB suchen hunderte neue Lokführer fürs nächste Jahr - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZy1JZU15aXl4YW5VODREeXAzQ2VYVm1JWHJrVFRvVnZsc0dXUTBaSzZMSXdYamJ1cGQ1bkNhQVdCemc0MV9faVZYbF8zYmh0SUhma3djMHpPVExXXzUyRFYtdEZLakdyM2ZDbWpSRGNFWjVCbnhocXdBQVJJWFM1MHpPWkFQNEJidWFiTHQyR0RBYUxaT3NhMUZ4WGtDT0ZwNzlQLXROUQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "18. Dec 2026"
-        },
-        {
           "title": "Trotz zweier Klimatickets: Studentin muss im Zug Strafe zahlen - Kurier",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEZNeHRLcWYyNUhJaXZGV19DZExmRGpPVGRRMHMyRTNJVFBHS0tzSE5VNFdaajJLQTNKdWJHbGkyd1JiZ3NjNWR0YTNaRVdzZXNucnBaaVYxS0VxMnZXZ3BnNTU1cUZ3bURPSkE5R2ZHWXNCRVlna2dWWmt2R1FPVHRhNkhlNERfUjg5T1V3X2RhVmN3dm05WkVlVQ?oc=5",
           "source": "Kurier",
           "date": "16. Dec 2026"
+        },
+        {
+          "title": "Holding Graz: Das ändert sich 2027 - Holding Graz",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ETU9yeDVYaGVfWnVjbmtzWWpvb1NzXzJmZEtNdmQyaGpDV0NnTUlDbFRpY0R0Qll6ZFo5eDN3UFpXNFBnYjBhR3dpTXpCbHl3cmd4TjVBXzh3T2pzNWVMM0tuVnBvb0J1VEQ5VG1HRG9DQlZS?oc=5",
+          "source": "Holding Graz",
+          "date": "21. Dec 2026"
+        },
+        {
+          "title": "Verein Fahrgast fordert transparentes Tarifsystem - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WVk1wNFJOTks0UzNWNDhYdHNQWjFqMzJ0a21PM2J2eDFydDRYcDUxd2hUaFQyczA3Q0dDREo4enU3Qmw1QTdSWWdWck9FVmpyODlhXw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "22. Dec 2026"
         }
       ]
     },
@@ -106,33 +94,14 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die Verkehrssicherheit in der Steiermark verschärft sich durch steigende Unfallzahlen bei Fußgängern und eine alarmierende Zunahme von Drogenverstößen im Straßenverkehr, die sich seit 2014 verzehnfacht haben. Diese Entwicklungen unterstreichen die dringende Notwendigkeit verstärkter Maßnahmen zur Prävention und zum Schutz vulnerabler Verkehrsteilnehmer wie Fußgänger und Radfahrer.",
-      "items": [
-        {
-          "title": "15-jähriger Fußgänger bei Unfall verletzt - ORF ON",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb0Q2eXNVX25fRk5vN0ZIOVg2aG1nbDNKRDg0NTY3QkJxa1pBMUY4ZnVzQnBKZmluOHVyQW02aDJpU3NhQzJMQWhCenNOcXBXa3loM05MRHE5NGRZaHl6Y3lwRTI4WTFiWlh0dzJfMDYtWWxDYldhZ1R0bWFZblFqc3RTVVFuYnBsUEp5d1cwWFdrYmxaUnY0cjZYeGJlYXZDU2FKZXR1ajlzOG5oNEplUjRPc09JVGM?oc=5",
-          "source": "ORF ON",
-          "date": "15. Dec 2026"
-        },
-        {
-          "title": "Steiermark heute vom 15.12.2026 - ORF ON",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JOGdPOHc5bm9sSWdLblZUQWNxOGpOX0Y4Tm1vV1JfX3FDUUNYVW9lS3UtZWhXRGU0cGRkMDJjOEdkNnU5WmtMTHdZdTVlMl9Nb0FnUjVCeVBtT0wwd3dlOXZ6TkVvUV9laTdQdWxfSQ?oc=5",
-          "source": "ORF ON",
-          "date": "15. Dec 2026"
-        },
-        {
-          "title": "Drogen am Steuer: Anzeigen haben sich seit 2014 verzehnfacht - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZk5HN3lwcnIxdFdOZWFFM2xHbUJRSFdRcjBKUmE4YnYxRUsxTExLUDZNVWZ6aDdEcV9RT1puN3dXV19lOHFlQ0JSR2pTaGtLNmkzeklKSWpSTjZmYWFlOFh6bWF5Vjl2SW1pcXMtZzFiNUdpWGZJT3ZXem52ckNpekZmVWlrN1E4SXphNllDTVFJUXVoVV9QUGtXclhzVEpocFN5V0FIcDVmUQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "15. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     },
     "landeshochbau": {
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark setzt verstärkt auf Verkehrssicherheit durch reflektierende Materialien und vorantreibende Infrastrukturmaßnahmen zur Dekarbonisierung. Die geplante Elektrifizierung der Weizer Bahn und Murtalbahn stellt dabei zentrale Projekte der nachhaltigen Mobilitätswende dar.",
+      "summary": "Die Steiermark investiert in die Modernisierung ihrer Verkehrsinfrastruktur durch die geplante Elektrifizierung der Weizer Bahn und Murtalbahn zur Dekarbonisierung. Daneben werden Maßnahmen zur Verkehrssicherheit durch reflektierende Materialien vorangetrieben, während ein prominentes Grazer Lokal nach einem Brand in den Fokus geriet und ein hochpreisiges Immobilienprojekt zum Verkauf steht.",
       "items": [
         {
           "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
@@ -141,16 +110,22 @@
           "date": "18. Dec 2026"
         },
         {
-          "title": "Brand im Grazer Lokal Promenade: 40-Jähriger festgenommen - VOL.AT",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHBKbWhuXzJoRVljbm4xY3lkeWZuM3VIU0xqVWd3WXdQZFZBSGxjRDRaUUNhU0lHRlBrSHhMLVFmTVprTDk3UHlLRTBsam82RjNDbHhMUFpSdUdvR2JrYlF0ckJNeFZtMFRsNFlnS3E0emx0R29TckFwaC1tMkZveQ?oc=5",
-          "source": "VOL.AT",
-          "date": "16. Dec 2026"
-        },
-        {
           "title": "Brand Lokal \"Promenade\" Graz: Festnahme eines 40-Jährigen - austria.com",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWZtaTFHOEdqY0V1cGRWcE1welVUTDdkU25aT3FRWjhmMUp3WkVyaTFvcDFLYkpESDlPSjdGY3NUUlpveElxZ2Z6RjE3MGZFN0V6Nk9EUDNaeUU3c2FWS1NqMXEwNXJMclJLYk1WQmlpTDl0cDVNdF96TE9TNEkzYjhndUI4ekZoMU1IanRhY3ZHLXAwaFNVSllkS09vUQ?oc=5",
           "source": "austria.com",
           "date": "16. Dec 2026"
+        },
+        {
+          "title": "Verhaftung nach Brand in bekanntem Grazer Lokal - NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVRhSnRzelBNVUs5VmNLNVJXeHhnN0hDUUxLMXRKWlNVN1phM3hqTHM5dzQ5eGZxLXB3ckJVNWl4aFhyd2Z5UzVkdWsxMkFObXM2UmE2LUdxdFdvM0lQWnZiLWxhNF9KV3M5WmMzM2dNNl9DV3lYb19aQ0IwaWNjZWc2Vno5NXdPT3diVnQ4ZFNJT3I2YmI2ZXZHY19NUHZRNWxXU0Z2ZFgwTlg5bGtnVm1iRVAwM0RSakg4SExxNGg5RWs?oc=5",
+          "source": "NÖN.at - Niederösterreichische Nachrichten",
+          "date": "16. Dec 2026"
+        },
+        {
+          "title": "30 Millionen Euro: René Benkos Stüblergut steht nun zum Verkauf - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXZrU3QwakQwMGFiMVlyeFJ2NmJ2ZDViUnVRWHlvaHRaZC1WTndkU1JWcC1lUEVwS0N4Mm5zbzZROEdlZlZpUlYzd1NkQU9DemtqRUFWU3oxTG5vTDZCNmxFM29hcFBFZ0lPQ014NjlJdFNSb3VJYTY2WEpjb0FFZzBiUjBPUlpUc2NsX19OeHVlUjNQbzAwblFtTzNMenZCWHhCMmRVMmFFTWJMU3c?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "18. Dec 2026"
         },
         {
           "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark News Portal",
