@@ -1,24 +1,18 @@
 {
-  "generated": "25. December 2026, 09:33 UTC",
+  "generated": "26. December 2026, 09:08 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die Infrastrukturplanung in der Steiermark konzentriert sich derzeit auf die Verzögerung der ÖBB-Studie zum S-Bahn-Tunnel unter Graz, die sich ins neue Jahr verschiebt. Parallel werden Sicherheitsmaßnahmen wie reflektierende Materialien und Aufklärungskampagnen zur Erhöhung der Verkehrssicherheit und Aufmerksamkeit im Straßenverkehr vorangetrieben.",
+      "summary": "Die geplante S-Bahn-Tunnel-Studie unter Graz verzögert sich aufgrund von Verzögerungen bei der ÖBB ins neue Jahr. Eine Verkehrssicherheitskampagne unter dem Motto „Augen auf die Straße\" soll durch erhöhte Aufmerksamkeit im Straßenverkehr Leben retten.",
       "items": [
         {
           "title": "S-Bahn-Tunnel unter Graz: ÖBB-Studie verzögert sich ins neue Jahr - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWJGcmNVUV9rcnNCZHBsTmZnSTBFVURhZ05KeWNSbmFfNks3dHowN2xlNEZ0MHVPZWZqMk5zTTQ5elE0bThaVEx5LWxTcmRGVlBYc3Z5cVJ6cWw4ZHZJVktGMHdLLW9DZFNvRks3dHRqYTVqbnp6SW4wMVRVV1lTRURXc2xfejJuZkhNOTNpZTZRZzNNVE5CaHdiWFRCaHBhelY4OTExbnJYVEk3R2w3VDJ3?oc=5",
           "source": "Kleine Zeitung",
           "date": "19. Dec 2026"
-        },
-        {
-          "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZHA2dnJ3U2VwWlA1Rkh3V1VLVUoySGx5OEpqd0lZSU9tYWJBbHBaUUhEWklFUl91d040NHRyVC1PV2hzQXJpWGRobFRGUUg1SFgyXzNBdHNCVXhMdG53RFlwUDd0Wjk1YklZd094NA?oc=5",
-          "source": "Land Steiermark News Portal",
-          "date": "18. Dec 2026"
         },
         {
           "title": "„Augen auf die Straße“: Diese Kampagne soll Leben retten - 5 Minuten",
@@ -32,19 +26,13 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Steiermark verbessert ihre Mobilitätsangebote durch flexible Sammeltaxis für Menschen mit Beeinträchtigungen und umfassende Tarifumstrukturierungen ab 2027, während gleichzeitig Herausforderungen wie Lokführermangel zu Schienenersatzverkehren führen und Fahrgastvereine mehr Transparenz im Tarifsystem fordern. Die öffentliche Verkehrsinfrastruktur wird modernisiert, bleibt aber durch personelle Engpässe und Forderungen nach besserer Verbraucherinformation geprägt.",
+      "summary": "In der Steiermark werden die Mobilitätsangebote modernisiert, wobei das Sammeltaxi in der Oststeiermark flexibler wird und die Grazer Holding ab 2027 Tarifstrukturen sowie Verkehrsangebote wie die Schloßbergbahn und Altstadtbim überarbeitet. Gleichzeitig fordern Fahrgastvertreter ein transparenteres Tarifsystem für den öffentlichen Verkehr ein.",
       "items": [
         {
-          "title": "Sammeltaxi Oststeiermark: Mehr Flexibilität für Menschen mit eingeschränkter Mobilität - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGhwcUxlY0F0Y0JzcE9GNVhwS2Q5ZjVILXViZkZ5N0lfZk9iUmtjcUROQ0VjenJYT0hKeE5NUUZvZEYtNktmSThWWVp2cTlUc1h5NXZWdUNVWGM0S21LMG1GY2VvR1FVVEVaVDNkYlZCVnlWeW9iNUVSTGdiZ1VLTXRaZzNkZUx3ZnZncThueU1JWlpGVXVGRTNfU0k1T0k4ei14ZXI2V3dXVzhmaXEzZlVCR3U?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "18. Dec 2026"
-        },
-        {
-          "title": "Schienenersatzverkehr auf S11: Busse wegen Lokführermangel - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkxsaDdocENRYjMtY1RNb3oxR1JiZC1RaDduMXFjLUlSTWxWNHpZcGo5UkxHNFNPRm8tYTFtT25YSlhHOVM0X2hsMVFoOC13MEZHa2VWNFl2aE1sZTQyczlHYmViWm44Z3N6MjB3Mk51bk8zOGthZW5nOTh4NkZxbWI4cXVWSk1FT0VmSkhkTXQxbl9ZSHRraVBDbGRVZHNXQWF6UlptUTFVeGVl?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "18. Dec 2026"
+          "title": "Sammeltaxi in der Oststeiermark: Sieben-Kilometer-Grenze fällt testweise weg - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVJFM0VkNWtjMk5GOWp1OFBOQk55bEc0OUFuX0lMS2IyVmd0SVlBUmFjWWFlbDItT1QxV0t5aURMV2s1NkFwOHYwVktQN05qd1hUUm5Eb2hIYTQ0UGowcTV5ZDJqdTNTcERHeXVKZ29XUHVhOFpoYmZkSHFPb0ZnRUtfTnVVcDVFYVV2N1M5WXhaUkpLMERDVXZQc0J1YVFhUVZCSTFGam9KU1VwVm5LSXg1RzdTUTRqb0Q4V0NxOA?oc=5",
+          "source": "5 Minuten",
+          "date": "25. Dec 2026"
         },
         {
           "title": "Weihnachten und Silvester im öffentlichen Verkehr - Verbund Linie",
@@ -83,19 +71,19 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark investiert in die Modernisierung ihrer Bahninfrastruktur durch die geplante Elektrifizierung der Weizer Bahn und Murtalbahn zur Dekarbonisierung des Verkehrs. Daneben werden Fragen der Verkehrssicherheit durch reflektierende Materialien adressiert, während prominente Liegenschaften wie das Stüblergut mit einem Verkaufswert von 30 Millionen Euro auf dem Markt sind.",
+      "summary": "Die steirische Baukultur verbindet moderne Landwirtschaftsarchitektur mit regionalen Traditionen und trägt damit zu einer nachhaltigen Gestaltung des ländlichen Raums bei. Parallel dazu werden wichtige Infrastrukturprojekte wie die Elektrifizierung der Weizer Bahn und Murtalbahn vorangetrieben, um die Mobilität in der Steiermark klimafreundlich zu dekarbonisieren.",
       "items": [
         {
-          "title": "Sichtbarkeit schafft Sicherheit – reflektierende Materialien können Leben retten - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZHA2dnJ3U2VwWlA1Rkh3V1VLVUoySGx5OEpqd0lZSU9tYWJBbHBaUUhEWklFUl91d040NHRyVC1PV2hzQXJpWGRobFRGUUg1SFgyXzNBdHNCVXhMdG53RFlwUDd0Wjk1YklZd094NA?oc=5",
-          "source": "Land Steiermark News Portal",
-          "date": "18. Dec 2026"
+          "title": "Charity Adventzauber: Antenne Steiermark sammelt 41.573 Euro für Kinderklinik - RADIOSZENE",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3NXcGcyS3hZQ19rMGtrN1Q4cnA1UU1Qa1dQTzFpNmdlMG1HQ2lfd3ZzdEY2VmZZU1Ntb2xBa1NqNzZUUTJvNHdnRVFxX2xmWnlZZkJjLXFQUDE1c1pBYzZMeEMzWExhUVg5NXZSM2twbWpsNXlJa2FXWjJrSDNnZFNFdw?oc=5",
+          "source": "RADIOSZENE",
+          "date": "23. Dec 2026"
         },
         {
-          "title": "30 Millionen Euro: René Benkos Stüblergut steht nun zum Verkauf - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXZrU3QwakQwMGFiMVlyeFJ2NmJ2ZDViUnVRWHlvaHRaZC1WTndkU1JWcC1lUEVwS0N4Mm5zbzZROEdlZlZpUlYzd1NkQU9DemtqRUFWU3oxTG5vTDZCNmxFM29hcFBFZ0lPQ014NjlJdFNSb3VJYTY2WEpjb0FFZzBiUjBPUlpUc2NsX19OeHVlUjNQbzAwblFtTzNMenZCWHhCMmRVMmFFTWJMU3c?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "18. Dec 2026"
+          "title": "Moderne Landwirtschaft und regionale Baukultur vereint - ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORGhHZmd2Y0s5SGVoTFIwSkd2dEVVZUVrVWFEZTVGN093aS15VFVpU2NMN2RaTXNzN3kxcnFoRDA2QkNzVlRUR3ExUWJiVE9ya29PTWZsLXZBWEh2WTBBaDZLdU04eW5QQlBJY2ZWZ092X0tkbWF0ei1Xb1BmZzA2OWdHazctVUUyMXFfU1QtRWRnT2VzdHFEaFhMcFhfZzA2blVpQ1JSRU9yN202dFNEaEhSbWVBcEVkODdTUWdXdTJFSHgx?oc=5",
+          "source": "ORF ON",
+          "date": "25. Dec 2026"
         },
         {
           "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark News Portal",
