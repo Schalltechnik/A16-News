@@ -1,32 +1,19 @@
 {
-  "generated": "26. December 2026, 09:08 UTC",
+  "generated": "27. December 2026, 09:30 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
       "label": "Straßeninfrastruktur",
       "icon": "🛣️",
       "color": "#1a5c38",
-      "summary": "Die geplante S-Bahn-Tunnel-Studie unter Graz verzögert sich aufgrund von Verzögerungen bei der ÖBB ins neue Jahr. Eine Verkehrssicherheitskampagne unter dem Motto „Augen auf die Straße\" soll durch erhöhte Aufmerksamkeit im Straßenverkehr Leben retten.",
-      "items": [
-        {
-          "title": "S-Bahn-Tunnel unter Graz: ÖBB-Studie verzögert sich ins neue Jahr - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWJGcmNVUV9rcnNCZHBsTmZnSTBFVURhZ05KeWNSbmFfNks3dHowN2xlNEZ0MHVPZWZqMk5zTTQ5elE0bThaVEx5LWxTcmRGVlBYc3Z5cVJ6cWw4ZHZJVktGMHdLLW9DZFNvRks3dHRqYTVqbnp6SW4wMVRVV1lTRURXc2xfejJuZkhNOTNpZTZRZzNNVE5CaHdiWFRCaHBhelY4OTExbnJYVEk3R2w3VDJ3?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "19. Dec 2026"
-        },
-        {
-          "title": "„Augen auf die Straße“: Diese Kampagne soll Leben retten - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEZUbmEyVWVJVklXNWN0aFZhVk1QVmwwREx4S2pxaXduVFpWZkRzekw2OHhfNk1tNllvRmdhby1ZTlA3T2FKYkx1R2VzTjFSRlM0U3BhMTVMalNuWHQ4S1dxODNad1ljbnJ3ZEFQSVNqdE1jX1VwMWU3RWd3X09aZmhYMGFhXzlFdDgxelhhSEw0eTZqT3A2OWFMQnBxU1J2Q0E?oc=5",
-          "source": "5 Minuten",
-          "date": "19. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     },
     "oeffentlicher_verkehr": {
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "In der Steiermark werden die Mobilitätsangebote modernisiert, wobei das Sammeltaxi in der Oststeiermark flexibler wird und die Grazer Holding ab 2027 Tarifstrukturen sowie Verkehrsangebote wie die Schloßbergbahn und Altstadtbim überarbeitet. Gleichzeitig fordern Fahrgastvertreter ein transparenteres Tarifsystem für den öffentlichen Verkehr ein.",
+      "summary": "In der Steiermark werden die Mobilitätsangebote im öffentlichen Verkehr erweitert, etwa durch die Lockerung von Distanzgrenzen beim Sammeltaxi in der Oststeiermark und neue Tarifmodelle wie der überarbeitete Schloßbergbahn-Tarif ab 2027. Gleichzeitig fordern Fahrgastverbände mehr Transparenz im Tarifsystem, während die Holding Graz ihre Infrastruktur modernisiert und spezielle Angebote für Feiertage wie Weihnachten und Silvester bereitstellt.",
       "items": [
         {
           "title": "Sammeltaxi in der Oststeiermark: Sieben-Kilometer-Grenze fällt testweise weg - 5 Minuten",
@@ -71,7 +58,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die steirische Baukultur verbindet moderne Landwirtschaftsarchitektur mit regionalen Traditionen und trägt damit zu einer nachhaltigen Gestaltung des ländlichen Raums bei. Parallel dazu werden wichtige Infrastrukturprojekte wie die Elektrifizierung der Weizer Bahn und Murtalbahn vorangetrieben, um die Mobilität in der Steiermark klimafreundlich zu dekarbonisieren.",
+      "summary": "Die Steiermark investiert in die Modernisierung ihrer Bahninfrastruktur durch die geplante Elektrifizierung der Weizer Bahn und Murtalbahn, um Dekarbonisierungsziele zu erreichen. Gleichzeitig wird regionale Baukultur mit modernen landwirtschaftlichen Anforderungen verbunden, während soziale Projekte wie die Spendensammlung für die Kinderklinik das Gemeinwesen stärken.",
       "items": [
         {
           "title": "Charity Adventzauber: Antenne Steiermark sammelt 41.573 Euro für Kinderklinik - RADIOSZENE",
