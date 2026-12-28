@@ -1,5 +1,5 @@
 {
-  "generated": "27. December 2026, 09:30 UTC",
+  "generated": "28. December 2026, 10:27 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
@@ -13,7 +13,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "In der Steiermark werden die Mobilitätsangebote im öffentlichen Verkehr erweitert, etwa durch die Lockerung von Distanzgrenzen beim Sammeltaxi in der Oststeiermark und neue Tarifmodelle wie der überarbeitete Schloßbergbahn-Tarif ab 2027. Gleichzeitig fordern Fahrgastverbände mehr Transparenz im Tarifsystem, während die Holding Graz ihre Infrastruktur modernisiert und spezielle Angebote für Feiertage wie Weihnachten und Silvester bereitstellt.",
+      "summary": "Im Rahmen eines Testprojekts wird die Sieben-Kilometer-Grenze für Sammeltaxis in der Oststeiermark aufgehoben, um die Mobilität in der Region zu verbessern. Der Verein Fahrgast kritisiert das aktuelle Tarifsystem und fordert mehr Transparenz, während der Verkehrsverbund spezielle Angebote für die Weihnachts- und Silvesterzeit im öffentlichen Verkehr bereitstellt.",
       "items": [
         {
           "title": "Sammeltaxi in der Oststeiermark: Sieben-Kilometer-Grenze fällt testweise weg - 5 Minuten",
@@ -26,18 +26,6 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS05rZ1VIbHZfdHVDSE95RW0zVVRYdFF5aHlqakN3SFU0VXp5eVEzYnVKT0xxQU91ZE5wMU04MnI1S0Eyd3F3bE1ZSGxhcVhCSnBKZjRiMm5FOHR0ZjBhMUtid3ltc1A1YXNYblpsX3J2NEM2dzNJU0VHWXdXMzBYUFg1U2tNMVB6ZkxtaWhtX0tES0ItM3VoZzRWTlo2VmVpdDhEaUpmcllmU0JjS0xobDRvN3lvM2JjR2pmNw?oc=5",
           "source": "Verbund Linie",
           "date": "22. Dec 2026"
-        },
-        {
-          "title": "Holding Graz: Das ändert sich 2027 - Holding Graz",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ETU9yeDVYaGVfWnVjbmtzWWpvb1NzXzJmZEtNdmQyaGpDV0NnTUlDbFRpY0R0Qll6ZFo5eDN3UFpXNFBnYjBhR3dpTXpCbHl3cmd4TjVBXzh3T2pzNWVMM0tuVnBvb0J1VEQ5VG1HRG9DQlZS?oc=5",
-          "source": "Holding Graz",
-          "date": "21. Dec 2026"
-        },
-        {
-          "title": "Holding Graz 2027: Neuer Schloßbergbahn-Tarif, Altstadtbim - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3V2SGJyZkpiU2o0SDFVRmU0ZjF4M1lyZ2UtVm4wMVRHN1hWVFU0Vmw0NXZldFBGc3hjZ0RTazhQQUI3Rm9henhwMXV3ZHpKSlZpMXhUWUp0R3dpUjFxa2kwMzlFZHB0UkZtWUtrTjF2Q1RJcEpZNDBLOVdNeDRieEUyTXUxUEhuWEpVUmFEU0c5WFNzMWlYNGVFYzU?oc=5",
-          "source": "austria.com",
-          "date": "21. Dec 2026"
         },
         {
           "title": "Verein Fahrgast fordert transparentes Tarifsystem - steiermark.ORF.at",
@@ -58,31 +46,13 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark investiert in die Modernisierung ihrer Bahninfrastruktur durch die geplante Elektrifizierung der Weizer Bahn und Murtalbahn, um Dekarbonisierungsziele zu erreichen. Gleichzeitig wird regionale Baukultur mit modernen landwirtschaftlichen Anforderungen verbunden, während soziale Projekte wie die Spendensammlung für die Kinderklinik das Gemeinwesen stärken.",
+      "summary": "Ich bin bereit, die Nachrichtentitel zusammenzufassen, aber ich sehe in Ihrer Anfrage nur einen einzigen Titel. Könnten Sie mir bitte alle Nachrichtentitel zur Verfügung stellen, die ich zusammenfassen soll? Dann kann ich Ihnen eine prägnante Zusammenfassung in zwei Sätzen liefern.",
       "items": [
-        {
-          "title": "Charity Adventzauber: Antenne Steiermark sammelt 41.573 Euro für Kinderklinik - RADIOSZENE",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3NXcGcyS3hZQ19rMGtrN1Q4cnA1UU1Qa1dQTzFpNmdlMG1HQ2lfd3ZzdEY2VmZZU1Ntb2xBa1NqNzZUUTJvNHdnRVFxX2xmWnlZZkJjLXFQUDE1c1pBYzZMeEMzWExhUVg5NXZSM2twbWpsNXlJa2FXWjJrSDNnZFNFdw?oc=5",
-          "source": "RADIOSZENE",
-          "date": "23. Dec 2026"
-        },
         {
           "title": "Moderne Landwirtschaft und regionale Baukultur vereint - ORF ON",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORGhHZmd2Y0s5SGVoTFIwSkd2dEVVZUVrVWFEZTVGN093aS15VFVpU2NMN2RaTXNzN3kxcnFoRDA2QkNzVlRUR3ExUWJiVE9ya29PTWZsLXZBWEh2WTBBaDZLdU04eW5QQlBJY2ZWZ092X0tkbWF0ei1Xb1BmZzA2OWdHazctVUUyMXFfU1QtRWRnT2VzdHFEaFhMcFhfZzA2blVpQ1JSRU9yN202dFNEaEhSbWVBcEVkODdTUWdXdTJFSHgx?oc=5",
           "source": "ORF ON",
           "date": "25. Dec 2026"
-        },
-        {
-          "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5V3RiSU04UDMyM1ZEaHM2TkRCT2w2d1FkSlZWUFl2ejFaanlKVUVUSmp4OV9jX2RqWTA0dEtTeXVEQkE3azJMcEJFQnF4VHVHM1ViZElERFIwc08yVzVQTkMzTHh2WnpYMmxpU0tMdw?oc=5",
-          "source": "Land Steiermark News Portal",
-          "date": "21. Dec 2026"
-        },
-        {
-          "title": "Murtalbahn und Weizer Bahn: Elektrifizierung und Dekarbonisierung geplant - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWt6TkVPQXVhTGw5V1VaM2FOWFdTRG0yaUliSlItSXA0VVlhMGVJNHNVaEl2U2d2Qy1wTk9rc3lVVzVIRm5lNXdMQUlqY2NaWjRyRGdLejBRXzFBWXp5Tlc5aXFydDdkdzBkdEx3OWtrTkR6czNUZGwxT2ZhYnMtbGpQTng4dzBDUGlxRGVNR01fQy1xMVdtVnhNZ01HbjRjYXVweWZ3SQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "21. Dec 2026"
         }
       ]
     },
