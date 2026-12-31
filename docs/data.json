@@ -1,5 +1,5 @@
 {
-  "generated": "30. December 2026, 09:57 UTC",
+  "generated": "31. December 2026, 09:53 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
@@ -13,7 +13,7 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Steiermark positioniert sich als Modellregion für innovative Mobilitätslösungen mit autonomen Bussen und Fahrzeugen, die den öffentlichen Verkehr effizienter und benutzerfreundlicher gestalten sollen. Parallel dazu werden bestehende Angebote wie das 1-2-3-Ticket optimiert, Sammeltaxis flexibilisiert und die Zugkapazität durch neue ÖBB Cityjet Doppelstockzüge ab September erheblich erweitert.",
+      "summary": "Die Steiermark positioniert sich als Modellregion für innovative Mobilitätslösungen mit autonomen Bussen und Fahrzeugen, die den öffentlichen Verkehr effizienter und flexibler gestalten sollen. Parallel dazu investiert das Land in die Kapazitätserweiterung des Schienenverkehrs durch neue Doppelstockzüge und arbeitet an Ticketoptimierungen sowie flexibleren Sammeltaxi-Angeboten für unterversorgte Regionen.",
       "items": [
         {
           "title": "Modellregion Steiermark: Neue Pläne für das autonome Fahren - Kleine Zeitung",
@@ -35,9 +35,9 @@
         },
         {
           "title": "So könnte „1-2-3-Ticket“ für GrazerInnen günstiger werden - KPÖ Graz",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0QyWXd6Qy0xaXZoT0pZZnZiTnJ2MFo1a1J0cDNWdGFiVjhfS3ZyZUwxTXNtYnNGWkVCQmlXWVRvRUFvU0dKVF9tTlc5U1hGV1hiQmpTMV94N1lPN2ZtOXpvMWh0dmgybkZfcHhLVm52UEl5eDBwRzhrWWxZUWY2MUlfcnpNMC1NczM2NU1TNDdJNlBkcHgwQ2J4LTNrTXRxeGc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnRiQy1uX2l3MjNBbWpDRzlndEJvZVVTUjFyS3JVSWE4T01RS0tVclZTZGczaTBDTnRhYlVPTkxnLS1XcWdabVJaWTlrRWVFakxERlFrbDZrcWZ4ZGZZVVdmSDZ1bmtBd3I3d1pSNm11RW1DNktkYm5qQ1I3VHg3eUxKRzNLNDhnNmZaX1c3VmtvU2Y0dF8yemlWeVZ3QQ?oc=5",
           "source": "KPÖ Graz",
-          "date": "28. Dec 2026"
+          "date": "30. Dec 2026"
         },
         {
           "title": "Sammeltaxi in der Oststeiermark: Sieben-Kilometer-Grenze fällt testweise weg - 5 Minuten",
@@ -57,7 +57,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die ÖVP plant, den Tummelplatz tagsüber zur radfreien Zone umzuwandeln, während das Land Steiermark mit dem Bau von 3.300 Metern Wildschutzzaun an der B64 die Verkehrssicherheit durch Prävention von Wildunfällen erhöhen möchte. Beide Maßnahmen zielen darauf ab, unterschiedliche Aspekte der Verkehrssicherheit in der Steiermark zu verbessern – eine durch Regelung des Radverkehrs im städtischen Raum und die andere durch Schutzmaßnahmen im Straßenverkehr.",
+      "summary": "Die ÖVP plant, den Tummelplatz tagsüber zur radfreien Zone umzuwandeln, während das Land Steiermark mit dem Bau von 3.300 Metern Wildschutzzaun an der B64 die Verkehrssicherheit durch Prävention von Wildunfällen erhöhen möchte. Beide Maßnahmen zielen darauf ab, unterschiedliche Aspekte der Verkehrssicherheit in der Steiermark zu verbessern – eine durch Regelung des Radverkehrs im städtischen Raum, die andere durch Schutz vor Wildwechseln auf Bundesstraßen.",
       "items": [
         {
           "title": "ÖVP will Tummelplatz tagsüber zur radfreien Zone machen - Kleine Zeitung",
@@ -77,7 +77,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Maskenpflicht in KAGes-Einrichtungen zeigt die anhaltenden Herausforderungen im Gesundheitswesen der Steiermark, während gleichzeitig innovative Projekte entstehen, die moderne Landwirtschaft mit regionaler Baukultur verbinden und damit neue Standards für nachhaltige Architektur in der Steiermark setzen.",
+      "summary": "Die Maskenpflicht in KAGes-Einrichtungen zeigt die anhaltenden Herausforderungen im Gesundheitswesen der Steiermark, während gleichzeitig innovative Projekte entstehen, die moderne Landwirtschaft mit regionaler Baukultur verbinden. Diese Entwicklungen prägen das Bild zeitgenössischer Hochbauprojekte in der Steiermark zwischen Gesundheitsinfrastruktur und nachhaltiger Architektur.",
       "items": [
         {
           "title": "Maske in allen KAGes-Häusern empfohlen - steiermark.ORF.at",
