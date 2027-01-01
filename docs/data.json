@@ -1,5 +1,5 @@
 {
-  "generated": "31. December 2026, 09:53 UTC",
+  "generated": "01. January 2027, 10:18 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "strasseninfrastruktur": {
@@ -13,14 +13,8 @@
       "label": "Öffentlicher Verkehr",
       "icon": "🚌",
       "color": "#c8102e",
-      "summary": "Die Steiermark positioniert sich als Modellregion für innovative Mobilitätslösungen mit autonomen Bussen und Fahrzeugen, die den öffentlichen Verkehr effizienter und flexibler gestalten sollen. Parallel dazu investiert das Land in die Kapazitätserweiterung des Schienenverkehrs durch neue Doppelstockzüge und arbeitet an Ticketoptimierungen sowie flexibleren Sammeltaxi-Angeboten für unterversorgte Regionen.",
+      "summary": "Die Steiermark investiert verstärkt in innovative Mobilitätslösungen wie autonome E-Busse und das ROBERTA-Pilotprojekt, um den öffentlichen Verkehr zukunftsorientiert zu gestalten. Gleichzeitig werden Maßnahmen zur Kostenreduktion wie günstigere Ticketmodelle und Klimaticket-Sharing-Angebote vorangetrieben, um die Nutzung des öffentlichen Verkehrs für alle Bevölkerungsschichten attraktiver zu machen.",
       "items": [
-        {
-          "title": "Modellregion Steiermark: Neue Pläne für das autonome Fahren - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1lZLU1wcFl1Mm5qNlc5QXBIVHNJZHZPOFJ0TzRqRy1QRDdLRmFwTTlzUXd4UHhGd2dLOTNSQ0R1UEh6RE5ydGhGRmo0bEp6ejdKRTlqN0tlaUVHNjJ6VXRfN1dLQTVRRFBzajNzSTV4SUZXOE96Z3FpTGRkWDkxbVVoajBWTXpmNnZGWDZoS0YyY1pEMkFOMEpMUHh6cDJsWk9jWFNyaHh3QQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "28. Dec 2026"
-        },
         {
           "title": "Autonomer Bus: Warum bald ein fahrerloser E-Bus durch die Weststeiermark rollt - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGhDdC1vZm9WVGhiZHplQVdIZFk3RXlJYTAyWWMxbVFZdmZ1LXF2cEJlT0p3ZGY2RU95bmo5WEp2NDlGeTNLZVlwaEFPYUg0QTRNV1plcU41aXZmWmlXWFhWTjI5dVRXLTJmRFNSOUd2S1hJcmVnSVhWTS04b0tlUzNhUURLR0F3anBLZ1ZoNEkxMFpVZWxYVmdNWkhaLWR6a0VmdUdYd0VhckozYk1pRm8zbzI0MXpIdEZoaWtGVQ?oc=5",
@@ -40,16 +34,10 @@
           "date": "30. Dec 2026"
         },
         {
-          "title": "Sammeltaxi in der Oststeiermark: Sieben-Kilometer-Grenze fällt testweise weg - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVJFM0VkNWtjMk5GOWp1OFBOQk55bEc0OUFuX0lMS2IyVmd0SVlBUmFjWWFlbDItT1QxV0t5aURMV2s1NkFwOHYwVktQN05qd1hUUm5Eb2hIYTQ0UGowcTV5ZDJqdTNTcERHeXVKZ29XUHVhOFpoYmZkSHFPb0ZnRUtfTnVVcDVFYVV2N1M5WXhaUkpLMERDVXZQc0J1YVFhUVZCSTFGam9KU1VwVm5LSXg1RzdTUTRqb0Q4V0NxOA?oc=5",
+          "title": "Klimatickets zum Ausleihen: Steirische Gemeinde setzt Angebot 2027 fort - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUdtOExlTXZTb281eTlKbmh5OElIa3hFRzBGZ2NmYWVKZWd4UC1YQVZzb2cxRHQxajdQRXpUWUotc1ZUVlJuSzlJeTQ5UGVheEs4LURGWlhtT2ktREpCSnozMzRQN1d6d09mWGgtZlFPMktjWUkzNHBaX0ItNzNpdFFLaUVDWjlVa3Y3TTBaWHpCZ0RGR2dVRHdxaTRscUlDQmZENGpVb3pWWVdFQVFZbnlUQkZKVFk?oc=5",
           "source": "5 Minuten",
-          "date": "25. Dec 2026"
-        },
-        {
-          "title": "ÖBB Cityjet Doppelstockzüge: Kapazitätsoffensive für die Steiermark ab 13. September - ÖBB",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGROR3gyUkFnTlVtUXZZSUQzM3loSmdhZ0tZd0Q5UHQzclZ3WkdoU3l2eGlYa1hTUEk1a0dtdjdpQnl6Z1VKaEUxZk8yT0UyWXNkeUdoLTMzTWhfek1sWUdXSlA2STdzcnNMcFViV0JlSlhIQm84bXFyd19BUHpwWm1RQXhXLTRnSHA4bHI2WUthd0dvbzR5eTI0XzYxelJxZHk3V2hOZ3d5Sy1RUWR4SzdGSVFWWElnNm9tN1V0SFRFYmV3eXNPN2Q5RDZnSGRfM0R3d2I5Rk1KUm1Q?oc=5",
-          "source": "ÖBB",
-          "date": "24. Dec 2026"
+          "date": "31. Dec 2026"
         }
       ]
     },
@@ -57,7 +45,7 @@
       "label": "Mobilität & Verkehrssicherheit",
       "icon": "🚲",
       "color": "#003399",
-      "summary": "Die ÖVP plant, den Tummelplatz tagsüber zur radfreien Zone umzuwandeln, während das Land Steiermark mit dem Bau von 3.300 Metern Wildschutzzaun an der B64 die Verkehrssicherheit durch Prävention von Wildunfällen erhöhen möchte. Beide Maßnahmen zielen darauf ab, unterschiedliche Aspekte der Verkehrssicherheit in der Steiermark zu verbessern – eine durch Regelung des Radverkehrs im städtischen Raum, die andere durch Schutz vor Wildwechseln auf Bundesstraßen.",
+      "summary": "Die Steiermark setzt auf mehreren Ebenen auf Verkehrssicherheit: Während die ÖVP den Tummelplatz tagsüber zur radfreien Zone umgestalten will, investiert das Land in Wildschutzmaßnahmen an der B64 und moderne Ausrüstung für Straßenmeistereien. Diese Maßnahmen zeigen einen gemischten Ansatz zwischen Fußverkehrsschutz, Wildunfallprävention und infrastruktureller Verkehrssicherheit.",
       "items": [
         {
           "title": "ÖVP will Tummelplatz tagsüber zur radfreien Zone machen - Kleine Zeitung",
@@ -70,6 +58,12 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjazM0ZnJ2YklNTm4zYjJLNzBQOTNGalozMEJreVV6MlJiQlZjeFNFLTdHOXBUcUdJbDRjSGROVktPam43NWpaX1FaWEZySnJzSXlXdm1jSURSSzRfTjNOM3pQUzRld0lnb1dxRHlNOHJ5RDA?oc=5",
           "source": "Land Steiermark - Politik",
           "date": "29. Dec 2026"
+        },
+        {
+          "title": "Für die Verkehrssicherheit: Neue Transporter für Straßenmeistereien - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVc5UGVDS2Z1LU53bDNSV1dCc2NYbDI2YkdSZm1NMlpqd1hiR1AtTjR1YVJhMTZyM2g5X211Xzc0b2l1WG1BZ1lmRUh6ZzVLaWF6N1pFMW8yMmRrQ1dTVnV0UGtiajB4RWlTbFpUc3UxT2NiQ284MlB4OEh2Y0QyXzh1TGFLQmc1c0hRS3BoSFBha2FnS2dQSEZjLS03TGJJSmtmRWZkLXViaUlGZ2pfeks4WQ?oc=5",
+          "source": "5 Minuten",
+          "date": "29. Dec 2026"
         }
       ]
     },
@@ -77,7 +71,7 @@
       "label": "Landeshochbau & Baukultur",
       "icon": "🏛️",
       "color": "#5a5a5a",
-      "summary": "Die Maskenpflicht in KAGes-Einrichtungen zeigt die anhaltenden Herausforderungen im Gesundheitswesen der Steiermark, während gleichzeitig innovative Projekte entstehen, die moderne Landwirtschaft mit regionaler Baukultur verbinden. Diese Entwicklungen prägen das Bild zeitgenössischer Hochbauprojekte in der Steiermark zwischen Gesundheitsinfrastruktur und nachhaltiger Architektur.",
+      "summary": "Die Maskenpflicht in KAGes-Häusern zeigt die anhaltenden Herausforderungen im Gesundheitswesen der Steiermark, während gleichzeitig innovative Projekte entstehen, die moderne Landwirtschaft mit regionaler Baukultur verbinden. Diese beiden Entwicklungen verdeutlichen den Spagat zwischen Infektionsschutz in öffentlichen Gesundheitseinrichtungen und der Förderung zeitgemäßer, kulturell verwurzelter Baukonzepte im ländlichen Raum.",
       "items": [
         {
           "title": "Maske in allen KAGes-Häusern empfohlen - steiermark.ORF.at",
